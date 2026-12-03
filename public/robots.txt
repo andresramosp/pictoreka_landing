@@ -1,0 +1,4 @@
+User-Agent: *
+Allow: /
+Host: https://www.pictoreka.com
+Sitemap: https://www.pictoreka.com/sitemap.xml
