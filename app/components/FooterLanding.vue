@@ -51,6 +51,9 @@
           <NuxtLink to="/illustration-portfolio-builder/" class="footer-link"
             >Portfolio Builder</NuxtLink
           >
+          <NuxtLink to="/interactive-illustration-gallery/" class="footer-link"
+            >Interactive Gallery</NuxtLink
+          >
         </div>
 
         <div class="footer-column">

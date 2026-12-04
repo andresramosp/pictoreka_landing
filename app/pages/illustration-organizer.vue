@@ -191,6 +191,14 @@
                     >
                       {{ block.demoLabel }}
                     </LxButton>
+                    <NuxtLink
+                      v-if="block.moreTo"
+                      :to="block.moreTo"
+                      class="lx-link"
+                    >
+                      {{ block.moreLabel }}
+                      <n-icon size="15"><ArrowForwardOutline /></n-icon>
+                    </NuxtLink>
                   </div>
                 </div>
                 <ul class="lx-list org-view__points">
@@ -531,7 +539,10 @@ const showcases = [
       "Select a zone and Recluster it to map just that subset",
       "Turn on the patterns of your work and see where each one lives",
       "Send any piece to the Map to see it among its neighbors",
+      "Publish your work's map as a link, or embed it on your website",
     ],
+    moreLabel: "Share it as an interactive gallery",
+    moreTo: "/interactive-illustration-gallery/",
     demoLabel: "Open the Map demo",
     demoPath: "/demo/map",
   },

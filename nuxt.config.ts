@@ -19,6 +19,7 @@ const PAGES = [
   "/illustration-chat",
   "/illustration-moodboard",
   "/illustration-portfolio-builder",
+  "/interactive-illustration-gallery",
   "/characters-and-texts",
   // Pages by field (app/config/trades.ts)
   "/for/picture-book-illustrators",
