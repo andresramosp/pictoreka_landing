@@ -138,7 +138,7 @@ const post: BlogPost = {
     },
     {
       type: "p",
-      html: "The ranking is grouped by type of piece and finish, so covers are compared with covers and a “Colour rough” with other roughs — the like-with-like rule above. References are analyzed too, but their scores are never shown: you are ranking your own work, not your heroes. Upload checks also flag exact copies and near-identical versions, which helps with pass one, and each piece shows similar pieces, so the three foxes in the snow appear next to each other.",
+      html: "The ranking is grouped by type of piece and finish, so covers are compared with covers and a “Colour rough” with other roughs — the like-with-like rule above. References are analyzed too, but their scores start hidden and never enter your ranking: you are ranking your own work, not your heroes. Upload checks also flag exact copies and near-identical versions, which helps with pass one, and each piece shows similar pieces, so the three foxes in the snow appear next to each other.",
     },
     {
       type: "image",

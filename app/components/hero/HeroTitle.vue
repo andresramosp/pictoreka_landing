@@ -1,8 +1,8 @@
 <template>
   <h1 v-split="100" class="lx-title lx-title--display lx-hero__title">
     <slot>
-      Your work, your references,
-      <em class="lx-accent">a second pair of eyes</em>
+      Your best work is already
+      <em class="lx-accent">in your archive</em>
     </slot>
   </h1>
 </template>

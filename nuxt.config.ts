@@ -46,9 +46,11 @@ export default defineNuxtConfig({
       gaMeasurementId: import.meta.env.VITE_GA_MEASUREMENT_ID || "",
       appUrl: import.meta.env.VITE_APP_URL || "https://app.pictoreka.com",
       siteUrl: import.meta.env.VITE_SITE_URL || "https://www.pictoreka.com",
-      // Env.schema.enum.optional(['open', 'waiting_list'] as const)
-      registrationMode: (process.env.NUXT_PUBLIC_REGISTRATION_MODE ||
-        "open") as "open" | "waiting_list",
+      // 'open' | 'waiting_list'. Anything but 'open' (unset included) is
+      // pre-launch: sign-up buttons open the waitlist (useRegistrationMode).
+      registrationMode: (process.env.NUXT_PUBLIC_REGISTRATION_MODE === "open"
+        ? "open"
+        : "waiting_list") as "open" | "waiting_list",
     },
   },
 

@@ -40,7 +40,7 @@ export const ORGANIZER_FAQS: PageFaq[] = [
   {
     question: "Can I keep my references in the same library?",
     answer:
-      "Yes, but apart. Your work and References are two separate tabs of the Library. References are analyzed too, so you can filter, search and compare them, but their scores are never shown and they have no Rank by or score filters. You can credit the artist and keep the link to where you found each one.",
+      "Yes, but apart. Your work and References are two separate tabs of the Library. References are analyzed too, so you can filter, search and compare them, and their scores start hidden: turn them on and references rank among themselves, never against your work. You can credit the artist and keep the link to where you found each one.",
     link: { to: "/reference-library/", label: "See the reference library" },
   },
   {

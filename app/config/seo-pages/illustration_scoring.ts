@@ -44,7 +44,7 @@ export const SCORING_FAQS: PageFaq[] = [
   {
     question: "Are my references ranked too?",
     answer:
-      "No. References go through the same analysis so you can search them, compare them and see them on the Map, but a reference's scores are never shown, ranked or used to filter. Only your own work is ranked.",
+      "Not with your work. References go through the same analysis so you can search them, compare them and see them on the Map. Their scores start hidden; turn them on and references are ranked among themselves, never against your own work.",
   },
   {
     question: "Do scores change when I switch lens?",
@@ -89,7 +89,7 @@ const page: SEOPage = {
         "Custom weights with up to 20 saved presets",
         "Rank by criteria or by lens, best or worst first",
         "Rankings grouped by piece type and finish",
-        "Only your own work is ranked; reference scores are never shown",
+        "Your work ranked on its own; reference scores hidden unless you turn them on",
       ],
     },
     {

@@ -19,7 +19,7 @@
           <template #note>
             <p class="trade-promise">
               <n-icon size="16"><ShieldCheckmarkOutline /></n-icon>
-              Pictoreka never generates images and never trains AI on your work.
+              AI that reads your art. Never generates images, never trains on it.
             </p>
           </template>
           <template #visual>
@@ -110,7 +110,7 @@
 
         <PageCta>
           <template #title>
-            Your studio, <em class="lx-accent">read as a whole.</em>
+            Your archive, <em class="lx-accent">read as a whole.</em>
           </template>
           <p>
             New accounts start with 100 free analyses: bring a project, your

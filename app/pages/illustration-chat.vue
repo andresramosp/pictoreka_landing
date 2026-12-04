@@ -271,7 +271,7 @@
             </LxButton>
           </template>
           <template #links>
-            Want to see your whole studio at once?
+            Want to see your whole archive at once?
             <a @click="goToMap">Explore the Map</a>
           </template>
         </PageCta>

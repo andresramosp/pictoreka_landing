@@ -4,9 +4,9 @@
   <ToolScrolly
     section-id="features"
     eyebrow="AI tools"
-    title="A whole range of AI tools to organize, search and curate your illustration"
-    title-accent="curate your illustration"
-    subtitle="One library for the work you make and the references you keep. Search by description, rank your own pieces, map your style and build portfolios—with your references always one click away."
+    title="AI tools to search, rank and curate your artwork"
+    title-accent="curate your artwork"
+    subtitle="One library for the work you make and the references you keep. Search by description, rank your own pieces, map your style and build portfolios, with AI that organizes and curates and never generates."
     :groups="groups"
     :tools="tools"
   />
@@ -63,7 +63,7 @@ const tools = [
     lead: "Keep the images you collect apart from the work you make.",
     bullets: [
       "References are analyzed and searchable like your work",
-      "Their scores are never shown: only your work is ranked",
+      "Their scores start hidden; turn them on to rank references among themselves",
       "Credit the artist and keep the link to the source",
     ],
     images: ["library-references", "piece-reference"],
@@ -90,7 +90,7 @@ const tools = [
     group: "Find & Organize",
     icon: markRaw(MapOutline),
     title: "Map",
-    lead: "See your whole studio as one map, with similar pieces side by side.",
+    lead: "See your whole archive as one map, with similar pieces side by side.",
     bullets: [
       "Group by story, context, color or technique",
       "Map Guides name each area after what defines it",
@@ -154,7 +154,7 @@ const tools = [
     title: "Moodboard",
     panelTitle: "Build a moodboard from a theme",
     panelTitleAccent: "from a theme",
-    lead: "Mix your work and your references on a board, with AI beside you.",
+    lead: "Mix your own work and your references on a board: the AI arranges them, it never generates them.",
     panelHtml:
       "Give Pictoreka a <strong>theme</strong> and it gathers the pieces; <strong>Arrange</strong> lays them out with similar ones together.",
     bullets: [
@@ -174,7 +174,7 @@ const tools = [
     title: "Portfolio Builder",
     lead: "Turn your archive into a portfolio, and publish it.",
     bullets: [
-      "AI picks 10 to 40 pieces for the lens and theme you choose",
+      "AI picks 10 to 40 of your pieces for the lens and theme you choose",
       "Five coherence modes, from Visual to Narrative",
       "Publish it on your own Pictoreka page, or export it as PDF",
     ],

@@ -9,7 +9,7 @@
         <p>
           Drop in finals, roughs and the references you've saved, and tell
           Pictoreka which is which. A
-          <NuxtLink to="/illustration-organizer/">studio library for illustrators</NuxtLink>
+          <NuxtLink to="/illustration-organizer/">AI organizer for illustrators</NuxtLink>
           that runs in your browser on any OS—nothing to install. You choose
           what gets analyzed, and when.
         </p>

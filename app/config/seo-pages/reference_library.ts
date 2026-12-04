@@ -66,7 +66,7 @@ export const REFERENCE_FAQS: PageFaq[] = [
 const page: SEOPage = {
   title: "Reference Library for Illustrators & Artists | Pictoreka",
   description:
-    "Keep the references you collect apart from your own work. Pictoreka analyzes each one so you can find it by describing it and credit its artist. Only your work is scored.",
+    "Keep the references you collect apart from your own work. Pictoreka analyzes each one so you can find it by describing it and credit its artist. Its scores stay hidden unless you turn them on.",
   keywords:
     "reference library for illustrators, art reference organizer, reference manager for artists, organize art references, illustration reference library, reference image manager, image reference manager for artists, search references by description, find art references, reference board for illustrators, inspiration library for artists, credit artist references, PureRef alternative, Eagle app alternative, Pinterest alternative for artists, Milanote alternative for illustrators, AI reference organizer",
   ogType: "website",
@@ -100,7 +100,7 @@ const page: SEOPage = {
         "Artist credit and source link on every reference",
         "References on the 2D map, marked with a dot",
         "Moodboards and collections that mix work and references",
-        "Reference scores are never shown; only your work is ranked",
+        "Reference scores hidden by default, and never ranked against your work",
       ],
     },
     {

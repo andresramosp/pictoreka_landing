@@ -53,11 +53,11 @@ export const seoConfig = {
 
   pages: {
     home: {
-      title: "Pictoreka | AI Library & Curation App for Illustrators",
+      title: "Pictoreka | AI Organizer for Illustrators, Comic & Concept Artists",
       description:
-        "An AI library for illustrators: keep your work apart from your references, search both by description, rank your pieces on 8 criteria, map your style and build portfolios.",
+        "AI organizer for illustrators, comic and concept artists: find any piece by describing it, rank your work, build portfolios. It never generates images.",
       keywords:
-        "AI app for illustrators, illustration organizer, illustration portfolio builder, reference manager for artists, organize art references, illustration reference library, search illustrations by description, AI art library, illustrator portfolio tool, picture book illustration portfolio, moodboard for illustrators, character consistency illustration, illustration style analysis",
+        "AI app for illustrators, illustration organizer, AI organizer for artists, AI curation for artists, find my best illustrations, illustration portfolio builder, comic artist portfolio, concept art reference library, reference manager for artists, organize art references, search illustrations by description, illustrator portfolio tool, picture book illustration portfolio, moodboard for illustrators, character consistency illustration, illustration style analysis, organize logos and icons, graphic design reference library",
       ogType: "website",
       twitterCard: "summary_large_image",
       jsonLd: [
@@ -67,18 +67,19 @@ export const seoConfig = {
           name: "Pictoreka",
           url: SITE_URL,
           description:
-            "AI library and curation app for illustrators. Keeps your own work apart from the references you collect, analyzes both, scores your work on 8 criteria through six market lenses, and helps you search, map, compare and build portfolios.",
+            "AI organization and curation app for illustrators, comic artists and concept artists. Reads your own work and the references you collect, finds any piece by description, scores your work on 8 criteria through six market lenses, and helps you map, compare and build portfolios. It never generates images and never trains AI on your work.",
           applicationCategory: "DesignApplication",
           operatingSystem: "Windows, macOS, Linux (web browser)",
           audience: {
             "@type": "Audience",
             audienceType: [
               "Illustrators",
+              "Comic artists",
+              "Concept artists",
               "Picture book illustrators",
               "Editorial illustrators",
-              "Comic artists",
               "Cover artists",
-              "Concept artists",
+              "Graphic designers",
             ],
           },
           offers: {
@@ -93,14 +94,14 @@ export const seoConfig = {
             url: SITE_URL,
           },
           featureList: [
-            "Separate libraries for your work and your references",
             "Natural-language search across work and references",
+            "Separate libraries for your work and your references",
             "Scores on Craft, Composition, Aesthetics, Originality, Story, Concept, Humor and Readability",
             "Six market lenses: General, Picture book, Editorial, Covers, Comic, Concept art",
-            "2D map of your studio by story, context, color or technique",
+            "2D map of your archive by story, context, color or technique",
             "Recurring characters and lettering found across pieces",
             "Style and pattern reports",
-            "AI moodboards built from a theme",
+            "Moodboards built from a theme with your own work and references",
             "AI portfolio builder with public portfolio pages",
             "Chat assistant for your library",
           ],

@@ -10,7 +10,7 @@
       <slot name="alt">
         <span class="lx-hero__promise">
           <n-icon size="16"><ShieldCheckmarkOutline /></n-icon>
-          Pictoreka never generates images and never trains AI on your work.
+          AI that reads your art. Never generates images, never trains on it.
         </span>
       </slot>
     </p>

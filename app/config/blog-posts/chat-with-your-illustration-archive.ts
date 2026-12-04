@@ -68,7 +68,7 @@ const post: BlogPost = {
     },
     {
       type: "p",
-      html: "Every conversation has a scope, set in <strong>Talking about</strong>: everything, only your work, or only your references. And whatever the scope, the Chat always knows which is which. “My best pieces” means your own work, never someone else's. Your references are analyzed so they can be searched and compared, but their scores are never shown and they're never ranked: the Chat brings them in when you ask about them, or when you ask how they compare with your own pieces. You can also point a request at one of your collections or portfolios to keep it focused.",
+      html: "Every conversation has a scope, set in <strong>Talking about</strong>: everything, only your work, or only your references. And whatever the scope, the Chat always knows which is which. “My best pieces” means your own work, never someone else's. Your references are analyzed so they can be searched and compared, and their scores stay hidden unless you turn them on, ranked only among themselves: the Chat brings them in when you ask about them, or when you ask how they compare with your own pieces. You can also point a request at one of your collections or portfolios to keep it focused.",
     },
     {
       type: "h2",

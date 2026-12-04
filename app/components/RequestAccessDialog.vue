@@ -2,7 +2,7 @@
   <n-modal
     v-model:show="visible"
     preset="dialog"
-    title="Join Pictoreka"
+    title="Join the waitlist"
     :mask-closable="true"
     :closable="true"
     :auto-focus="false"
@@ -17,20 +17,19 @@
 
     <template #header>
       <div class="dialog-header">
-        <span class="dialog-title">Join Pictoreka</span>
+        <span class="dialog-title">Join the waitlist</span>
       </div>
     </template>
 
     <div class="dialog-content">
       <p class="intro-text">
-        Pictoreka is currently rolling out access in small batches. New users
-        are invited progressively in groups of 20, so we can closely monitor
-        quality and performance.
+        Pictoreka opens soon. New accounts aren't available yet while we get
+        everything ready for launch.
       </p>
 
       <p class="intro-text">
-        Leave your email below to join the waiting list. We will notify you as
-        soon as your batch is ready.
+        Leave your email and we'll let you know as soon as you can create your
+        account, with 100 free analyses to start.
       </p>
 
       <n-form
@@ -58,7 +57,7 @@
           />
           <template #feedback>
             <span class="optional-text">
-              Optional. Helps us prioritize illustrators with active work.
+              Optional. Helps us see what kind of work you make.
             </span>
           </template>
         </n-form-item>
@@ -96,7 +95,7 @@
           <template #icon>
             <n-icon><SendOutline /></n-icon>
           </template>
-          Create Account
+          Join the waitlist
         </n-button>
       </div>
     </template>
@@ -185,7 +184,7 @@ const handleSubmit = async () => {
     });
 
     message.success(
-      "You are on the waiting list. We will notify you when your batch opens.",
+      "You're on the waitlist. We'll email you when Pictoreka opens.",
     );
 
     formData.email = "";
@@ -203,9 +202,9 @@ const handleSubmit = async () => {
     });
 
     if (error.response?.status === 409) {
-      message.warning("This email is already on the waiting list.");
+      message.warning("This email is already on the waitlist.");
     } else {
-      message.error("Failed to join the waiting list. Please try again later.");
+      message.error("We couldn't add you to the waitlist. Please try again later.");
     }
   } finally {
     loading.value = false;

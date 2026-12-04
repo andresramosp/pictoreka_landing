@@ -27,7 +27,7 @@
             Free, to try Pictoreka on your own work. Search, similar pieces and
             the other tools also have free daily uses.
           </p>
-          <LxButton block @click="emit('signup')">Create your free account</LxButton>
+          <LxButton block @click="emit('signup')">{{ isOpenMode ? "Create your free account" : "Join the waitlist" }}</LxButton>
           <p class="welcome-pack__note">
             Paid analysis packs are on their way. Need more in the meantime?
             <a href="mailto:hello@pictoreka.com" class="lx-inline-link">Write to us</a>.
@@ -41,6 +41,7 @@
 <script setup>
 const emit = defineEmits(["signup"]);
 const hasPacks = ref(true);
+const { isOpenMode } = useRegistrationMode();
 </script>
 
 <style scoped>

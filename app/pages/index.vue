@@ -17,6 +17,7 @@
         <HomeOverview />
         <HomeSources />
         <HomeFeatures />
+        <HomeAi />
         <HomePricing @signup="goToAuth('signup')" />
         <HomeFaq @signup="goToAuth('signup')" />
       </div>
@@ -53,6 +54,7 @@ const {
 // Scroll suave (Lenis) mientras la página está montada
 const smoothScroll = useSmoothScroll();
 
+const route = useRoute();
 const showRequestDialog = ref(false);
 const announcementHeight = ref(0);
 
@@ -75,6 +77,10 @@ const goToAuth = (mode = "login") => {
 onMounted(() => {
   // Inicializar tema completo (el plugin ya aplicó las variables básicas)
   initTheme();
+  // The app's sign-in page links here with ?waitlist=1 while sign-ups are closed.
+  if (!isOpenMode.value && route.query.waitlist !== undefined) {
+    showRequestDialog.value = true;
+  }
   smoothScroll.enable();
 });
 

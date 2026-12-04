@@ -172,7 +172,7 @@
                   people's, and keeps the two apart. Search everything at once,
                   only <strong>Your work</strong> or only
                   <strong>References</strong>—each result carries its label, and
-                  a reference's score is never shown.
+                  a reference's score stays hidden unless you turn it on.
                 </p>
                 <p class="search-alt__note">
                   Coming from <strong>Eagle</strong>, <strong>PureRef</strong>
@@ -316,7 +316,7 @@
             </LxButton>
           </template>
           <template #links>
-            Want to see your whole studio at once?
+            Want to see your whole archive at once?
             <NuxtLink to="/illustration-organizer/#atlas">Explore the Map</NuxtLink>
             <span class="lx-sep" aria-hidden="true">·</span>
             Collecting other artists' work?
@@ -490,7 +490,7 @@ const features = [
     icon: markRaw(AlbumsOutline),
     title: "Your work, references or both",
     description:
-      "Search Everything, only Your work or only References. Each result says which it is, and a reference's score is never shown.",
+      "Search Everything, only Your work or only References. Each result says which it is; reference scores stay hidden unless you turn them on.",
     color: "#2563eb",
   },
   {

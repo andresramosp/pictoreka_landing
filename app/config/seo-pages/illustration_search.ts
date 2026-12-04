@@ -33,7 +33,7 @@ export const SEARCH_FAQS: PageFaq[] = [
   {
     question: "Can I search only my work, or only my references?",
     answer:
-      "Yes. Every search has a scope: Everything, Your work or References. When you search everything, each result says whether it's yours or a reference. A reference's score is never shown, in search or anywhere else.",
+      "Yes. Every search has a scope: Everything, Your work or References. When you search everything, each result says whether it's yours or a reference. Reference scores stay hidden unless you turn them on in your settings.",
   },
   {
     question: "What's the difference between Broad, Adaptive and Precise?",

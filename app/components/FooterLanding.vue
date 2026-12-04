@@ -5,8 +5,9 @@
         <div class="footer-column">
           <AppLogo layout="horizontal" :with-claim="true" size="small" />
           <p class="footer-description">
-            The AI library for illustrators. Your work and your references in
-            one place—searched, ranked, mapped and turned into portfolios.
+            AI organization and curation for illustrators, comic artists and
+            concept artists. Your work and your references in one place—searched,
+            ranked, mapped and turned into portfolios. No generated images.
           </p>
         </div>
 
@@ -28,7 +29,7 @@
             >Chat with Your Library</NuxtLink
           >
           <NuxtLink to="/illustration-organizer/#atlas" class="footer-link"
-            >Map of Your Studio</NuxtLink
+            >Map of Your Archive</NuxtLink
           >
         </div>
 

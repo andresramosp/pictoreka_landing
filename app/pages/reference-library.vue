@@ -20,8 +20,8 @@
           </p>
           <p>
             References are analyzed, searchable and comparable with your own
-            pieces, and you can credit the artist of each one. Their scores are
-            never shown: only your work is ranked.
+            pieces, and you can credit the artist of each one. Their scores start
+            hidden; turn them on and references rank only among themselves.
           </p>
           <template #actions>
             <LxButton icon="play" @click="goToDemo">Try the Demo</LxButton>
@@ -79,7 +79,7 @@
               <p>
                 Once analyzed, a reference is more than a thumbnail. It turns up
                 in search, next to the pieces it resembles, on the map of your
-                studio and on the boards you build.
+                archive and on the boards you build.
               </p>
             </SectionIntro>
 
@@ -358,9 +358,9 @@ const pillars = [
   },
   {
     icon: markRaw(EyeOutline),
-    title: "Analyzed, never shown with a score",
+    title: "Analyzed, scores hidden by default",
     description:
-      "References go through the same analysis as your work, so they can be searched, filtered and compared. Their scores never appear, and there's no Rank by for them.",
+      "References go through the same analysis as your work, so they can be searched, filtered and compared. Their scores start hidden; turn them on to rank references among themselves, never against your work.",
     color: "#8b5cf6",
   },
   {
@@ -393,7 +393,7 @@ const views = [
       "«Add a credit»: the artist's name and the source link",
       "Descriptors, palette and characters, as for your own work",
       "Tags, and notes of your own",
-      "No Scores tab: a reference's scores are never shown",
+      "Scores only if you turn them on, ranked among your references",
     ],
     demoLabel: "Open References in the demo",
     demoPath: "/demo/library/references",

@@ -204,7 +204,7 @@ export const TRADES: Trade[] = [
       {
         question: "Can I keep the work of illustrators I admire next to mine?",
         answer:
-          "Yes, as references. They're analyzed and searchable like your work, and they appear next to it in similar pieces and on the Map, but their scores are never shown and they're never ranked with your work.",
+          "Yes, as references. They're analyzed and searchable like your work, and they appear next to it in similar pieces and on the Map, and their scores start hidden; even turned on, they're never ranked with your work.",
       },
     ],
     seo: {

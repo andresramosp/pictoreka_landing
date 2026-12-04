@@ -5,7 +5,7 @@
     <div class="lx-container lx-container--narrow">
       <SectionIntro eyebrow="Overview" align="center">
         <template #title>
-          Your studio, understood <em class="lx-accent">as a whole</em>
+          Your archive, understood <em class="lx-accent">as a whole</em>
         </template>
         <p>
           Pictoreka reads your <strong>pieces</strong> and your

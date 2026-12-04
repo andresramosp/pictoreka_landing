@@ -104,8 +104,9 @@
           </li>
           <li>
             References are analyzed only so you can search, compare, and
-            organize them alongside your own work. Their scores are never
-            shown.
+            organize them alongside your own work. Their scores are hidden
+            unless you choose to show them, and they never count toward your
+            own work's scores.
           </li>
         </ul>
       </section>

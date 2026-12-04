@@ -1,7 +1,7 @@
 <template>
   <p class="lx-eyebrow lx-hero__trust">
     <span class="lx-eyebrow__dot" aria-hidden="true" />
-    <span><slot>The AI studio library for illustrators</slot></span>
+    <span><slot>AI organization &amp; curation</slot></span>
   </p>
 </template>
 

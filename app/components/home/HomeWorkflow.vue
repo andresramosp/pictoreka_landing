@@ -10,7 +10,7 @@
           <em class="lx-accent">a body of work</em>
         </template>
         <p>
-          Between drawing and showing there's a step every illustrator knows:
+          Between drawing and showing there's a step every artist knows:
           pinning the pieces up on a wall to see
           <strong>the work as a whole</strong>, with the references pinned up
           beside them.
@@ -101,9 +101,9 @@
 
       <p v-reveal class="lx-flow__note">
         PureRef, Eagle or Pinterest keep your references where you can see
-        them. Pictoreka also <strong>reads</strong> them and keeps them apart
-        from your own work, which it scores and ranks, all in one library you
-        can search by description, map and talk to.
+        them. Pictoreka <strong>reads</strong> them, and your own work too:
+        one library you can search by description, map and talk to, where
+        your work is scored and ranked and your references stay apart.
       </p>
     </div>
   </section>

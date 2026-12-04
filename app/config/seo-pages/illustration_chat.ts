@@ -87,7 +87,7 @@ const page: SEOPage = {
   description:
     "An AI assistant for illustrators that reads your own library: ask for pieces by description, the strongest work for a brief, or what your references have in common. It always tells your work from your references.",
   keywords:
-    "AI assistant for illustrators, chat with my illustrations, ask AI about my artwork, ChatGPT for my art library, AI art curation, find my best illustrations, illustration portfolio feedback AI, search art references by description, AI for picture book illustrators, AI art library assistant, organize art references with AI, illustration curation tool",
+    "AI assistant for illustrators, chat with my illustrations, ask AI about my artwork, ChatGPT for my art library, find my best illustrations, illustration portfolio feedback AI, search art references by description, AI for picture book illustrators, AI library assistant for artists, organize art references with AI, illustration curation tool",
   ogType: "website",
   twitterCard: "summary_large_image",
   jsonLd: [

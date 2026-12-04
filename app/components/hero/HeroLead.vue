@@ -2,17 +2,15 @@
   <p class="lx-lead lx-hero__lead">
     <slot>
       <span>
-        <strong>Pictoreka</strong> keeps the references you collect apart from
-        the work you make, and reads both with AI.
+        <strong>Pictoreka</strong> is an AI organizer and curator for
+        illustrators, comic artists and concept artists, and for anything
+        drawn, painted or designed.
       </span>
       <span>
-        <strong>Find</strong> any image by describing it,
-        <strong>follow</strong> every character across your pieces,
-        <strong>rank</strong> your own work for the market you're after.
-      </span>
-      <span>
-        Bring one <strong>book</strong>, your <strong>portfolio</strong> or
-        your whole <strong>archive</strong>.
+        It reads your finals, sketches and saved references:
+        <strong>find</strong> any piece by describing it,
+        <strong>rank</strong> your work for the market you're after,
+        <strong>build</strong> a portfolio from your strongest pieces.
       </span>
     </slot>
   </p>

@@ -40,13 +40,25 @@ import { trackUserAction } from "~/utils/analytics";
 const emit = defineEmits(["signup", "height"]);
 
 // With `to`, the CTA is an internal link; without it, it opens the sign-up.
-const announcement = {
-  enabled: true,
-  dismissible: true,
-  label: "EARLY ACCESS",
-  message: "Pictoreka is open: start with 100 free analyses.",
-  cta: "Create your account",
-};
+// Pre-launch (registration mode "waiting_list") it announces the waitlist.
+const { isOpenMode } = useRegistrationMode();
+const announcement = computed(() =>
+  isOpenMode.value
+    ? {
+        enabled: true,
+        dismissible: true,
+        label: "EARLY ACCESS",
+        message: "Pictoreka is open: start with 100 free analyses.",
+        cta: "Create your account",
+      }
+    : {
+        enabled: true,
+        dismissible: true,
+        label: "COMING SOON",
+        message: "Pictoreka opens soon. Get 100 free analyses when it does.",
+        cta: "Join the waitlist",
+      },
+);
 
 const SCROLL_DELTA = 8;
 
@@ -54,7 +66,7 @@ const barRef = ref(null);
 const dismissed = ref(false);
 const barHeight = ref(0);
 const hiddenByScroll = ref(false);
-const visible = computed(() => announcement.enabled && !dismissed.value);
+const visible = computed(() => announcement.value.enabled && !dismissed.value);
 
 let resizeObserver = null;
 let lastScrollY = 0;

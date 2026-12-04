@@ -19,8 +19,8 @@
           <p>
             Then rank it for the market you're after:
             <strong>Picture book, Editorial, Covers, Comic or Concept
-            art</strong>, or weights of your own. Only your work is ranked; a
-            reference's score is never shown.
+            art</strong>, or weights of your own. Your work is ranked on its own;
+            reference scores stay hidden unless you turn them on.
           </p>
           <template #actions>
             <LxButton icon="play" @click="goToDemo">Try the Demo</LxButton>
@@ -458,7 +458,7 @@ const features = [
     icon: markRaw(AlbumsOutline),
     title: "References stay out",
     description:
-      "References are analyzed so you can search and compare them, but their scores are never shown, ranked or used to filter. Only your work competes.",
+      "References are analyzed so you can search and compare them. Their scores start hidden, and even turned on they're ranked only among themselves: only your work competes with your work.",
     color: "#ec4899",
   },
   {

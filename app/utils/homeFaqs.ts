@@ -17,7 +17,7 @@ export interface HomeFaq {
 export const HOME_FAQS: HomeFaq[] = [
   {
     question: "What is Pictoreka and who is it for?",
-    text: "Pictoreka is an AI library for illustrators. It keeps the work you make apart from the references you collect, and reads both: you can search them by describing what you remember, rank your own pieces on 8 criteria, see your whole studio on a map, find every character you've drawn and every word you've lettered, and build moodboards and portfolios. It's built for picture-book, editorial, comic, cover and concept artists—anyone with an archive of pieces and a folder of references that has outgrown them.",
+    text: "Pictoreka is an AI organizer and curator for illustrators, comic artists and concept artists. It reads your whole archive—finals, sketches and the references you save—so you can find any piece by describing what you remember, rank your own work on 8 criteria for the market you're after, see your archive on a map, find every character you've drawn and every word you've lettered, and build moodboards and portfolios from your own pieces. Hand-drawn, painted or digital, it reads them all, and it never generates images. It's for anyone with an archive of pieces and a folder of references that has outgrown them, from picture books and editorial work to covers, comics and concept art.",
   },
   {
     question: "How is Pictoreka different from PureRef, Eagle or Pinterest?",
@@ -25,7 +25,7 @@ export const HOME_FAQS: HomeFaq[] = [
   },
   {
     question: "Are my references ranked like my work?",
-    text: "No. References go through the same analysis as your work, so you can search them, compare them and see them on the Map, but their scores are never shown: references have no Rank by and no score filters. Only your own work is ranked. You can also credit the artist of a reference and keep the link to where you found it.",
+    text: "Not unless you want them to be. References go through the same analysis as your work, so you can search them, compare them and see them on the Map. Their scores start hidden; turn them on and references are ranked among themselves, never against your work. Rankings, reports and portfolios only measure your own work. You can also credit the artist of a reference and keep the link to where you found it.",
   },
   {
     question: "How much does Pictoreka cost? Is there a free version?",
@@ -34,7 +34,7 @@ export const HOME_FAQS: HomeFaq[] = [
   },
   {
     question: "What kind of images can I bring?",
-    text: "Pictoreka is made for everything that isn't photography: hand drawing, painting, digital illustration, comics, lettering, concept art, diagrams, infographics—sketches and roughs as well as finals. That's for your own work; your references can be anything you draw from, photographs included.",
+    text: "Pictoreka is made for everything that isn't photography: hand drawing, painting, digital illustration, comics, lettering, concept art, diagrams, infographics—sketches and roughs as well as finals. Graphic design works too, such as logos, icons, patterns, posters and game assets: search, similar pieces, the Map and moodboards handle all of it, while the scores are tuned for illustration. That's for your own work; your references can be anything you draw from, photographs included.",
   },
   {
     question: "How many pieces can my library hold?",
@@ -52,12 +52,12 @@ export const HOME_FAQS: HomeFaq[] = [
   },
   {
     question: "Is Pictoreka a storage platform?",
-    text: "No. Pictoreka is an AI library for understanding, searching and curating your work, not a backup. Only a reduced copy of each image is uploaded—enough to analyze it, search it and show it—and your originals stay where they are. That goes for PSD and SVG files too: they're read in your browser and only the reduced copy is uploaded. For details, see our Terms and Image Policy.",
+    text: "No. Pictoreka is an AI organizer for understanding, searching and curating your work, not a backup. Only a reduced copy of each image is uploaded—enough to analyze it, search it and show it—and your originals stay where they are. That goes for PSD and SVG files too: they're read in your browser and only the reduced copy is uploaded. For details, see our Terms and Image Policy.",
     termsLink: true,
   },
   {
     question: "Does Pictoreka generate images or train AI on my work?",
-    text: "No. Pictoreka doesn't generate, alter or transform images, and it never trains AI models with yours. Your work and your references are analyzed for you, and for nothing else.",
+    text: "No. Pictoreka uses AI to read your images so it can organize and curate them. It doesn't generate, alter or transform images, and it never trains AI models with yours. Your work and your references are analyzed for you, and for nothing else.",
   },
   {
     question: "Who can see my work?",

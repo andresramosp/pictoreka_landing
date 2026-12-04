@@ -181,7 +181,7 @@ const post: BlogPost = {
       items: [
         "<a href='/illustration-search/'>Search by description</a> across everything, only your work or only your references, in three modes (Broad, Adaptive and Precise), with no tagging needed.",
         "See the whole library on a <a href='/illustration-organizer/#atlas'>2D Map</a> where similar pieces sit together, your work and your references side by side.",
-        "<a href='/illustration-scoring/'>Score your own work</a> from 1 to 10 on eight criteria and rank it through six market lenses (General, Picture book, Editorial, Covers, Comic, Concept art). References are analyzed too, but their scores are never shown and they're never ranked.",
+        "<a href='/illustration-scoring/'>Score your own work</a> from 1 to 10 on eight criteria and rank it through six market lenses (General, Picture book, Editorial, Covers, Comic, Concept art). References are analyzed too; their scores start hidden, and even turned on they're never ranked against your work.",
         "Gather work and references on a <a href='/illustration-moodboard/'>Moodboard</a>, with Build from theme and Arrange, or ask the <a href='/illustration-chat/'>Chat</a> about the whole library.",
         "Build <a href='/illustration-portfolio-builder/'>portfolios</a> of your own work, export them as PDF, JPEG or ZIP, and publish them on a public page.",
       ],

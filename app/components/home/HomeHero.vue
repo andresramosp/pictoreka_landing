@@ -30,15 +30,14 @@ provide("heroGenresStatic", SHOW_FEATURES_STRIP);
 
 const features = [
   { label: "Search by description" },
-  { label: "Work vs references" },
+  { label: "Rank your best work" },
+  { label: "Portfolio builder" },
   { label: "Character tracking" },
-  { label: "Multi-score ranking" },
-  { label: "Market lenses" },
-  { label: "Style map" },
-  { label: "AI Moodboard" },
-  { label: "Pattern detection" },
-  { label: "AI Portfolio Builder" },
-  { label: "Chat Assistant" },
+  { label: "Map of your archive" },
+  { label: "Style & pattern reports" },
+  { label: "Moodboards from your library" },
+  { label: "Reference library" },
+  { label: "Chat with your archive" },
 ];
 
 const config = useRuntimeConfig();

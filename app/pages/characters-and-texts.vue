@@ -236,7 +236,7 @@
             Looking for a piece by what's in it?
             <NuxtLink to="/illustration-search/">See how search works</NuxtLink>
             <span class="lx-sep" aria-hidden="true">·</span>
-            <NuxtLink to="/illustration-organizer/">Organize your whole studio</NuxtLink>
+            <NuxtLink to="/illustration-organizer/">Organize your whole archive</NuxtLink>
           </template>
         </PageCta>
       </div>

@@ -410,7 +410,7 @@ const pillars = [
     icon: markRaw(AlbumsOutline),
     title: "Your work and references, apart",
     description:
-      "Two libraries side by side: Your work and References. Every piece belongs to one of them, and you can move it whenever you like. Only your work is scored and ranked.",
+      "Two libraries side by side: Your work and References. Every piece belongs to one of them, and you can move it whenever you like. Your work is scored and ranked; reference scores stay hidden unless you turn them on.",
     color: "#2563eb",
   },
   {
@@ -464,7 +464,7 @@ const views = [
     shot: "library-references",
     title: "Your references,",
     accent: "kept apart",
-    text: "The images you collect from other artists live in their own library. They're analyzed like your work, so the same filters and search reach them—but their scores are never shown, and they never enter Rank by.",
+    text: "The images you collect from other artists live in their own library. They're analyzed like your work, so the same filters and search reach them. Their scores start hidden; turn them on and references rank among themselves, never against your work.",
     points: [
       "The same visual filters as your work, without score filters",
       "Credit the artist and keep the link to the source",
@@ -518,7 +518,7 @@ const showcases = [
     id: "atlas",
     key: "map",
     eyebrow: "Map",
-    title: "Your whole studio,",
+    title: "Your whole archive,",
     accent: "on one map",
     intro:
       "Every analyzed piece takes its place on a 2D map, next to the pieces most like it—not the folder it landed in.",
