@@ -1,6 +1,10 @@
 <template>
-  <div class="lx-rshot" :class="{ 'has-phone': phone }">
-    <ShotFrame v-if="ready.length" ratio="auto" bare>
+  <div
+    class="lx-rshot"
+    :class="{ 'has-phone': phone }"
+    :style="ready.length ? { aspectRatio: tallest } : undefined"
+  >
+    <ShotFrame v-if="ready.length" :ratio="ready[current].ratio" bare>
       <img
         v-for="(shot, i) in ready"
         :key="shot.url"
@@ -30,7 +34,8 @@ import { shotSpec, shotUrl } from "~/config/shots";
 const props = defineProps({
   /** Phone capture hanging off the bottom-left corner of the capture. */
   phone: { type: Boolean, default: false },
-  /** Keys of app/config/shots.ts shown in turn; the first one sets the frame's size. */
+  /** Keys of app/config/shots.ts shown in turn. The frame takes the shape of
+   *  the one on screen, so no capture is cropped. */
   images: {
     type: Array,
     default: () => ["home-hero", "moodboard-board", "portfolio-public"],
@@ -41,8 +46,22 @@ const props = defineProps({
 // Only the captures that exist rotate.
 const ready = computed(() =>
   props.images
-    .map((key) => ({ url: shotUrl(key), alt: shotSpec(key)?.what || "" }))
+    .map((key) => ({
+      url: shotUrl(key),
+      alt: shotSpec(key)?.what || "",
+      ratio: shotSpec(key)?.frame || "16 / 10",
+    }))
     .filter((shot) => shot.url),
+);
+
+// The box keeps the height of the tallest capture, so the page below never
+// moves when the frame changes shape.
+const ratioValue = (ratio) => {
+  const [w, h] = ratio.split("/").map(Number);
+  return w / h;
+};
+const tallest = computed(
+  () => ready.value.reduce((a, b) => (ratioValue(a.ratio) < ratioValue(b.ratio) ? a : b)).ratio,
 );
 
 const current = ref(0);
@@ -82,10 +101,16 @@ onBeforeUnmount(() => clearInterval(timer));
   }
 }
 
-/* The first capture stays in flow and sizes the frame; the rest sit on top
-   of it. The incoming one drifts in from the right out of a soft blur while
-   the outgoing one sinks back, so the change reads as one movement. */
+/* The frame takes the shape of the capture on screen. The incoming one
+   drifts in from the right out of a soft blur while the outgoing one sinks
+   back, so the change reads as one movement. */
+.lx-rshot :deep(.lx-shot__media) {
+  transition: aspect-ratio 1.1s var(--lx-ease);
+}
+
 .lx-rshot__slide {
+  position: absolute;
+  inset: 0;
   opacity: 0;
   filter: blur(8px);
   transform: translate3d(3%, 0, 0) scale(1.06);
@@ -93,11 +118,6 @@ onBeforeUnmount(() => clearInterval(timer));
     opacity 1.1s var(--lx-ease),
     filter 1.1s var(--lx-ease),
     transform 1.8s var(--lx-ease);
-}
-
-.lx-rshot__slide + .lx-rshot__slide {
-  position: absolute;
-  inset: 0;
 }
 
 .lx-rshot__slide.is-active {

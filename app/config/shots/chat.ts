@@ -5,6 +5,7 @@ export default {
   // Chat (/illustration-chat/)
   "chat-conversation": {
     file: "chat-conversation.webp",
+    frame: "1440 / 809",
     label: "Pictoreka — Chat",
     what: "Chat (desktop, mode Curator, «Talking about: everything») mid-conversation: a question about the library and the reply with its short text and pieces in two named groups, mixing Your work and References (reference tiles visibly framed as references).",
   },
@@ -15,18 +16,21 @@ export default {
   },
   "chat-video": {
     file: "chat.mp4",
+    fallback: "chat-conversation",
     label: "Pictoreka — Chat",
     ratio: "16 / 9",
     what: "Desktop loop (16:9, ~15 s): typing an illustration question (e.g. «Find my finished spreads that leave clear space for text»), the reply arriving with grouped pieces, and ticking two of them into the basket.",
   },
   "chat-video-mobile": {
     file: "chat-mobile.mp4",
+    fallback: "chat-conversation",
     label: "Pictoreka — Chat",
     ratio: "4 / 5",
     what: "Mobile loop (portrait, 4:5) of the same conversation as chat.mp4: question typed on the phone and the reply with grouped pieces scrolling in.",
   },
   "chat-actions": {
     file: "chat-actions.webp",
+    frame: "1440 / 1000",
     label: "Pictoreka — Chat",
     ratio: "16 / 10",
     what: "One full Chat reply: text, pieces in named groups with Your work and References told apart, and the suggested action chips underneath (e.g. create a collection, lay them on a moodboard, view on the Map).",

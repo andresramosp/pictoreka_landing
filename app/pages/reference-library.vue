@@ -116,7 +116,7 @@
               :aria-labelledby="`refs-tab-${view.key}`"
               class="lx-panel refs-view"
             >
-              <ShotFrame :shot="view.shot" ratio="16 / 9" />
+              <ShotFrame :shot="view.shot" ratio="16 / 10" />
               <div class="refs-view__body">
                 <div class="refs-view__copy">
                   <h3 class="lx-title lx-title--md">

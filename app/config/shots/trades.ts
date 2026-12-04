@@ -4,6 +4,7 @@ import type { ShotSpec } from "./index";
 export default {
   "trade-picture-book": {
     file: "trade-picture-book.webp",
+    frame: "1440 / 959",
     label: "Pictoreka — Your work",
     what: "Library → Your work with picture-book spreads and roughs, ranked by the Picture book lens, grouped by piece type · finish.",
   },
@@ -19,11 +20,13 @@ export default {
   },
   "trade-editorial": {
     file: "trade-editorial.webp",
+    frame: "1440 / 829",
     label: "Pictoreka — Your work",
     what: "Library → Your work with editorial pieces and spots, ranked by the Editorial lens.",
   },
   "trade-editorial-search": {
     file: "trade-editorial-search.webp",
+    frame: "1440 / 1085",
     label: "Pictoreka — Search",
     what: "Search for a concept (e.g. “a visual metaphor for burnout”) returning editorial pieces, with the “Understood as” chips.",
   },
@@ -34,11 +37,13 @@ export default {
   },
   "trade-covers": {
     file: "trade-covers.webp",
+    frame: "1440 / 834",
     label: "Pictoreka — Your work",
     what: "Library → Your work filtered to covers, ranked by the Covers lens.",
   },
   "trade-covers-search": {
     file: "trade-covers-search.webp",
+    frame: "1440 / 1063",
     label: "Pictoreka — Search",
     what: "Search for “space for the title at the top” returning cover-like pieces with room for type.",
   },
@@ -49,11 +54,12 @@ export default {
   },
   "trade-comics": {
     file: "trade-comics.webp",
-    label: "Pictoreka — Characters",
-    what: "Characters & texts → Characters for a comic: the recurring cast with their pages.",
+    label: "Pictoreka — a character and its appearances",
+    what: "Characters & texts → one recurring character opened: every appearance across the pieces.",
   },
   "trade-comics-search": {
     file: "trade-comics-search.webp",
+    frame: "1440 / 1015",
     label: "Pictoreka — Search",
     what: "Search for a scene (e.g. “a night chase over rooftops”) returning comic pages.",
   },
@@ -74,6 +80,7 @@ export default {
   },
   "trade-concept-lens": {
     file: "trade-concept-lens.webp",
+    frame: "1440 / 913",
     label: "Pictoreka — Concept art lens",
     what: "Library → Your work with concept-art designs and character studies ranked by the Concept art lens.",
   },

@@ -56,7 +56,7 @@
                 <ShotFrame
                   shot="scoring-piece"
                   alt="Pictoreka scores for one piece: Craft, Composition, Aesthetics and Originality, plus the bonus criteria and the overall score under each lens"
-                  ratio="4 / 3"
+                  ratio="16 / 10"
                 />
               </div>
             </div>
@@ -284,7 +284,7 @@ const navLinks = [
 ];
 
 // Shot keys (app/config/shots); a placeholder shows until they're captured.
-const slideshowImages = ["scoring-piece", "scoring-ranking", "scoring-report"];
+const slideshowImages = ["scoring-panel", "scoring-ranking", "scoring-report"];
 
 // The eight criteria, as the analysis defines them
 // (pictoreka_api/config/illustration_schema.ts).

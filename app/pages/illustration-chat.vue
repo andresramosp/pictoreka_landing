@@ -331,7 +331,7 @@ const showRequestDialog = ref(false);
 const activeExample = ref(0);
 
 // Shot keys (app/config/shots/chat.ts, moodboard.ts); uncaptured ones show a placeholder.
-const exampleImages = ["chat-empty", "chat-conversation", "moodboard-chat"];
+const exampleImages = ["chat-conversation", "moodboard-chat", "chat-empty"];
 
 const navLinks = [
   { label: "Examples", target: "examples" },

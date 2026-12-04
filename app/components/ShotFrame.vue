@@ -70,13 +70,23 @@ const shotFile = computed(() => (props.shot ? shotUrl(props.shot) : null));
 const videoSrc = computed(() =>
   props.shot ? (shotFile.value && isVideo(spec.value?.file || "") ? shotFile.value : "") : props.video,
 );
+// A shot whose own file is not there yet (a video still to be recorded) may
+// name another shot to stand in for it; the frame then takes that one's shape.
+const fallbackKey = computed(() => (props.shot && !shotFile.value ? spec.value?.fallback || "" : ""));
+const fallbackUrl = computed(() => (fallbackKey.value ? shotUrl(fallbackKey.value) : null));
 const imageSrc = computed(() =>
-  props.shot ? (shotFile.value && !isVideo(spec.value?.file || "") ? shotFile.value : "") : props.src,
+  props.shot
+    ? shotFile.value && !isVideo(spec.value?.file || "")
+      ? shotFile.value
+      : fallbackUrl.value || ""
+    : props.src,
 );
+// The spec of what is actually drawn: the shot itself or its stand-in.
+const shownSpec = computed(() => (fallbackUrl.value ? shotSpec(fallbackKey.value) : spec.value));
 const barLabel = computed(() => props.label || spec.value?.label || "");
 
 const frameStyle = computed(() => ({
-  "--lx-shot-ratio": props.ratio,
+  "--lx-shot-ratio": shownSpec.value?.frame || (fallbackUrl.value ? "16 / 10" : props.ratio),
   "--lx-shot-fit": props.fit,
   "--lx-shot-focus": props.focus,
 }));

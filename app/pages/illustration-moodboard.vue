@@ -173,7 +173,7 @@
                 <ShotFrame
                   shot="moodboard-chat"
                   alt="The three levels on Pictoreka's Moodboard: the whole board, the focus under the halo and a spotlighted piece, with the moodboard chat open"
-                  ratio="16 / 11"
+                  ratio="16 / 10"
                 />
                 <p class="sb-levels-footnote">
                   The finest level you marked is the subject of the question.

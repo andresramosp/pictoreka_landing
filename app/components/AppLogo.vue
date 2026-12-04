@@ -57,6 +57,8 @@ export default {
 <style scoped>
 .pictoreka-logo {
   --logo-h: 40px;
+  flex-shrink: 0;
+  white-space: nowrap;
   display: inline-flex;
   align-items: center;
   gap: calc(var(--logo-h) * 0.3);

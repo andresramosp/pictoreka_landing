@@ -17,12 +17,14 @@ export default {
   },
   "home-overview": {
     file: "home-overview.mp4",
+    fallback: "moodboard-board",
     label: "Pictoreka — Moodboard",
     what: "Short loop (10–20 s): a moodboard being built from a theme and arranged.",
     ratio: "16 / 10",
   },
   "home-overview-mobile": {
     file: "home-overview-mobile.mp4",
+    fallback: "moodboard-board",
     label: "Pictoreka — Moodboard",
     what: "The same moodboard loop recorded on a phone (portrait).",
     ratio: "4 / 5",
@@ -33,17 +35,20 @@ export default {
     ratio: "4 / 3",
   },
   "home-workflow-library": {
-    file: "home-workflow-library.webp",
+    file: "scoring-ranking.webp",
+    frame: "1440 / 837",
     what: "Library → Your work ranked by Craft, grouped by type and finish.",
     ratio: "4 / 3",
   },
   "home-workflow-references": {
-    file: "home-workflow-references.webp",
+    file: "refs-hero.webp",
+    frame: "1440 / 867",
     what: "Library → References grid (whole-image tiles).",
     ratio: "4 / 3",
   },
   "home-workflow-portfolio": {
-    file: "home-workflow-portfolio.webp",
+    file: "portfolio-public.webp",
+    frame: "1440 / 1107",
     what: "A published portfolio page (/username/slug) as a visitor sees it.",
     ratio: "4 / 3",
   },

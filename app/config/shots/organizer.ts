@@ -6,11 +6,13 @@ export default {
   // Library / organizer
   "library-work": {
     file: "library-work.webp",
+    frame: "1440 / 875",
     label: "Pictoreka — Your work",
     what: "Library → Your work, Rank by bar visible, square tiles.",
   },
   "library-references": {
     file: "library-references.webp",
+    frame: "1440 / 869",
     label: "Pictoreka — References",
     what: "Library → References with the filters panel open.",
   },
@@ -21,6 +23,7 @@ export default {
   },
   "piece-reference": {
     file: "piece-reference.webp",
+    frame: "1440 / 873",
     label: "Pictoreka — Reference",
     what: "A reference's piece page (no scores), with similar pieces.",
   },
@@ -35,7 +38,8 @@ export default {
     what: "Import: the upload dialog with the choice between Your work and References (no connectors in view).",
   },
   "organizer-ranked": {
-    file: "organizer-ranked.webp",
+    file: "scoring-ranking.webp",
+    frame: "1440 / 837",
     label: "Pictoreka — Your work",
     what: "Library → Your work ranked by a lens (e.g. Picture book), best first, grouped by piece type · finish: two or three group headers visible (e.g. Spread · Finished, Cover · Colour rough), square tiles, desktop.",
     ratio: "16 / 10",
@@ -55,22 +59,26 @@ export default {
   // Map
   "map-atlas": {
     file: "map-atlas.webp",
+    frame: "1982 / 1142",
     label: "Pictoreka — Map",
     what: "Map (2D atlas) of the whole library with zones named.",
   },
   "map-video": {
     file: "map.mp4",
+    fallback: "map-atlas",
     label: "Pictoreka — Map",
     what: "Loop: zooming into a zone, switching criterion, the patterns halo.",
   },
   // Report
   "report-1": {
     file: "report-1.webp",
+    frame: "1440 / 1074",
     label: "Pictoreka — Report",
     what: "Report: the style patterns of your work (top of the page).",
   },
   "report-2": {
     file: "report-2.webp",
+    frame: "1440 / 1074",
     label: "Pictoreka — Report",
     what: "Report: a pattern opened with its pieces.",
   },

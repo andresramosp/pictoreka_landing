@@ -16,6 +16,7 @@ export default {
   },
   "portfolio-public": {
     file: "portfolio-public.webp",
+    frame: "1440 / 1107",
     label: "Pictoreka — Public portfolio",
     what: "A published portfolio at /<username>/<slug> on desktop: the author's name, the Portfolios menu, the saved grid and «Made with Pictoreka» at the bottom.",
   },
@@ -40,7 +41,7 @@ export default {
     what: "New Portfolio → AI assisted, Filters step: a couple of visual aspects chosen (e.g. a technique and a finish), the «Uploaded from / To» dates and one collection selected.",
   },
   "portfolio-chat": {
-    file: "portfolio-chat.webp",
+    file: "chat-portfolio-session.webp",
     label: "Pictoreka — Chat",
     what: "The Chat running the portfolio session (Chat assisted): a round of pieces of your work, some marked with ✓, and the selection panel filling up on the side. Desktop.",
   },

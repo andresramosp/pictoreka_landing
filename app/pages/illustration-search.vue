@@ -148,7 +148,7 @@
                 <ShotFrame
                   shot="search-understood"
                   alt="Pictoreka search results with the Understood as chips, match stars and the tags that matched"
-                  ratio="7 / 4"
+                  ratio="16 / 10"
                   fit="cover"
                   focus="100% 50%"
                 />

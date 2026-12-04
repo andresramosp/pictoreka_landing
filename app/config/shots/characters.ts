@@ -7,6 +7,7 @@ export default {
   // Characters & texts (home and /characters-and-texts/)
   characters: {
     file: "characters.webp",
+    frame: "1440 / 760",
     label: "Pictoreka — Characters",
     what: "Characters gallery: on top, characters grouped across pieces (mosaic of crops, name or «Unnamed character», number of pieces); below, the start of «On their own».",
   },
@@ -17,6 +18,7 @@ export default {
   },
   texts: {
     file: "texts.webp",
+    frame: "1440 / 857",
     label: "Pictoreka — Texts",
     what: "Texts gallery: cards of lettering, titles and captions read from the pieces, with the filters (Find words, All / Your work / References, language, roles) visible above.",
   },
@@ -32,6 +34,7 @@ export default {
   },
   "characters-global-search": {
     file: "characters-global-search.webp",
+    frame: "1440 / 875",
     label: "Pictoreka — Search",
     what: "The global search box with a character's name typed: the Characters group of results on top, with the character's crop and piece count.",
     ratio: "16 / 10",

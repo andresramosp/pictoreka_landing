@@ -20,6 +20,10 @@ export interface ShotSpec {
   label?: string;
   /** Suggested aspect ratio of the capture. */
   ratio?: string;
+  /** Key of an image shot shown in its place while this file does not exist yet. */
+  fallback?: string;
+  /** Exact aspect ratio of the file when it is not 16 / 10; the frame takes it instead of cropping. */
+  frame?: string;
 }
 
 // Every *.ts next to this file default-exports a group of shots.

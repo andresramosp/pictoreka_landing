@@ -66,15 +66,34 @@
           </div>
         </section>
 
-        <!-- Texts: the gallery of words read in the pieces. -->
-        <section id="texts" class="lx-section">
+        <!-- On the piece: the character outlined on the image. -->
+        <section id="on-the-piece" class="lx-section">
           <div class="lx-container lx-split lx-split--media lx-split--reverse">
             <div
               v-reveal="{ variant: 'scale', delay: 120 }"
               class="lx-split__visual"
             >
-              <ShotFrame shot="texts" ratio="16 / 10" />
+              <ShotFrame shot="characters-piece-outlined" ratio="16 / 10" />
             </div>
+            <div class="lx-split__copy">
+              <SectionIntro eyebrow="On the piece" flush>
+                <template #title>
+                  See each character
+                  <em class="lx-accent">right on the image</em>
+                </template>
+                <p>
+                  Every piece lists the characters found in it. Select one and
+                  Pictoreka outlines it on the image, with a link to every other
+                  piece it appears in.
+                </p>
+              </SectionIntro>
+            </div>
+          </div>
+        </section>
+
+        <!-- Texts: the gallery of words read in the pieces. -->
+        <section id="texts" class="lx-section">
+          <div class="lx-container lx-split lx-split--media">
             <div class="lx-split__copy">
               <SectionIntro eyebrow="Texts" flush>
                 <template #title>
@@ -94,6 +113,12 @@
                   <span>{{ point }}</span>
                 </li>
               </ul>
+            </div>
+            <div
+              v-reveal="{ variant: 'scale', delay: 120 }"
+              class="lx-split__visual"
+            >
+              <ShotFrame shot="texts" ratio="16 / 10" />
             </div>
           </div>
         </section>

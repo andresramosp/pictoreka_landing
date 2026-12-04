@@ -293,12 +293,13 @@ const navLinks = [
   { label: "FAQ", target: "faq" },
 ];
 
-// Hero slideshow: the wizard's steps, then the finished portfolio.
+// Hero slideshow: the wizard's steps, then the published portfolio.
 const slideshowImages = [
   "portfolio-modes",
+  "portfolio-filters",
   "portfolio-weights",
   "portfolio-ai",
-  "portfolio-builder",
+  "portfolio-public",
 ];
 
 // Use cases

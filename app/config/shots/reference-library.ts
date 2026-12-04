@@ -4,6 +4,7 @@ import type { ShotSpec } from "./index";
 export default {
   "refs-hero": {
     file: "refs-hero.webp",
+    frame: "1440 / 867",
     label: "Pictoreka — References",
     what: "Library → References on desktop, Whole image tiles, a varied set of references (different artists, techniques and piece types); no scores anywhere.",
     ratio: "16 / 10",
@@ -27,13 +28,14 @@ export default {
     ratio: "16 / 9",
   },
   "refs-map": {
-    file: "refs-map.webp",
+    file: "map-atlas.webp",
+    frame: "1982 / 1142",
     label: "Pictoreka — Map",
     what: "Map with «Everything» selected: the legend Your work / References and the references carrying their dot badge among your pieces.",
     ratio: "16 / 9",
   },
   "refs-moodboard": {
-    file: "refs-moodboard.webp",
+    file: "moodboard-board.webp",
     label: "Pictoreka — Moodboard",
     what: "A moodboard built from a theme that mixes your work and references, after «Arrange».",
     ratio: "16 / 9",

@@ -125,7 +125,7 @@
               :aria-labelledby="`org-tab-${view.key}`"
               class="lx-panel org-view"
             >
-              <ShotFrame :shot="view.shot" ratio="16 / 9" />
+              <ShotFrame :shot="view.shot" ratio="16 / 10" />
               <div class="org-view__body">
                 <div class="org-view__copy">
                   <h3 class="lx-title lx-title--md">
@@ -179,7 +179,7 @@
               <p>{{ block.intro }}</p>
             </SectionIntro>
             <div v-reveal="80" class="org-view">
-              <ShotFrame :shot="block.shot" ratio="16 / 9" />
+              <ShotFrame :shot="block.shot" ratio="16 / 10" />
               <div class="org-view__body">
                 <div class="org-view__copy">
                   <p class="org-view__text">{{ block.text }}</p>
