@@ -104,6 +104,10 @@ export default defineNuxtConfig({
         },
         // Favicon
         { rel: "icon", type: "image/svg+xml", href: "/favicon.svg" },
+        // Raster fallbacks: Google Search wants a square icon sized in multiples of 48px.
+        { rel: "icon", type: "image/png", sizes: "96x96", href: "/favicon-96x96.png" },
+        { rel: "icon", type: "image/png", sizes: "192x192", href: "/favicon-192x192.png" },
+        { rel: "icon", href: "/favicon.ico", sizes: "48x48" },
         {
           rel: "apple-touch-icon",
           sizes: "180x180",
