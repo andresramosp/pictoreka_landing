@@ -14,7 +14,7 @@ const isBrowser = typeof window !== "undefined";
 const isDevelopment = import.meta.env.DEV ?? false;
 
 // Get GA4 Measurement ID from Nuxt runtime config or fallback
-let GA_MEASUREMENT_ID = ""; // Pictoreka has no GA property yet: set VITE_GA_MEASUREMENT_ID
+let GA_MEASUREMENT_ID = "GTM-52K9N9H5"; // GTM container (Google tag -> GA4 G-6TVSWWHPR2)
 
 // Helper to get measurement ID (only in browser context)
 function getMeasurementId(): string {

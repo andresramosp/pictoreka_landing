@@ -44,7 +44,7 @@ export default defineNuxtConfig({
   runtimeConfig: {
     public: {
       mainApiBaseUrl,
-      gaMeasurementId: import.meta.env.VITE_GA_MEASUREMENT_ID || "",
+      gaMeasurementId: import.meta.env.VITE_GA_MEASUREMENT_ID || "GTM-52K9N9H5",
       appUrl: import.meta.env.VITE_APP_URL || "https://app.pictoreka.com",
       siteUrl: import.meta.env.VITE_SITE_URL || "https://www.pictoreka.com",
       // 'open' | 'waiting_list'. Anything but 'open' (unset included) is

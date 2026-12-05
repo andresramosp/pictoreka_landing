@@ -16,8 +16,13 @@ const isBrowser = typeof window !== "undefined";
 // Check if we're in development (using Vite's import.meta.env)
 const isDevelopment = import.meta.env.DEV ?? false;
 
-// Get GA4 Measurement ID from Nuxt runtime config or fallback
-let GA_MEASUREMENT_ID = ""; // Pictoreka has no GA property yet: set VITE_GA_MEASUREMENT_ID
+// Tag ID from Nuxt runtime config or fallback: a GA4 measurement ID (G-…) or,
+// as Pictoreka uses, a Google Tag Manager container (GTM-…) whose Google tag
+// sends to GA4 (G-6TVSWWHPR2).
+let GA_MEASUREMENT_ID = "GTM-52K9N9H5";
+
+// A GTM container carries its own Google tag config, so no "config" is sent.
+const isContainer = (id: string): boolean => id.startsWith("GTM-");
 
 // Helper to get measurement ID (only in browser context)
 function getMeasurementId(): string {
@@ -50,10 +55,12 @@ export function initGA(): void {
   console.log(`🔍 Initializing Google Analytics with ID: ${measurementId}`);
   console.log(`🔧 Development mode: ${isDevelopment}`);
 
-  // Load gtag script
+  // Load the GTM container or gtag script
   const script1 = document.createElement("script");
   script1.async = true;
-  script1.src = `https://www.googletagmanager.com/gtag/js?id=${measurementId}`;
+  script1.src = isContainer(measurementId)
+    ? `https://www.googletagmanager.com/gtm.js?id=${measurementId}`
+    : `https://www.googletagmanager.com/gtag/js?id=${measurementId}`;
   document.head.appendChild(script1);
 
   // Initialize gtag
@@ -66,7 +73,7 @@ export function initGA(): void {
   window.gtag("consent", "default", consentSignals(readConsentChoice()));
 
   window.gtag("js", new Date());
-  window.gtag("config", measurementId, {
+  if (!isContainer(measurementId)) window.gtag("config", measurementId, {
     // Enhanced measurement settings
     page_title: document.title,
     page_location: window.location.href,
@@ -103,6 +110,7 @@ export function trackPageView(path: string, title: string): void {
   }
 
   const measurementId = getMeasurementId();
+  if (isContainer(measurementId)) return; // the container's Google tag counts page views
 
   window.gtag("config", measurementId, {
     page_path: path,
