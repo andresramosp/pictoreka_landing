@@ -1,7 +1,6 @@
 <template>
   <div class="lx-fold">
     <HeroShowcaseRight
-      phone
       :images="['scoring-panel', 'map-atlas', 'characters']"
       @demo="goToDemo"
       @signup="emit('signup')"

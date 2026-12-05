@@ -1,7 +1,6 @@
 <template>
   <div
     class="lx-rshot"
-    :class="{ 'has-phone': phone }"
     :style="ready.length ? { aspectRatio: tallest } : undefined"
   >
     <ShotFrame v-if="ready.length" :ratio="ready[current].ratio" bare>
@@ -22,9 +21,6 @@
     </ShotFrame>
     <!-- No capture yet: the placeholder of the first one. -->
     <ShotFrame v-else :shot="images[0]" ratio="16 / 10" bare />
-    <span v-if="phone" class="lx-rshot__phone">
-      <ShotFrame shot="home-hero-mobile" ratio="9 / 19" bare />
-    </span>
   </div>
 </template>
 
@@ -32,8 +28,6 @@
 import { shotSpec, shotUrl } from "~/config/shots";
 
 const props = defineProps({
-  /** Phone capture hanging off the bottom-left corner of the capture. */
-  phone: { type: Boolean, default: false },
   /** Keys of app/config/shots.ts shown in turn. The frame takes the shape of
    *  the one on screen, so no capture is cropped. */
   images: {
@@ -96,8 +90,7 @@ onBeforeUnmount(() => {
 }
 
 /* The capture turns slightly towards the copy. On load it slides in from
-   the right, turned much further, and closes onto that angle; the phone
-   rises once it has landed. */
+   the right, turned much further, and closes onto that angle. */
 .lx-rshot :deep(.lx-shot) {
   transform-origin: 0% 50%;
   transform: rotateY(-10deg);
@@ -143,25 +136,6 @@ onBeforeUnmount(() => {
   transform: translate3d(-2%, 0, 0) scale(0.97);
 }
 
-/* Phone over the bottom-left corner of the capture. As in the product
-   stage, clip-path trims the halo baked into the asset and the wrapper
-   casts the shadow. */
-.lx-rshot__phone {
-  position: absolute;
-  z-index: 2;
-  left: -4%;
-  bottom: -16%;
-  width: 17%;
-  pointer-events: none;
-  filter: drop-shadow(0 28px 40px rgba(0, 0, 0, 0.6))
-    drop-shadow(0 6px 12px rgba(0, 0, 0, 0.35));
-  animation: lx-phone-in 1s 1.2s var(--lx-ease) both;
-}
-
-.lx-rshot__phone :deep(.lx-shot__media) {
-  border-radius: 18px;
-}
-
 @keyframes lx-side-up {
   from {
     opacity: 0;
@@ -169,15 +143,7 @@ onBeforeUnmount(() => {
   }
 }
 
-@keyframes lx-phone-in {
-  from {
-    opacity: 0;
-    transform: translateY(18%);
-  }
-}
-
-/* Single column: the capture goes under the copy, facing front, with
-   room below for the hanging phone when there is one. */
+/* Single column: the capture goes under the copy, facing front. */
 @media (max-width: 1023px) {
   .lx-rshot {
     width: 100%;
@@ -185,24 +151,14 @@ onBeforeUnmount(() => {
     margin-inline: auto;
   }
 
-  .lx-rshot.has-phone {
-    margin-bottom: 14%;
-  }
-
   .lx-rshot :deep(.lx-shot) {
     transform: none;
     animation-name: lx-side-up;
   }
-
-  .lx-rshot__phone {
-    left: auto;
-    right: -2%;
-  }
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .lx-rshot :deep(.lx-shot),
-  .lx-rshot__phone {
+  .lx-rshot :deep(.lx-shot) {
     animation: none;
   }
 

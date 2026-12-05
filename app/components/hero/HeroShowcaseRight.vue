@@ -23,7 +23,6 @@
         class="lx-hero__side"
         :images="images"
         :interval="interval"
-        :phone="phone"
       />
     </div>
   </HeroShell>
@@ -39,7 +38,6 @@ import HeroActions from "./HeroActions.vue";
 import HeroRotatingShot from "./HeroRotatingShot.vue";
 
 defineProps({
-  phone: { type: Boolean, default: false },
   /** Captures shown in turn; HeroRotatingShot has the default set. */
   images: { type: Array, default: undefined },
   interval: { type: Number, default: undefined },
