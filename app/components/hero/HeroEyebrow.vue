@@ -1,7 +1,7 @@
 <template>
   <p class="lx-eyebrow lx-hero__trust">
     <span class="lx-eyebrow__dot" aria-hidden="true" />
-    <span><slot>AI organization &amp; curation</slot></span>
+    <span><slot>Your archive, understood</slot></span>
   </p>
 </template>
 

@@ -1,8 +1,8 @@
 <template>
   <h1 v-split="100" class="lx-title lx-title--display lx-hero__title">
     <slot>
-      Your best work is already
-      <em class="lx-accent">in your archive</em>
+      An AI curator
+      <em class="lx-accent">for your own art</em>
     </slot>
   </h1>
 </template>

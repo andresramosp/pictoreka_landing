@@ -1,17 +1,14 @@
 <template>
   <p class="lx-lead lx-hero__lead">
     <slot>
+      <!-- {{ " " }}: Vue drops the whitespace between the spans, and they
+           run inline on phones and narrow laptops. -->
+      <span>AI that reads your finals, sketches and references.</span>{{ " " }}
       <span>
-        <strong>Pictoreka</strong> is an AI organizer and curator for
-        illustrators, comic artists and concept artists, and for anything
-        drawn, painted or designed.
-      </span>
-      <span>
-        It reads your finals, sketches and saved references:
-        <strong>find</strong> any piece by describing it,
-        <strong>rank</strong> your work for the market you're after,
-        <strong>build</strong> a portfolio from your strongest pieces.
-      </span>
+        <strong>Chat</strong> with your archive, <strong>rank</strong> your
+        best work, <strong>build</strong> your portfolio.
+      </span>{{ " " }}
+      <span>Made for illustrators and digital artists.</span>
     </slot>
   </p>
 </template>

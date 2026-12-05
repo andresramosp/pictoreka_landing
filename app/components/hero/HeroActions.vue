@@ -10,7 +10,7 @@
       <slot name="alt">
         <span class="lx-hero__promise">
           <n-icon size="16"><ShieldCheckmarkOutline /></n-icon>
-          AI that reads your art. Never generates images, never trains on it.
+          Never generates images, never trains on your art.
         </span>
       </slot>
     </p>
