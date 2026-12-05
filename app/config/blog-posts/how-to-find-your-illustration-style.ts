@@ -12,7 +12,7 @@ const post: BlogPost = {
     "how to find your illustration style, find your art style, illustration style, develop your art style, what is my art style, illustration style vs influences, pastiche in illustration, shape language illustration, consistent illustration style, commissionable illustration style, describe your illustration style, illustration style for picture books, editorial illustration style, concept art style, illustration style analysis",
   category: "Illustration Tips",
   tags: ["Illustration Style", "References", "Characters", "Reports"],
-  coverPlaceholder: true,
+  coverImage: "/blog/how-to-find-your-illustration-style.webp",
   publishedAt: "2026-12-01",
   readingMinutes: 8,
   author: { name: "Pictoreka Team", role: "Product" },
@@ -173,11 +173,11 @@ const post: BlogPost = {
     },
     {
       type: "image",
-      placeholder: true,
-      ratio: "16 / 10",
-      alt: "Pictoreka Map in Technical mode with scope Everything: the user's own pieces and their references spread over a 2D map, with Map Guides marking zones such as flat-color editorial spots and textured printmaking references",
+      src: "/blog/how-to-find-your-illustration-style-map.webp",
+      ratio: "1600 / 922",
+      alt: "Pictoreka Map with Everything selected: 657 pieces of a demo illustrator's library, 598 of their own work and 59 references, spread over a 2D map, with Map Guides labeling zones such as open sketchbook, bookshelves, headline, foliage, hills and ocean",
       caption:
-        "Technical mode with work and references together: which of your pieces sit among the art you save, and which stand apart.",
+        "The Map with Everything selected: your work and your references on one map, with Map Guides naming the zones where pieces gather.",
     },
     {
       type: "p",
@@ -185,11 +185,11 @@ const post: BlogPost = {
     },
     {
       type: "image",
-      placeholder: true,
-      ratio: "16 / 10",
-      alt: "Pictoreka Report, Patterns tab, Style & motifs section: named patterns from the user's own work, such as a recurring striped-sweater character or flat moon motif, each with a short description and example pieces",
+      src: "/blog/how-to-find-your-illustration-style-report-patterns.webp",
+      ratio: "1504 / 708",
+      alt: "Pictoreka Report, Patterns tab, Style & motifs section: three of fourteen patterns found in a demo illustrator's work (Textured Illustrated Lettering, Textured Navy Illustrations, Buildings and Windows), each with example pieces, a short description, its number of pieces and share of the work, and a Save as collection button",
       caption:
-        "Style & motifs patterns in the Report: the things your work keeps returning to, named and illustrated with your own pieces.",
+        "Style & motifs in the Report: recurring styles and motifs in your own work, each described, illustrated with your pieces and ready to save as a collection.",
     },
     {
       type: "p",

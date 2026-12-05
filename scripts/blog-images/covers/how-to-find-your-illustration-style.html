@@ -1,0 +1,51 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="../base.css">
+<style>
+  .row { position: absolute; left: 0; right: 0; height: 300px; }
+  .row.save { top: 0; }
+  .row.draw { bottom: 0; }
+  .row .label { position: absolute; left: 0; top: 0; }
+  .row .tile { top: 40px; width: 214px; height: 250px; }
+  .row .t1 { left: 0; }
+  .row .t2 { left: 238px; }
+  .row .t3 { left: 476px; }
+  .row.save .tile { filter: saturate(.85); }
+  .gap {
+    position: absolute; left: 0; right: 0; top: 330px; height: 110px;
+    display: flex; align-items: center; gap: 18px;
+  }
+  .gap .rule { flex: 1; height: 0; border-top: 3px dashed rgba(217,72,31,.55); }
+  .gap .chip { font-size: 20px; }
+</style>
+</head>
+<body class="cover">
+  <div class="text">
+    <span class="eyebrow">Illustration Tips</span>
+    <h1>Finding your <em>illustration style</em></h1>
+    <p class="sub">Read the gap between the art you save and the pieces you actually draw.</p>
+  </div>
+
+  <div class="stage">
+    <div class="row save">
+      <span class="label">What you save</span>
+      <div class="tile t1"><img src="../../../../demo-images/references/4 Drawing, picture books & painting/R12_02_wc-fox-meadow.png"></div>
+      <div class="tile t2"><img src="../../../../demo-images/references/4 Drawing, picture books & painting/R12_10_collage-library.png"></div>
+      <div class="tile t3"><img src="../../../../demo-images/references/4 Drawing, picture books & painting/R23_01_pastel-fox.png"></div>
+    </div>
+    <div class="gap">
+      <span class="rule"></span>
+      <span class="chip verm">The gap is your style</span>
+      <span class="rule"></span>
+    </div>
+    <div class="row draw">
+      <span class="label">What you draw</span>
+      <div class="tile t1"><img src="../../../../demo-images/your-work/batch-2/5 Sketchbook, patterns & early work/W9_12_photo_fox-colour-and-pencil.png"></div>
+      <div class="tile t2"><img src="../../../../demo-images/your-work/batch-2/4 Editorial & spots/W3_43_spot_sleeping-fox.png"></div>
+      <div class="tile t3"><img src="../../../../demo-images/your-work/batch-2/1 Covers & lettering/W2_15_album_winter-foxes.png"></div>
+    </div>
+  </div>
+</body>
+</html>

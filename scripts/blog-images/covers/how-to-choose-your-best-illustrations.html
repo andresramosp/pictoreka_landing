@@ -1,0 +1,83 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="../base.css">
+<style>
+  .stage .label { position: absolute; left: 0; }
+  .lab-long { top: 0; }
+  .grid {
+    position: absolute; left: 0; top: 38px; width: 690px;
+    display: grid; grid-template-columns: repeat(7, 90px); gap: 10px;
+  }
+  .grid .t {
+    position: relative; width: 90px; height: 90px; border-radius: 14px; overflow: hidden;
+    background: var(--paper-2);
+    box-shadow: 0 10px 22px -16px rgba(22,26,51,.55);
+  }
+  .grid .t img { width: 100%; height: 100%; object-fit: cover; display: block; filter: saturate(.6); opacity: .58; }
+  .grid .t.keep { outline: 4px solid var(--verm); outline-offset: 3px; }
+  .grid .t.keep img { filter: none; opacity: 1; }
+  .gap {
+    position: absolute; left: 0; right: 0; top: 345px; height: 90px;
+    display: flex; align-items: center; gap: 18px;
+  }
+  .gap .rule { flex: 1; height: 0; border-top: 3px dashed rgba(217,72,31,.55); }
+  .gap .chip { font-size: 20px; }
+  .lab-set { top: 452px; }
+  .set .tile { top: 490px; width: 214px; height: 290px; }
+  .grid .t.top img { object-position: center top; }
+  .unmat img { transform: scale(1.12); }
+  .set .s1 { left: 0; } .set .s2 { left: 238px; } .set .s3 { left: 476px; }
+</style>
+</head>
+<body class="cover">
+  <div class="text">
+    <span class="eyebrow">Illustration Tips</span>
+    <h1>Choosing your <em>best illustrations</em></h1>
+    <p class="sub">Narrow years of work to the few pieces that promise your next job.</p>
+  </div>
+
+  <div class="stage">
+    <span class="label lab-long">Long list</span>
+    <div class="grid">
+      <div class="t top"><img src="../../../../demo-images/your-work/batch-2/1 Covers & lettering/W2_03_cover_paper-dragon.png"></div>
+      <div class="t"><img src="../../../../demo-images/your-work/batch-2/1 Covers & lettering/W2_17_album_paper-boats.png"></div>
+      <div class="t keep"><img src="../../../../demo-images/your-work/batch-2/4 Editorial & spots/W3_21_editorial_procrastination.png"></div>
+      <div class="t"><img src="../../../../demo-images/your-work/batch-2/5 Sketchbook, patterns & early work/W9_06_scan_cafe-sketches.png"></div>
+      <div class="t"><img src="../../../../demo-images/your-work/batch-2/3 Infographics & concept art/W8_05_creature_sky-whale.png"></div>
+      <div class="t"><img src="../../../../demo-images/your-work/batch-2/1 Covers & lettering/W2_16_podcast_small-hours.png"></div>
+      <div class="t"><img src="../../../../demo-images/your-work/batch-2/4 Editorial & spots/W3_40_spot_book-stack.png"></div>
+
+      <div class="t"><img src="../../../../demo-images/your-work/batch-2/2 Posters/W5_13_harvest-market.png"></div>
+      <div class="t"><img src="../../../../demo-images/your-work/batch-2/5 Sketchbook, patterns & early work/W9_04_scan_fox-studies.png"></div>
+      <div class="t top"><img src="../../../../demo-images/your-work/batch-2/1 Covers & lettering/W2_06_cover_moon-bakery.png"></div>
+      <div class="t"><img src="../../../../demo-images/your-work/batch-2/4 Editorial & spots/W3_07_editorial_insomnia-clocks.png"></div>
+      <div class="t"><img src="../../../../demo-images/your-work/batch-2/3 Infographics & concept art/W8_08_env_floating-market.png"></div>
+      <div class="t keep"><img src="../../../../demo-images/your-work/batch-2/4 Editorial & spots/W3_03_editorial_privacy-blinds.png"></div>
+      <div class="t"><img src="../../../../demo-images/your-work/batch-2/5 Sketchbook, patterns & early work/W11_04_early_crow-roof.png"></div>
+
+      <div class="t"><img src="../../../../demo-images/your-work/batch-2/4 Editorial & spots/W3_32_spot_cat-on-book.png"></div>
+      <div class="t"><img src="../../../../demo-images/your-work/batch-2/1 Covers & lettering/W2_18_podcast_reading-room.png"></div>
+      <div class="t top"><img src="../../../../demo-images/your-work/batch-2/2 Posters/W5_09_seaside-film-nights.png"></div>
+      <div class="t keep"><img src="../../../../demo-images/your-work/batch-2/4 Editorial & spots/W3_28_editorial_perfectionism.png"></div>
+      <div class="t"><img src="../../../../demo-images/your-work/batch-2/5 Sketchbook, patterns & early work/W9_13_photo_ink-rooftops.png"></div>
+      <div class="t"><img src="../../../../demo-images/your-work/batch-2/3 Infographics & concept art/W7_23_how-tea-travels.png"></div>
+      <div class="t"><img src="../../../../demo-images/your-work/batch-2/1 Covers & lettering/W2_10_cover_house-in-a-bottle.png"></div>
+    </div>
+
+    <div class="gap">
+      <span class="rule"></span>
+      <span class="chip verm">One set per market</span>
+      <span class="rule"></span>
+    </div>
+
+    <span class="label lab-set">Editorial set</span>
+    <div class="set">
+      <div class="tile s1"><img src="../../../../demo-images/your-work/batch-2/4 Editorial & spots/W3_21_editorial_procrastination.png"></div>
+      <div class="tile s2"><img src="../../../../demo-images/your-work/batch-2/4 Editorial & spots/W3_03_editorial_privacy-blinds.png"></div>
+      <div class="tile s3"><img src="../../../../demo-images/your-work/batch-2/4 Editorial & spots/W3_28_editorial_perfectionism.png"></div>
+    </div>
+  </div>
+</body>
+</html>

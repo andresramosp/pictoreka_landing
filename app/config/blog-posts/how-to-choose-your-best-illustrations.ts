@@ -12,7 +12,7 @@ const post: BlogPost = {
     "which illustrations to put in portfolio, choosing illustrations for a portfolio, illustration portfolio selection, how many pieces in an illustration portfolio, sketches in an illustration portfolio, personal work vs client work portfolio, picture book portfolio, editorial illustration portfolio, comic portfolio pages, concept art portfolio process, rank my illustrations, illustration scoring",
   category: "Illustration Tips",
   tags: ["Portfolio", "Selection", "Scoring", "Body of Work"],
-  coverPlaceholder: true,
+  coverImage: "/blog/how-to-choose-your-best-illustrations.webp",
   publishedAt: "2026-12-01",
   readingMinutes: 7,
   author: { name: "Pictoreka Team", role: "Product" },
@@ -75,6 +75,14 @@ const post: BlogPost = {
     {
       type: "p",
       html: "What a rough can't do is fight a finished piece for the same place. Weigh finals against finals, color roughs against color roughs, then decide how much process your market wants: a children's publisher may enjoy a dummy spread beside its final; an editorial art director rarely needs your thumbnails.",
+    },
+    {
+      type: "image",
+      src: "/blog/how-to-choose-your-best-illustrations-what-each-proves.webp",
+      ratio: "16 / 9",
+      alt: "Three pieces from one illustrator's archive side by side: a finished album cover with three foxes in the snow labeled “Finished”, a sketchbook spread of small pencil thumbnails labeled “Thumbnails”, and a page of fox studies going from realistic to a simplified character labeled “Studies”",
+      caption:
+        "A finished piece, a page of thumbnails and a page of studies each prove something different. Compare each one only with its own kind.",
     },
     {
       type: "h2",
@@ -164,11 +172,11 @@ const post: BlogPost = {
     },
     {
       type: "image",
-      placeholder: true,
-      ratio: "16 / 10",
-      alt: "Pictoreka Library on the Your work tab, ranked through the Editorial lens with the best pieces first and grouped by type and finish: a row of finished editorial illustrations, a row of finished covers and a row of cover roughs labeled “Colour rough”, each tile showing its score",
+      src: "/blog/how-to-choose-your-best-illustrations-editorial-ranking.webp",
+      ratio: "1600 / 921",
+      alt: "Pictoreka Library on the Your work tab, filtered to editorial illustration and ranked through the Editorial lens: the group “Editorial illustration · Finished” with the best-scored pieces first, each tile showing its score",
       caption:
-        "Your work ranked through the Editorial lens, with finished pieces and roughs in separate groups.",
+        "Your work filtered to editorial illustration and ranked through the Editorial lens. The finished pieces form their own group, best first.",
     },
     {
       type: "p",

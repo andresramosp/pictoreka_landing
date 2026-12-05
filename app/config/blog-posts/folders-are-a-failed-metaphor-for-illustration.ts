@@ -13,7 +13,7 @@ const post: BlogPost = {
     "search illustrations by description, ai image search for illustrators, organize illustration references, reference folder organization, semantic image search, find reference images, illustration archive search, organize art references",
   category: "Curation Philosophy",
   tags: ["Illustration Organization", "Search", "References"],
-  coverPlaceholder: true,
+  coverImage: "/blog/folders-are-a-failed-metaphor-for-illustration.webp",
   publishedAt: "2026-12-01",
   readingMinutes: 4,
   author: {
@@ -60,11 +60,11 @@ const post: BlogPost = {
     },
     {
       type: "image",
-      alt: "Pictoreka Search on the demo account for 'a small figure crossing a snowy bridge at dusk', scope Everything, showing a mix of the illustrator's own pieces and references in the results, with the 'Understood as' chips visible",
+      src: "/blog/folders-are-a-failed-metaphor-for-illustration-search.webp",
+      alt: "Pictoreka Search on the demo account for 'an old man sharing a bench with a crow' in Broad mode, scope Everything: the 'Understood as' chips, results mixing the illustrator's own pieces and references, and the matched tags of the selected piece",
       caption:
-        "One description, results from your own work and your references, none of them tagged with those words.",
-      placeholder: true,
-      ratio: "16/9",
+        "'An old man sharing a bench with a crow', searched across Everything: your own pieces and your references in one set of results.",
+      ratio: "1600 / 923",
     },
     {
       type: "h2",
@@ -81,10 +81,11 @@ const post: BlogPost = {
     },
     {
       type: "image",
-      alt: "Pictoreka Search on the demo account: the same query run in Broad, Adaptive and Precise modes, shown as three result rows side by side",
-      caption: "The same query, three kinds of answer.",
-      placeholder: true,
-      ratio: "16/9",
+      src: "/blog/folders-are-a-failed-metaphor-for-illustration-modes.webp",
+      alt: "Pictoreka Search on the demo account with the Broad / Adaptive / Precise switch set to Adaptive, the query 'a visual metaphor for time pressure' in Your work, the 'Understood as' chips time pressure, visual metaphor, melting clock, hourglass with sand running out, racing stopwatch, and results such as a melting pocket watch cover and an hourglass spot",
+      caption:
+        "The mode switch sits next to the query. In Adaptive, 'a visual metaphor for time pressure' was also read as related ideas: a melting clock, an hourglass with sand running out, a racing stopwatch.",
+      ratio: "1600 / 1205",
     },
     {
       type: "h2",

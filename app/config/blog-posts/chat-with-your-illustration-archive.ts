@@ -12,7 +12,7 @@ const post: BlogPost = {
     "chat with your illustrations, ai assistant for illustrators, ai art library chat, ai illustration curation, rank my illustrations, illustration portfolio ai, reference library ai, ai assistant for artists",
   category: "Inside Pictoreka",
   tags: ["Chat", "AI Assistant", "Curation", "References"],
-  coverPlaceholder: true,
+  coverImage: "/blog/chat-with-your-illustration-archive.webp",
   publishedAt: "2026-12-01",
   readingMinutes: 6,
   author: { name: "Pictoreka Team", role: "Product" },
@@ -41,10 +41,10 @@ const post: BlogPost = {
     },
     {
       type: "image",
-      alt: "Pictoreka Chat on the demo account: a question asking for the strongest finished picture book spreads with two characters, ranked by the Picture book lens, and the answer with named groups of pieces",
-      caption: "One sentence that combines search, filters and a ranking lens.",
-      placeholder: true,
-      ratio: "16/9",
+      src: "/blog/chat-with-your-illustration-archive-conversation.webp",
+      alt: "Pictoreka Chat on the demo account, talking about everything: the question “Find my strongest night scenes with animals, and the references closest to them. Group them by mood.” and the answer, with a short text and a first named group of pieces, Enchanted Rituals",
+      caption: "One question that combines a search, a ranking and a comparison with your references, answered in named groups.",
+      ratio: "1600 / 898",
     },
     {
       type: "h2",
@@ -85,11 +85,11 @@ const post: BlogPost = {
     },
     {
       type: "image",
-      alt: "Simple diagram to be drawn: stage one, a researcher gathering pieces with library tools (search, lenses, tags, collections); stage two, a curator looking at the thumbnails and writing the answer in named groups",
+      src: "/blog/chat-with-your-illustration-archive-two-stages.webp",
+      alt: "Diagram of the Chat's two stages: first a researcher gathers pieces with the library's tools (search, ranking by lens, piece info, library walk, tags, collections, portfolios); then a curator looks at those same pieces and writes the answer in named groups, with your work and references marked apart",
       caption:
         "The mechanism, simplified: gather evidence with the library's own tools, then look at the pieces and judge.",
-      placeholder: true,
-      ratio: "16/9",
+      ratio: "1600 / 1000",
     },
     {
       type: "h2",
@@ -111,10 +111,10 @@ const post: BlogPost = {
     },
     {
       type: "image",
-      alt: "Pictoreka Chat on the demo account: a named group of pieces in an answer with its save actions visible, and the basket panel open with several kept pieces",
-      caption: "Keep what you like, then turn it into a collection or a moodboard.",
-      placeholder: true,
-      ratio: "16/9",
+      src: "/blog/chat-with-your-illustration-archive-actions.webp",
+      alt: "A full Chat answer on the demo account: three named groups of pieces (Enchanted Rituals, Peaceful Slumber, Silent Watchers) mixing your work and references, and the suggested actions underneath, such as creating an “Enchanted Rituals” collection",
+      caption: "Every named group can become something: here, the suggested actions under an answer, including a new “Enchanted Rituals” collection.",
+      ratio: "1600 / 1111",
     },
     {
       type: "quote",

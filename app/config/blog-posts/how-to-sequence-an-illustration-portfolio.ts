@@ -13,7 +13,7 @@ const post: BlogPost = {
     "illustration portfolio order, sequence illustration portfolio, picture book portfolio spreads, comic portfolio pages, concept art portfolio process, editorial illustration portfolio, what art directors look for in a portfolio, illustration portfolio pdf, agency portfolio page, first pieces in an illustration portfolio, character sheet in portfolio, portfolio builder for illustrators",
   category: "Illustration Tips",
   tags: ["Portfolio", "Sequencing", "Picture Books", "Comics"],
-  coverPlaceholder: true,
+  coverImage: "/blog/how-to-sequence-an-illustration-portfolio.webp",
   publishedAt: "2026-12-01",
   readingMinutes: 8,
   author: { name: "Pictoreka Team", role: "Product" },
@@ -68,6 +68,14 @@ const post: BlogPost = {
         "The second proves the first wasn't a one-off: same hand, same level of finish, a different subject or setting.",
         "The third widens the offer in a direction you choose: a night scene after two daylight ones, a close-up after two wide shots, a neighboring market you'd like to try.",
       ],
+    },
+    {
+      type: "image",
+      src: "/blog/how-to-sequence-an-illustration-portfolio-first-three.webp",
+      ratio: "16 / 9",
+      alt: "Three editorial illustrations by the same hand in a row, numbered 01 Opener, 02 Proof and 03 Range: a woman looking into a cup of tea where a tiny figure floats, an old man at a desk by the sea holding up a paper boat, and a night scene of clock-faced sheep on a fence above a woman lying awake in bed",
+      caption:
+        "The first three pieces, each with its job: the opener, a second piece in the same hand on a different subject, and a night scene to widen the offer.",
     },
     {
       type: "p",
@@ -204,11 +212,11 @@ const post: BlogPost = {
     },
     {
       type: "image",
-      placeholder: true,
-      ratio: "16 / 10",
-      alt: "Pictoreka Portfolio Builder showing a Narrative-mode draft of consecutive picture book spreads in a justified three-column grid, with the export menu (PDF, JPEG, ZIP) open",
+      src: "/blog/how-to-sequence-an-illustration-portfolio-builder.webp",
+      ratio: "1600 / 1000",
+      alt: "Pictoreka Portfolio Builder with a 20-piece portfolio of the illustrator's covers and posters in a justified five-column grid, the Add pieces, Export and Share buttons above it and the Columns selector set to 5 below",
       caption:
-        "A Narrative draft in the Portfolio Builder, waiting to be put in order by hand before export.",
+        "A 20-piece portfolio built in Visual coherence mode, open in the Portfolio Builder: the order is yours to set in the grid before you export or share it.",
     },
     {
       type: "cta",

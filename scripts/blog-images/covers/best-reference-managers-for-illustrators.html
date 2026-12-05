@@ -1,0 +1,63 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="../base.css">
+<style>
+  .board {
+    position: absolute; left: 0; right: 0; top: 50%;
+    transform: translateY(-50%);
+    display: flex; flex-direction: column; gap: 46px;
+  }
+  .row { display: flex; gap: 18px; }
+  .row.r1 .slot { height: 300px; flex: 1; }
+  .row.r2 .slot { height: 330px; }
+  .row.r2 .s-are, .row.r2 .s-bridge { flex: 0 0 196px; }
+  .row.r2 .s-picto { flex: 1; }
+  .slot { position: relative; }
+  .slot .tile { position: absolute; inset: 0; }
+  .slot > .chip {
+    position: absolute; left: 50%; bottom: -20px; transform: translateX(-50%);
+    z-index: 3; font-size: 19px;
+  }
+  .s-picto .tile { background: var(--card); padding: 10px; display: flex; flex-direction: column; gap: 10px; border: 2px solid var(--ultra); }
+  .s-picto .half { position: relative; flex: 1; overflow: hidden; border-radius: 14px; }
+  .s-picto .half img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .s-picto .tag {
+    position: absolute; left: 10px; top: 10px;
+    font-size: 13px; font-weight: 700; letter-spacing: .02em;
+    padding: 5px 10px; border-radius: 999px; background: rgba(255,253,248,.94); color: var(--ink);
+  }
+  .s-picto .tag.w { color: var(--verm); }
+</style>
+</head>
+<body class="cover">
+  <div class="text">
+    <span class="eyebrow">Comparisons</span>
+    <h1><em>Reference managers</em> for illustrators</h1>
+    <p class="sub">Seven tools, four jobs: collecting, looking, finding and choosing.</p>
+  </div>
+
+  <div class="stage">
+    <div class="board">
+      <div class="row r1">
+        <div class="slot"><div class="tile"><img src="../../../../demo-images/references/4 Drawing, picture books & painting/R10_01_draped-standing.png" style="object-position: 50% 30%"></div><span class="chip">PureRef</span></div>
+        <div class="slot"><div class="tile"><img src="../../../../demo-images/references/5 Concept, digital, abstract & pixel/R15_06_3d-wizard-girl.png" style="object-position: 50% 40%"></div><span class="chip">Eagle</span></div>
+        <div class="slot"><div class="tile"><img src="../../../../demo-images/references/4 Drawing, picture books & painting/R11_02_bear-bakery.png"></div><span class="chip">Milanote</span></div>
+        <div class="slot"><div class="tile"><img src="../../../../demo-images/references/5 Concept, digital, abstract & pixel/R13_14_cliff-city.png" style="object-position: 45% 50%"></div><span class="chip">Pinterest</span></div>
+      </div>
+      <div class="row r2">
+        <div class="slot s-are"><div class="tile"><img src="../../../../demo-images/references/3 Comics, satire & prints/R08_01_rooftops-moon.png" style="object-position: 60% 50%"></div><span class="chip">Are.na</span></div>
+        <div class="slot s-bridge"><div class="tile"><img src="../../../../demo-images/your-work/batch-2/4 Editorial & spots/W3_24_editorial_silence.png" style="object-position: 50% 40%"></div><span class="chip">Adobe Bridge</span></div>
+        <div class="slot s-picto">
+          <div class="tile">
+            <div class="half"><img src="../../../../demo-images/your-work/batch-2/3 Infographics & concept art/W8_01_creature_beetle-knight.png" style="object-position: 50% 55%"><span class="tag w">Your work</span></div>
+            <div class="half"><img src="../../../../demo-images/references/3 Comics, satire & prints/R09_06_fox-lanterns.png" style="object-position: 30% 60%"><span class="tag">Reference</span></div>
+          </div>
+          <span class="chip ultra">Pictoreka</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

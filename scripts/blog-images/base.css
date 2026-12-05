@@ -1,0 +1,152 @@
+/* Shared look for blog covers and diagrams (Pictoreka brand: paper, ultramarine, vermilion).
+   Covers are 1600x1000 (16:10, the blog card). The article page crops them to 16:8.5,
+   which cuts 75px from top and bottom: keep everything that matters between y=110 and y=890. */
+@import url("https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Inter:wght@400;500;600;700&display=block");
+
+:root {
+  --ultra: #2f3fd8;
+  --ultra-soft: #e4e6fb;
+  --verm: #d9481f;
+  --ink: #161a33;
+  --ink-2: #4a4f6a;
+  --ink-3: #7a7f98;
+  --paper: #f5efe4;
+  --paper-2: #ebe3d4;
+  --card: #fffdf8;
+  --line: rgba(22, 26, 51, 0.12);
+  --shadow: 0 1px 0 rgba(22, 26, 51, 0.06), 0 22px 48px -26px rgba(22, 26, 51, 0.5);
+  --display: "Bricolage Grotesque", Inter, system-ui, sans-serif;
+  --body: Inter, system-ui, sans-serif;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+html, body { overflow: hidden; }
+
+body {
+  position: relative;
+  background: var(--paper);
+  font-family: var(--body);
+  color: var(--ink);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* faint paper grain */
+body::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: radial-gradient(rgba(22, 26, 51, 0.045) 1px, transparent 1px);
+  background-size: 6px 6px;
+  pointer-events: none;
+}
+
+/* ---------- Cover layout ---------- */
+body.cover { width: 1600px; height: 1000px; }
+
+.cover .text {
+  position: absolute;
+  left: 110px;
+  top: 110px;
+  bottom: 110px;
+  width: 640px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  z-index: 2;
+}
+
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--verm);
+}
+.eyebrow::before {
+  content: "";
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: var(--verm);
+}
+
+.cover h1 {
+  margin-top: 30px;
+  font-family: var(--display);
+  font-weight: 700;
+  font-size: 82px;
+  line-height: 1.0;
+  letter-spacing: -0.035em;
+  text-wrap: balance;
+}
+.cover h1 em { font-style: normal; color: var(--ultra); }
+
+.cover .sub {
+  margin-top: 30px;
+  font-size: 27px;
+  line-height: 1.42;
+  font-weight: 500;
+  color: var(--ink-2);
+  max-width: 600px;
+}
+
+/* Right-hand stage; each cover fills it as it likes. */
+.cover .stage {
+  position: absolute;
+  left: 820px;
+  right: 90px;
+  top: 110px;
+  bottom: 110px;
+}
+
+/* ---------- Building blocks ---------- */
+.tile {
+  position: absolute;
+  overflow: hidden;
+  border-radius: 22px;
+  background: var(--paper-2);
+  box-shadow: var(--shadow);
+}
+.tile img { display: block; width: 100%; height: 100%; object-fit: cover; }
+
+.card {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 22px;
+  box-shadow: var(--shadow);
+}
+
+.chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 16px;
+  border-radius: 999px;
+  font-size: 18px;
+  font-weight: 600;
+  background: var(--card);
+  color: var(--ink);
+  border: 1px solid var(--line);
+  box-shadow: 0 8px 20px -14px rgba(22, 26, 51, 0.5);
+  white-space: nowrap;
+}
+.chip.ultra { background: var(--ultra); color: #fff; border-color: transparent; }
+.chip.verm { background: var(--verm); color: #fff; border-color: transparent; }
+
+.label {
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--ink-3);
+}
+
+.dot { position: absolute; border-radius: 50%; background: var(--verm); }
+
+/* ---------- Diagram / figure layout (inside the articles) ---------- */
+body.figure { width: 1600px; height: 900px; }
+body.figure.r1610 { height: 1000px; }

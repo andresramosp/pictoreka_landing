@@ -1,0 +1,71 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="../base.css">
+<style>
+  .bubble {
+    position: absolute; right: 0; top: 40px; width: 560px;
+    padding: 34px 40px 36px;
+    background: var(--ultra); color: #fff;
+    border-radius: 30px 30px 8px 30px;
+    box-shadow: var(--shadow);
+    font-family: var(--display); font-weight: 600;
+    font-size: 40px; line-height: 1.12; letter-spacing: -0.02em;
+  }
+  .bubble .q { color: rgba(255,255,255,.55); }
+  .fork { position: absolute; left: 0; right: 0; top: 210px; height: 90px; }
+  .fork svg { width: 100%; height: 100%; overflow: visible; }
+  .group {
+    position: absolute; top: 300px; width: 334px; padding: 22px 20px 20px;
+  }
+  .group.work { left: 0; }
+  .group.refs { right: 0; }
+  .group .head { display: flex; align-items: center; gap: 10px; margin-bottom: 16px; }
+  .group .sw { width: 12px; height: 12px; border-radius: 3px; }
+  .group.work .sw { background: var(--verm); }
+  .group.refs .sw { background: var(--ultra); }
+  .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+  .grid .tile { position: relative; height: 176px; border-radius: 16px; box-shadow: 0 10px 24px -18px rgba(22,26,51,.6); }
+  .group.refs .tile { box-shadow: 0 0 0 1px rgba(22,26,51,.10), 0 12px 24px -14px rgba(22,26,51,.55); }
+</style>
+</head>
+<body class="cover">
+  <div class="text">
+    <span class="eyebrow">Inside Pictoreka</span>
+    <h1>A conversation with your <em>whole archive</em></h1>
+    <p class="sub">Ask your whole library, with your work and references always kept apart.</p>
+  </div>
+
+  <div class="stage">
+    <div class="bubble"><span class="q">“</span>What do I actually keep drawing?<span class="q">”</span></div>
+
+    <div class="fork">
+      <svg viewBox="0 0 690 90" preserveAspectRatio="none">
+        <path d="M 420 0 L 420 30 Q 420 45 405 45 L 182 45 Q 167 45 167 60 L 167 90" fill="none" stroke="rgba(47,63,216,.45)" stroke-width="3" stroke-dasharray="8 8"/>
+        <path d="M 420 30 Q 420 45 435 45 L 508 45 Q 523 45 523 60 L 523 90" fill="none" stroke="rgba(47,63,216,.45)" stroke-width="3" stroke-dasharray="8 8"/>
+      </svg>
+    </div>
+
+    <div class="card group work">
+      <div class="head"><span class="sw"></span><span class="label">Your work</span></div>
+      <div class="grid">
+        <div class="tile"><img src="../../../../demo-images/your-work/batch-2/2 Posters/W5_23_owl-walk.png"></div>
+        <div class="tile"><img src="../../../../demo-images/your-work/batch-2/1 Covers & lettering/W6_08_night-for-dreamers.png"></div>
+        <div class="tile"><img src="../../../../demo-images/your-work/batch-2/4 Editorial & spots/W3_30_editorial_library-lighthouse.png"></div>
+        <div class="tile"><img src="../../../../demo-images/your-work/batch-2/2 Posters/W5_18_lantern-workshop.png" style="object-position:center 8%"></div>
+      </div>
+    </div>
+
+    <div class="card group refs">
+      <div class="head"><span class="sw"></span><span class="label">References</span></div>
+      <div class="grid">
+        <div class="tile"><img src="../../../../demo-images/references/2 Infographics, science & covers/R04_15_bubo.png" style="object-position:center 60%"></div>
+        <div class="tile"><img src="../../../../demo-images/references/2 Infographics, science & covers/R04_13_vulpes-skeleton.png" style="object-position:12% center"></div>
+        <div class="tile"><img src="../../../../demo-images/references/2 Infographics, science & covers/R04_18_lighthouse-section.png" style="object-position:center top"></div>
+        <div class="tile"><img src="../../../../demo-images/references/2 Infographics, science & covers/R04_12_corvus.png" style="object-position:center 70%"></div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

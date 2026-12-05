@@ -1,0 +1,68 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="../base.css">
+<style>
+  .shelf { position: absolute; left: 0; right: 0; height: 140px; }
+  .shelf.s1 { top: 0; }
+  .shelf.s2 { top: 160px; }
+  .shelf.s3 { top: 320px; }
+  .shelf.s4 { top: 480px; }
+  .shelf.s5 { top: 640px; }
+  .shelf .name {
+    position: absolute; left: 0; top: 0; bottom: 0; width: 172px;
+    display: flex; align-items: center;
+    border-right: 3px dashed rgba(217,72,31,.45);
+  }
+  .shelf .name .label { color: var(--ink-2); font-size: 16px; }
+  .shelf .tile { top: 0; width: 154px; height: 140px; border-radius: 18px; }
+  .shelf .t1 { left: 196px; }
+  .shelf .t2 { left: 364px; }
+  .shelf .t3 { left: 532px; }
+  .tile.top img { object-position: 50% 0%; }
+  .tile.pick::after { content: ""; position: absolute; inset: 0; border-radius: inherit;
+    border: 6px solid var(--ultra); box-shadow: inset 0 0 0 3px #fff; }
+</style>
+</head>
+<body class="cover">
+  <div class="text">
+    <span class="eyebrow">Illustration Tips</span>
+    <h1>Choosing entries<br><em>by category</em></h1>
+    <p class="sub">Sort your pieces by the job they did before you weigh which is best.</p>
+  </div>
+
+  <div class="stage">
+    <div class="shelf s1">
+      <div class="name"><span class="label">Books</span></div>
+      <div class="tile t1 top"><img src="../../../../demo-images/your-work/batch-2/1 Covers & lettering/W2_03_cover_paper-dragon.png"></div>
+      <div class="tile t2 top pick"><img src="../../../../demo-images/your-work/batch-2/1 Covers & lettering/W2_05_cover_captain-marmalade.png"></div>
+      <div class="tile t3 top"><img src="../../../../demo-images/your-work/batch-2/1 Covers & lettering/W2_06_cover_moon-bakery.png"></div>
+    </div>
+    <div class="shelf s2">
+      <div class="name"><span class="label">Editorial</span></div>
+      <div class="tile t1 pick"><img src="../../../../demo-images/your-work/batch-2/4 Editorial & spots/W3_12_editorial_memory-drawers.png"></div>
+      <div class="tile t2"><img src="../../../../demo-images/your-work/batch-2/4 Editorial & spots/W3_29_editorial_15-minute-city.png"></div>
+      <div class="tile t3"><img src="../../../../demo-images/your-work/batch-2/4 Editorial & spots/W3_07_editorial_insomnia-clocks.png"></div>
+    </div>
+    <div class="shelf s3">
+      <div class="name"><span class="label">Advertising</span></div>
+      <div class="tile t1 top"><img src="../../../../demo-images/your-work/batch-2/2 Posters/W5_04_night-of-lanterns.png"></div>
+      <div class="tile t2 top"><img src="../../../../demo-images/your-work/batch-2/2 Posters/W5_10_comic-arts-weekend.png"></div>
+      <div class="tile t3 top pick"><img src="../../../../demo-images/your-work/batch-2/2 Posters/W5_07_puppet-theatre.png"></div>
+    </div>
+    <div class="shelf s4">
+      <div class="name"><span class="label">Concept art</span></div>
+      <div class="tile t1"><img src="../../../../demo-images/your-work/batch-2/3 Infographics & concept art/W8_09_env_lamp-forest.png"></div>
+      <div class="tile t2 pick"><img src="../../../../demo-images/your-work/batch-2/3 Infographics & concept art/W8_04_creature_crystal-fox.png"></div>
+      <div class="tile t3"><img src="../../../../demo-images/your-work/batch-2/3 Infographics & concept art/W8_10_env_clocktower-interior.png"></div>
+    </div>
+    <div class="shelf s5">
+      <div class="name"><span class="label">Self-initiated</span></div>
+      <div class="tile t1 pick"><img src="../../../../demo-images/your-work/batch-2/5 Sketchbook, patterns & early work/W10_01_pattern_foxes-lamps.png"></div>
+      <div class="tile t2"><img src="../../../../demo-images/your-work/batch-2/5 Sketchbook, patterns & early work/W9_19_photo_train-window.png"></div>
+      <div class="tile t3 top"><img src="../../../../demo-images/your-work/batch-2/1 Covers & lettering/W6_05_stay-up-late.png"></div>
+    </div>
+  </div>
+</body>
+</html>

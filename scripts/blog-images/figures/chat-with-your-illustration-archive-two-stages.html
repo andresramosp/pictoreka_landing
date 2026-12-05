@@ -1,0 +1,139 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="../base.css">
+<style>
+  .stage-card {
+    position: absolute; top: 70px; bottom: 130px; width: 660px;
+    padding: 44px 44px 40px;
+    display: flex; flex-direction: column;
+  }
+  .s1 { left: 80px; }
+  .s2 { right: 80px; }
+  .step {
+    display: inline-flex; align-items: center; gap: 10px;
+    font-size: 17px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase;
+    color: var(--verm);
+  }
+  .step .n {
+    width: 30px; height: 30px; border-radius: 50%; background: var(--verm); color: #fff;
+    display: inline-flex; align-items: center; justify-content: center; letter-spacing: 0; font-size: 16px;
+  }
+  h2 {
+    margin-top: 16px; font-family: var(--display); font-weight: 700; font-size: 50px;
+    letter-spacing: -0.03em; line-height: 1;
+  }
+  .desc { margin-top: 14px; font-size: 24px; line-height: 1.4; color: var(--ink-2); font-weight: 500; }
+  .sec { margin-top: 24px; margin-bottom: 14px; }
+  .chips { display: flex; flex-wrap: wrap; gap: 10px; }
+  .chips .chip { font-size: 20px; }
+  .chips .chip.ultra-soft { background: var(--ultra-soft); color: var(--ultra); border-color: transparent; }
+
+  .pile { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+  .th { position: relative; aspect-ratio: 1 / 1; border-radius: 14px; overflow: hidden; background: var(--paper-2);
+        box-shadow: 0 10px 22px -16px rgba(22,26,51,.65); }
+  .th img { display: block; width: 100%; height: 100%; object-fit: cover; }
+  .th::after { content: ""; position: absolute; left: 9px; top: 9px; width: 16px; height: 16px; border-radius: 50%;
+               border: 2px solid #fff; box-shadow: 0 1px 4px rgba(0,0,0,.35); }
+  .th.w::after { background: var(--verm); }
+  .th.r::after { background: var(--ink-3); }
+  .pile .th:nth-child(odd) { transform: rotate(-2deg); }
+  .pile .th:nth-child(4n+2) { transform: rotate(1.5deg) translateY(4px); }
+
+  .bars { display: flex; flex-direction: column; gap: 12px; }
+  .bars span { height: 13px; border-radius: 7px; background: rgba(22,26,51,.13); }
+  .group { margin-top: 16px; padding: 16px 18px 18px; border-radius: 18px; border: 1px solid var(--line); background: #fff; }
+  .group .gh { display: flex; align-items: center; gap: 10px; margin-bottom: 12px; }
+  .group .gh .bar { width: 150px; height: 13px; border-radius: 7px; background: var(--ink); opacity: .75; }
+  .group .gh .label { font-size: 13px; }
+  .group .row { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
+
+  .arrow {
+    position: absolute; left: 740px; top: 440px; width: 120px; height: 60px;
+    display: flex; align-items: center; justify-content: center;
+  }
+  .arrow .c {
+    width: 64px; height: 64px; border-radius: 50%; background: var(--ultra); color: #fff;
+    display: flex; align-items: center; justify-content: center; box-shadow: var(--shadow);
+  }
+  .legend {
+    position: absolute; left: 0; right: 0; bottom: 52px;
+    display: flex; justify-content: center; gap: 34px; font-size: 22px; font-weight: 600; color: var(--ink-2);
+  }
+  .legend span { display: inline-flex; align-items: center; gap: 10px; }
+  .legend i { width: 16px; height: 16px; border-radius: 50%; display: inline-block; }
+.note { margin-top: auto; display: flex; align-items: center; gap: 12px; font-size: 21px; font-weight: 600; color: var(--verm); }
+  .note::before { content: ""; flex: none; width: 34px; border-top: 3px dashed rgba(217,72,31,.7); }
+  .pile { margin-bottom: 24px; }
+  .th.r { box-shadow: 0 0 0 1px rgba(22,26,51,.10), 0 10px 22px -16px rgba(22,26,51,.65); }
+</style>
+</head>
+<body class="figure r1610">
+  <div class="card stage-card s1">
+    <span class="step"><span class="n">1</span>Gather evidence</span>
+    <h2>The researcher</h2>
+    <p class="desc">Works with the library's own tools, combining them until it has something solid.</p>
+
+    <div class="label sec">Library tools</div>
+    <div class="chips">
+      <span class="chip ultra-soft">Search</span>
+      <span class="chip ultra-soft">Ranking by lens</span>
+      <span class="chip ultra-soft">Piece info</span>
+      <span class="chip ultra-soft">Library walk</span>
+      <span class="chip ultra-soft">Tags</span>
+      <span class="chip ultra-soft">Collections</span>
+      <span class="chip ultra-soft">Portfolios</span>
+    </div>
+
+    <div class="label sec">Pieces the tools returned</div>
+    <div class="pile">
+      <div class="th w"><img src="../../../../demo-images/your-work/batch-2/1 Covers & lettering/W6_08_night-for-dreamers.png"></div>
+      <div class="th r"><img src="../../../../demo-images/references/2 Infographics, science & covers/R04_13_vulpes-skeleton.png" style="object-position:12% center"></div>
+      <div class="th w"><img src="../../../../demo-images/your-work/batch-2/5 Sketchbook, patterns & early work/W10_01_pattern_foxes-lamps.png"></div>
+      <div class="th r"><img src="../../../../demo-images/references/2 Infographics, science & covers/R04_12_corvus.png" style="object-position:center 62%"></div>
+      <div class="th w"><img src="../../../../demo-images/your-work/batch-2/2 Posters/W5_45_night-creatures-exhibition.png"></div>
+      <div class="th r"><img src="../../../../demo-images/references/2 Infographics, science & covers/R04_15_bubo.png" style="object-position:center 25%"></div>
+      <div class="th w"><img src="../../../../demo-images/your-work/batch-2/3 Infographics & concept art/W8_02_creature_moth-lamplighter.png" style="object-position:30% center"></div>
+      <div class="th r"><img src="../../../../demo-images/references/2 Infographics, science & covers/R04_11_lepidoptera.png" style="object-position:center 30%"></div>
+    </div>
+    <p class="note">Only these pieces can appear in the answer</p>
+  </div>
+
+  <div class="arrow"><div class="c">
+    <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg>
+  </div></div>
+
+  <div class="card stage-card s2">
+    <span class="step"><span class="n">2</span>Look and judge</span>
+    <h2>The curator</h2>
+    <p class="desc">Looks at those pieces as images, compares them side by side and writes the answer.</p>
+
+    <div class="label sec">The answer</div>
+    <div class="bars"><span style="width:100%"></span><span style="width:92%"></span><span style="width:58%"></span></div>
+
+    <div class="group">
+      <div class="gh"><span class="bar"></span><span class="label">Named group</span></div>
+      <div class="row">
+        <div class="th w"><img src="../../../../demo-images/your-work/batch-2/1 Covers & lettering/W6_08_night-for-dreamers.png"></div>
+        <div class="th w"><img src="../../../../demo-images/your-work/batch-2/5 Sketchbook, patterns & early work/W10_01_pattern_foxes-lamps.png"></div>
+        <div class="th r"><img src="../../../../demo-images/references/2 Infographics, science & covers/R04_13_vulpes-skeleton.png" style="object-position:12% center"></div>
+      </div>
+    </div>
+    <div class="group">
+      <div class="gh"><span class="bar" style="width:120px"></span><span class="label">Named group</span></div>
+      <div class="row">
+        <div class="th w"><img src="../../../../demo-images/your-work/batch-2/2 Posters/W5_45_night-creatures-exhibition.png"></div>
+        <div class="th w"><img src="../../../../demo-images/your-work/batch-2/3 Infographics & concept art/W8_02_creature_moth-lamplighter.png" style="object-position:30% center"></div>
+        <div class="th r"><img src="../../../../demo-images/references/2 Infographics, science & covers/R04_15_bubo.png" style="object-position:center 25%"></div>
+        <div class="th r"><img src="../../../../demo-images/references/2 Infographics, science & covers/R04_11_lepidoptera.png" style="object-position:center 30%"></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="legend">
+    <span><i style="background:var(--verm)"></i>Your work</span>
+    <span><i style="background:var(--ink-3)"></i>Reference</span>
+  </div>
+</body>
+</html>

@@ -1,0 +1,42 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="../base.css">
+<style>
+  .cols { position: absolute; left: 80px; right: 80px; top: 100px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px; }
+  .col { position: relative; }
+  .col .tile { position: relative; width: 100%; height: 400px; }
+  .col .label { display: block; margin-top: 34px; color: var(--verm); }
+  .col h2 { margin-top: 12px; font-family: var(--display); font-weight: 700; font-size: 36px; line-height: 1.1; text-wrap: balance; letter-spacing: -0.025em; }
+  .col h2 em { font-style: normal; color: var(--ultra); }
+  .foot { position: absolute; left: 80px; right: 80px; bottom: 120px; display: flex; align-items: center; gap: 18px; }
+  .foot .rule { flex: 1; height: 0; border-top: 3px dashed rgba(217,72,31,.55); }
+  .foot .chip { font-size: 22px; padding: 10px 20px; }
+</style>
+</head>
+<body class="figure">
+  <div class="cols">
+    <div class="col">
+      <div class="tile"><img src="../../../../demo-images/your-work/batch-2/1 Covers & lettering/W2_15_album_winter-foxes.png"></div>
+      <span class="label">Finished</span>
+      <h2>Shows what you'll <em>deliver</em></h2>
+    </div>
+    <div class="col">
+      <div class="tile"><img src="../../../../demo-images/your-work/batch-2/5 Sketchbook, patterns & early work/W9_17_photo_thumbnails.png"></div>
+      <span class="label">Thumbnails</span>
+      <h2>Shows how you <em>solve a layout</em></h2>
+    </div>
+    <div class="col">
+      <div class="tile"><img src="../../../../demo-images/your-work/batch-2/5 Sketchbook, patterns & early work/W9_04_scan_fox-studies.png"></div>
+      <span class="label">Studies</span>
+      <h2>Shows how a <em>design evolved</em></h2>
+    </div>
+  </div>
+  <div class="foot">
+    <span class="rule"></span>
+    <span class="chip verm">Weigh finals against finals, sketches against sketches</span>
+    <span class="rule"></span>
+  </div>
+</body>
+</html>

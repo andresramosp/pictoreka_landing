@@ -1,0 +1,61 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="../base.css">
+<style>
+  .panel { position: absolute; top: 112px; }
+  .cell.top img { object-position: 50% 0%; }
+  .panel > .label { display: block; height: 54px; color: var(--ink); font-size: 24px; letter-spacing: .1em; white-space: nowrap; }
+  .panel > .label b { color: var(--verm); font-family: var(--display); font-size: 32px; margin-right: 10px; letter-spacing: 0; }
+  .small { left: 110px; width: 600px; }
+  .grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
+  .cell { aspect-ratio: 1; border-radius: 12px; overflow: hidden; background: var(--paper-2);
+          box-shadow: 0 10px 22px -16px rgba(22,26,51,.55); }
+  .cell img { display: block; width: 100%; height: 100%; object-fit: cover; }
+  .cell.pick { outline: 4px solid var(--ultra); outline-offset: 3px; }
+  .large { left: 830px; right: 110px; }
+  .large .tile { position: relative; width: 455px; height: 603px; border-radius: 18px; }
+  .detail { position: absolute; left: 330px; top: 340px; width: 344px; padding: 12px; }
+  .detail .crop { width: 320px; height: 240px; border-radius: 12px; overflow: hidden; position: relative; }
+  .detail .crop img { position: absolute; width: 787px; height: auto; left: -122px; top: -468px; max-width: none; }
+  .detail .cap { margin: 10px 4px 2px; font-size: 22px; font-weight: 600; color: var(--ink-2); }
+  .arrow { position: absolute; left: 730px; top: 438px; width: 80px; height: 0;
+           border-top: 3px dashed rgba(217,72,31,.6); }
+  .arrow::after { content: ""; position: absolute; right: -4px; top: -9px; border-left: 14px solid rgba(217,72,31,.8);
+                  border-top: 7.5px solid transparent; border-bottom: 7.5px solid transparent; }
+</style>
+</head>
+<body class="figure">
+  <div class="panel small">
+    <span class="label"><b>1</b>Small, among other entries</span>
+    <div class="grid">
+      <div class="cell top"><img src="../../../../demo-images/your-work/batch-2/1 Covers & lettering/W2_03_cover_paper-dragon.png"></div>
+      <div class="cell"><img src="../../../../demo-images/your-work/batch-2/4 Editorial & spots/W3_05_editorial_urban-loneliness.png"></div>
+      <div class="cell top"><img src="../../../../demo-images/your-work/batch-2/2 Posters/W5_01_hillside-story-festival.png"></div>
+      <div class="cell"><img src="../../../../demo-images/your-work/batch-2/3 Infographics & concept art/W8_07_env_hillside-village-night.png"></div>
+      <div class="cell"><img src="../../../../demo-images/your-work/batch-2/4 Editorial & spots/W3_09_editorial_notifications.png"></div>
+      <div class="cell top"><img src="../../../../demo-images/your-work/batch-2/1 Covers & lettering/W6_06_make-the-thing.png"></div>
+      <div class="cell pick"><img src="../../../../demo-images/your-work/batch-2/3 Infographics & concept art/W7_01_how-a-lighthouse-works.png"></div>
+      <div class="cell"><img src="../../../../demo-images/your-work/batch-2/5 Sketchbook, patterns & early work/W10_04_pattern_crows-moons.png"></div>
+      <div class="cell top"><img src="../../../../demo-images/your-work/batch-2/2 Posters/W5_08_summer-reading-club.png"></div>
+      <div class="cell"><img src="../../../../demo-images/your-work/batch-2/3 Infographics & concept art/W8_03_creature_ant-miner.png"></div>
+      <div class="cell top"><img src="../../../../demo-images/your-work/batch-2/1 Covers & lettering/W2_10_cover_house-in-a-bottle.png"></div>
+      <div class="cell"><img src="../../../../demo-images/your-work/batch-2/4 Editorial & spots/W3_10_editorial_retirement.png"></div>
+      <div class="cell"><img src="../../../../demo-images/your-work/batch-2/5 Sketchbook, patterns & early work/W9_16_photo_lighthouse-studies.png"></div>
+      <div class="cell top"><img src="../../../../demo-images/your-work/batch-2/2 Posters/W5_14_astronomy-night.png"></div>
+      <div class="cell"><img src="../../../../demo-images/your-work/batch-2/4 Editorial & spots/W3_02_editorial_climate-anxiety.png"></div>
+      <div class="cell top"><img src="../../../../demo-images/your-work/batch-2/1 Covers & lettering/W2_12_cover_patient-gardener.png"></div>
+    </div>
+  </div>
+  <div class="arrow"></div>
+  <div class="panel large">
+    <span class="label"><b>2</b>Large, at print size</span>
+    <div class="tile"><img src="../../../../demo-images/your-work/batch-2/3 Infographics & concept art/W7_01_how-a-lighthouse-works.png"></div>
+    <div class="card detail">
+      <div class="crop"><img src="../../../../demo-images/your-work/batch-2/3 Infographics & concept art/W7_01_how-a-lighthouse-works.png"></div>
+      <div class="cap">Small lettering, close up</div>
+    </div>
+  </div>
+</body>
+</html>

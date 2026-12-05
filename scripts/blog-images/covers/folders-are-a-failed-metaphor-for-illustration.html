@@ -1,0 +1,115 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="../base.css">
+<style>
+  /* Top: pieces stuffed into folders whose names say nothing about them */
+  .filed { position: absolute; left: 0; right: 0; top: 0; height: 290px; }
+  .filed > .label { position: absolute; left: 0; top: 0; }
+  .folder { position: absolute; top: 38px; width: 214px; height: 252px; }
+  .folder.f1 { left: 0; }
+  .folder.f2 { left: 238px; }
+  .folder.f3 { left: 476px; }
+  .folder .tab {
+    position: absolute; left: 0; top: 0; height: 46px; padding: 0 18px;
+    max-width: 190px;
+    display: flex; align-items: center;
+    background: #d9c9a8; border-radius: 14px 14px 0 0;
+    font-size: 16px; font-weight: 600; color: #5b4a2c; white-space: nowrap;
+  }
+  .folder .back {
+    position: absolute; left: 0; right: 0; top: 36px; bottom: 0;
+    background: #d9c9a8; border-radius: 0 18px 18px 18px;
+    box-shadow: var(--shadow);
+  }
+  .folder .tile { left: 22px; right: 22px; top: 58px; height: 180px; border-radius: 12px; }
+  .folder.f1 .tile { transform: rotate(-4deg); }
+  .folder.f2 .tile { transform: rotate(3deg); }
+  .folder.f3 .tile { transform: rotate(-2deg); }
+  .folder .front {
+    position: absolute; left: 0; right: 0; top: 150px; bottom: 0;
+    background: linear-gradient(180deg, #e9dcc0 0%, #e2d3b4 100%);
+    border-radius: 10px 10px 18px 18px;
+    box-shadow: 0 -10px 22px -16px rgba(22, 26, 51, .45);
+  }
+  .folder .front::after {
+    content: ""; position: absolute; left: 22px; right: 22px; top: 22px; height: 0;
+    border-top: 2px solid rgba(91, 74, 44, .18);
+  }
+
+  /* Middle: the description, typed */
+  .query {
+    position: absolute; left: 0; right: 0; top: 322px; height: 88px;
+    display: flex; align-items: center; gap: 20px; padding: 0 30px;
+    border: 2.5px solid var(--ultra);
+  }
+  .query svg { flex: none; }
+  .query .q {
+    font-size: 27px; font-weight: 500; color: var(--ink); white-space: nowrap;
+  }
+  .query .caret {
+    display: inline-block; width: 3px; height: 32px; margin-left: 4px;
+    background: var(--ultra); vertical-align: -6px;
+  }
+
+  /* Bottom: the same pieces, found */
+  .found { position: absolute; left: 0; right: 0; bottom: 0; height: 330px; }
+  .found > .label { position: absolute; left: 0; top: 0; }
+  .found .tile { top: 38px; height: 292px; }
+  .found .t1 { left: 0; width: 230px; }
+  .found .t2 { left: 254px; width: 200px; }
+  .found .t3 { left: 478px; width: 212px; }
+  .found .tile .chip {
+    position: absolute; left: 12px; bottom: 12px; font-size: 15px; padding: 6px 12px;
+  }
+  .found .tile .chip i { width: 9px; height: 9px; border-radius: 50%; display: inline-block; }
+  .found .tile .chip i.work { background: var(--verm); }
+  .found .tile .chip i.ref { background: var(--ultra); }
+  .found .t3 img { object-fit: cover; transform: scale(1.25); transform-origin: 50% 45%; }
+</style>
+</head>
+<body class="cover">
+  <div class="text">
+    <span class="eyebrow">Curation Philosophy</span>
+    <h1>Folders are a <em>failed metaphor</em></h1>
+    <p class="sub">Find pieces and references by describing them, not by where you filed them.</p>
+  </div>
+
+  <div class="stage">
+    <div class="filed">
+      <span class="label">Filed in folders</span>
+      <div class="folder f1">
+        <div class="tab">Early work</div>
+        <div class="back"></div>
+        <div class="tile"><img src="../../../../demo-images/your-work/batch-2/5 Sketchbook, patterns & early work/W11_02_early_lighthouse-sunset.png"></div>
+        <div class="front"></div>
+      </div>
+      <div class="folder f2">
+        <div class="tab">Saved posters</div>
+        <div class="back"></div>
+        <div class="tile"><img src="../../../../demo-images/references/1 Posters & type/R01_08_steamship-lighthouse.png" style="object-position: 50% 0%"></div>
+        <div class="front"></div>
+      </div>
+      <div class="folder f3">
+        <div class="tab">Spots 2024</div>
+        <div class="back"></div>
+        <div class="tile"><img src="../../../../demo-images/your-work/batch-2/4 Editorial & spots/W3_42_spot_tiny-lighthouse.png"></div>
+        <div class="front"></div>
+      </div>
+    </div>
+
+    <div class="query card">
+      <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#2f3fd8" stroke-width="2.4" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="7"/><path d="M16 16l5.5 5.5"/></svg>
+      <span class="q">“a red-and-white lighthouse on the rocks”<span class="caret"></span></span>
+    </div>
+
+    <div class="found">
+      <span class="label">Found by description</span>
+      <div class="tile t1"><img src="../../../../demo-images/your-work/batch-2/5 Sketchbook, patterns & early work/W11_02_early_lighthouse-sunset.png"><span class="chip"><i class="work"></i>Your work</span></div>
+      <div class="tile t2"><img src="../../../../demo-images/references/1 Posters & type/R01_08_steamship-lighthouse.png"><span class="chip"><i class="ref"></i>Reference</span></div>
+      <div class="tile t3"><img src="../../../../demo-images/your-work/batch-2/4 Editorial & spots/W3_42_spot_tiny-lighthouse.png"><span class="chip"><i class="work"></i>Your work</span></div>
+    </div>
+  </div>
+</body>
+</html>

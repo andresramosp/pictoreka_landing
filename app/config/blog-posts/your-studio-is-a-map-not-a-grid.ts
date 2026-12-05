@@ -12,7 +12,7 @@ const post: BlogPost = {
     "illustration archive map, map illustrations by similarity, organize illustration files by client, illustrator reference library, umap illustration, find old illustrations, visual map of a portfolio, references vs own work",
   category: "Curation Philosophy",
   tags: ["2D Map", "Illustration Archive", "References", "Visual Similarity"],
-  coverPlaceholder: true,
+  coverImage: "/blog/your-studio-is-a-map-not-a-grid.webp",
   publishedAt: "2026-12-01",
   readingMinutes: 8,
   author: { name: "Pictoreka Team", role: "Product" },
@@ -52,11 +52,11 @@ const post: BlogPost = {
     },
     {
       type: "image",
-      alt: "Pictoreka 2D Map on the demo account: the illustrator's pieces grouped into separate islands by likeness, with saved references mixed in among them",
+      src: "/blog/your-studio-is-a-map-not-a-grid-map.webp",
+      alt: "Pictoreka 2D Map on the demo account in Everything view: 657 pieces, the illustrator's own work and saved references, laid out by likeness into separate zones, with Map Guides naming zones such as bookshelves, urban environment, hills and ocean",
       caption:
-        "The demo archive as one map. Crowded islands are subjects the illustrator keeps returning to; hovering any piece tells you whether it's their own work or a reference.",
-      placeholder: true,
-      ratio: "16/9",
+        "The demo archive as one map, in Everything view: 657 pieces, own work and references together. Crowded zones are subjects the illustrator keeps returning to; Map Guides name them.",
+      ratio: "1600 / 922",
     },
     {
       type: "h2",
@@ -108,11 +108,11 @@ const post: BlogPost = {
     },
     {
       type: "image",
-      alt: "Pictoreka Map on the demo account in Everything view: a group of saved references sitting apart from the illustrator's own pieces, with a Map Guide naming the zone",
+      src: "/blog/your-studio-is-a-map-not-a-grid-guides.webp",
+      alt: "Close-up of the Pictoreka Map on the demo account: four zones labelled by Map Guides (bookshelves, urban environment, foliage, hills), each with its central piece shown large above the label",
       caption:
-        "A reference island with no work nearby: something this illustrator saves often and hasn't tried yet.",
-      placeholder: true,
-      ratio: "16/9",
+        "Map Guides up close: each zone is named by a tag, with its central piece shown above the label, so a crowded map stays legible.",
+      ratio: "710 / 610",
     },
     {
       type: "h2",

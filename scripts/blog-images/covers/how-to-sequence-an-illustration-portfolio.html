@@ -1,0 +1,73 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="../base.css">
+<style>
+  .first { position: absolute; left: 0; right: 0; top: 0; height: 390px; }
+  .first .label { position: absolute; left: 0; top: 0; }
+  .first .tile { top: 40px; width: 214px; height: 276px; }
+  .first .n { position: absolute; top: 336px; }
+  .p1 { left: 0; }
+  .p2 { left: 238px; }
+  .p3 { left: 476px; }
+
+  .gap {
+    position: absolute; left: 0; right: 0; top: 400px; height: 80px;
+    display: flex; align-items: center; gap: 18px;
+  }
+  .gap .rule { flex: 1; height: 0; border-top: 3px dashed rgba(217,72,31,.55); }
+  .gap .chip { font-size: 20px; }
+
+  .rest { position: absolute; left: 0; right: 0; top: 500px; bottom: 0; }
+  .rest .label { position: absolute; left: 0; top: 0; }
+  .rest .tile { top: 40px; width: 125px; height: 161px; border-radius: 16px; }
+  .rest .num {
+    position: absolute; top: 214px; width: 125px; text-align: center;
+    font-family: var(--display); font-weight: 700; font-size: 22px; color: var(--ink-3);
+  }
+  .s1 { left: 0; } .s2 { left: 141px; } .s3 { left: 282px; } .s4 { left: 424px; } .s5 { left: 565px; }
+  .rest .tile img { filter: saturate(.8); }
+  .chip b { font-family: var(--display); font-weight: 800; }
+</style>
+</head>
+<body class="cover">
+  <div class="text">
+    <span class="eyebrow">Illustration Tips</span>
+    <h1>Ordering a portfolio for <em>whoever opens it</em></h1>
+    <p class="sub">Give the first three pieces a job, then re-sort for every reader.</p>
+  </div>
+
+  <div class="stage">
+    <div class="first">
+      <span class="label">The first row</span>
+      <div class="tile p1"><img src="../../../../demo-images/your-work/batch-2/4 Editorial & spots/W3_02_editorial_climate-anxiety.png"></div>
+      <div class="tile p2"><img src="../../../../demo-images/your-work/batch-2/4 Editorial & spots/W3_23_editorial_eating-local.png"></div>
+      <div class="tile p3"><img src="../../../../demo-images/your-work/batch-2/4 Editorial & spots/W3_15_editorial_public-speaking.png"></div>
+      <span class="chip verm n p1"><b>01</b> Opener</span>
+      <span class="chip ultra n p2"><b>02</b> Proof</span>
+      <span class="chip ultra n p3"><b>03</b> Range</span>
+    </div>
+
+    <div class="gap">
+      <span class="rule"></span>
+      <span class="chip">Then the order can relax</span>
+      <span class="rule"></span>
+    </div>
+
+    <div class="rest">
+      <span class="label">The rest of the run</span>
+      <div class="tile s1"><img src="../../../../demo-images/your-work/batch-2/4 Editorial & spots/W3_08_editorial_care-economy.png"></div>
+      <div class="tile s2"><img src="../../../../demo-images/your-work/batch-2/4 Editorial & spots/W3_27_editorial_productivity-juggling.png"></div>
+      <div class="tile s3"><img src="../../../../demo-images/your-work/batch-2/4 Editorial & spots/W3_16_editorial_housing-costs.png"></div>
+      <div class="tile s4"><img src="../../../../demo-images/your-work/batch-2/4 Editorial & spots/W3_25_editorial_long-distance.png"></div>
+      <div class="tile s5"><img src="../../../../demo-images/your-work/batch-2/4 Editorial & spots/W3_13_editorial_misinformation.png"></div>
+      <span class="num s1">04</span>
+      <span class="num s2">05</span>
+      <span class="num s3">06</span>
+      <span class="num s4">07</span>
+      <span class="num s5">08</span>
+    </div>
+  </div>
+</body>
+</html>

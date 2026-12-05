@@ -12,7 +12,7 @@ const post: BlogPost = {
     "illustration awards entry, illustration annual submission, which illustrations to enter in awards, illustration competition categories, entering commissioned illustration in competitions, self-initiated illustration awards, picture book spread competition entry, comic page competition entry, how illustration juries judge, illustration competition file preparation, rank illustrations for awards",
   category: "Illustration Tips",
   tags: ["Competitions", "Awards", "Selection", "Scoring"],
-  coverPlaceholder: true,
+  coverImage: "/blog/how-to-choose-pieces-for-an-illustration-competition.webp",
   publishedAt: "2026-12-01",
   readingMinutes: 7,
   author: { name: "Pictoreka Team", role: "Product" },
@@ -45,6 +45,13 @@ const post: BlogPost = {
         "<strong>Concept art:</strong> character, creature and environment design for games, film or animation, where a show has the category.",
         "<strong>Self-initiated:</strong> personal projects, zines, a dummy no publisher has bought yet.",
       ],
+    },
+    {
+      type: "image",
+      src: "/blog/how-to-choose-pieces-for-an-illustration-competition-lanes.webp",
+      alt: "Five illustrations in numbered columns labelled by category: a book cover under Books, an article illustration under Editorial, an event poster under Advertising, a creature design under Concept art and a repeat pattern under Self-initiated",
+      caption: "One candidate in each of five lanes, labelled by the job the piece did rather than by its style.",
+      ratio: "1600 / 720",
     },
     {
       type: "p",
@@ -148,6 +155,13 @@ const post: BlogPost = {
         "Name files and fill in credits exactly as the form asks; a misspelled art director is an awkward line in a printed annual.",
         "Keep the layered file or the original artwork within reach in case you're selected and asked for high resolution.",
       ],
+    },
+    {
+      type: "image",
+      src: "/blog/how-to-choose-pieces-for-an-illustration-competition-small-and-large.webp",
+      alt: "On the left, a four-by-four grid of small illustration thumbnails with a labelled lighthouse infographic outlined in blue; on the right, the same infographic shown large, with a close-up of its small “Keeper's room” label",
+      caption: "The same piece as one thumbnail among others and at full size. Labels that read easily in print shrink to specks in a grid of entries.",
+      ratio: "1600 / 900",
     },
     {
       type: "h2",

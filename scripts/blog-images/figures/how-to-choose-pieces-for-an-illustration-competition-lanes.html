@@ -1,0 +1,58 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="../base.css">
+<style>
+  body.figure.short { height: 720px; }
+  .lanes {
+    position: absolute; left: 70px; right: 70px; top: 86px;
+    display: grid; grid-template-columns: repeat(5, 1fr); gap: 30px;
+  }
+  .lane { position: relative; display: flex; flex-direction: column; }
+  .lane .head {
+    display: flex; align-items: center; gap: 10px; height: 54px;
+    border-bottom: 3px dashed rgba(217,72,31,.45); margin-bottom: 26px;
+  }
+  .lane .head .num {
+    font-family: var(--display); font-weight: 700; font-size: 34px; color: var(--verm);
+  }
+  .lane .head .label { color: var(--ink); font-size: 23px; letter-spacing: .08em; white-space: nowrap; }
+  .lane .tile { position: relative; aspect-ratio: 2 / 3; border-radius: 20px; }
+  .tile.top img { object-position: 50% 0%; }
+  .tile.side img { object-position: 98% 50%; }
+  .lane .use {
+    margin-top: 22px; font-size: 31px; font-weight: 600; color: var(--ink-2);
+  }
+</style>
+</head>
+<body class="figure short">
+  <div class="lanes">
+    <div class="lane">
+      <div class="head"><span class="num">1</span><span class="label">Books</span></div>
+      <div class="tile top"><img src="../../../../demo-images/your-work/batch-2/1 Covers & lettering/W2_05_cover_captain-marmalade.png"></div>
+      <div class="use">Book cover</div>
+    </div>
+    <div class="lane">
+      <div class="head"><span class="num">2</span><span class="label">Editorial</span></div>
+      <div class="tile"><img src="../../../../demo-images/your-work/batch-2/4 Editorial & spots/W3_12_editorial_memory-drawers.png"></div>
+      <div class="use">Article illustration</div>
+    </div>
+    <div class="lane">
+      <div class="head"><span class="num">3</span><span class="label">Advertising</span></div>
+      <div class="tile top"><img src="../../../../demo-images/your-work/batch-2/2 Posters/W5_07_puppet-theatre.png"></div>
+      <div class="use">Event poster</div>
+    </div>
+    <div class="lane">
+      <div class="head"><span class="num">4</span><span class="label">Concept art</span></div>
+      <div class="tile side"><img src="../../../../demo-images/your-work/batch-2/3 Infographics & concept art/W8_04_creature_crystal-fox.png"></div>
+      <div class="use">Creature design</div>
+    </div>
+    <div class="lane">
+      <div class="head"><span class="num">5</span><span class="label">Self-initiated</span></div>
+      <div class="tile"><img src="../../../../demo-images/your-work/batch-2/5 Sketchbook, patterns & early work/W10_01_pattern_foxes-lamps.png"></div>
+      <div class="use">Personal pattern</div>
+    </div>
+  </div>
+</body>
+</html>

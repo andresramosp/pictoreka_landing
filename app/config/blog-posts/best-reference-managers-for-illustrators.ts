@@ -12,7 +12,7 @@ const post: BlogPost = {
     "reference manager for illustrators, best reference board app, pureref alternative, eagle app alternative, milanote for illustrators, organize art references, reference image organizer, moodboard app for artists, pinterest alternative for artists, are.na for artists, organize illustrations",
   category: "Comparisons",
   tags: ["Comparisons", "References", "Illustration Organization", "Moodboards"],
-  coverPlaceholder: true,
+  coverImage: "/blog/best-reference-managers-for-illustrators.webp",
   publishedAt: "2026-12-01",
   readingMinutes: 11,
   author: { name: "Pictoreka Team", role: "Product" },
@@ -47,6 +47,13 @@ const post: BlogPost = {
     {
       type: "p",
       html: "Work out which job is actually hurting before you compare feature lists. A great live board won't help you find a reference from three years ago, and a great search won't float on top of your drawing app.",
+    },
+    {
+      type: "image",
+      src: "/blog/best-reference-managers-for-illustrators-four-jobs.webp",
+      alt: "Four cards, one per job: Collecting, with references stacked as they come in; Looking while you draw, a reference pinned over a rooftop sketch; Finding, one image picked out of a grid of references; Understanding and choosing, a row of the illustrator's own work above a row of references, with one piece of their work marked as the one to show",
+      caption: "The four jobs behind the label: collecting, looking while you draw, finding, and understanding and choosing.",
+      ratio: "16 / 9",
     },
     {
       type: "h2",
@@ -196,10 +203,10 @@ const post: BlogPost = {
     },
     {
       type: "image",
-      alt: "Pictoreka Library on the demo account with the Your work and References tabs visible, and a Search for a described scene returning both the illustrator's pieces and references",
-      caption: "Your work and your references, kept apart and searchable by description.",
-      placeholder: true,
-      ratio: "16/9",
+      src: "/blog/best-reference-managers-for-illustrators-search.webp",
+      alt: "Pictoreka Search on the demo account: the description 'an old man sharing a bench with a crow' in Broad mode, scope Everything, returns the illustrator's own pieces and references side by side, each tile marked Your work or Reference, with Your work and References as separate entries in the sidebar and the first result's matched tags, palette and details in a side panel",
+      caption: "Your work and your references, kept apart and searchable by description: one Search, each result marked Your work or Reference.",
+      ratio: "1600 / 923",
     },
     {
       type: "h2",
