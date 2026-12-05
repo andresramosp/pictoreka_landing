@@ -4,27 +4,27 @@
       <div class="lx-page lx-numbered">
         <PageNav :source="SOURCE" :links="navLinks" />
 
-        <PageHero eyebrow="Interactive illustration gallery · Share or embed">
+        <PageHero eyebrow="Interactive illustration gallery · Link and embed">
           <template #title>
-            Share your whole body of work,
-            <em class="lx-accent">not just twenty pieces.</em>
+            Your portfolio opens the door.
+            <em class="lx-accent">The map shows the rest of the house.</em>
           </template>
           <p>
-            Pictoreka turns your archive into a map: every piece placed next to
-            the ones that look, feel or read alike. Publish it, and anyone you
-            send it to (an art director, an agent, a publisher, the visitors to
-            your website) can explore it, switch between five ways of reading
-            it and open any piece.
+            When an art director likes the three pieces in your pitch email,
+            the next thing they want is more. Pictoreka publishes your work as
+            a map where each piece sits beside its closest relatives, so they
+            can wander from a cover to the roughs behind it, regroup everything
+            by colour or setting, and open whatever catches their eye.
           </p>
           <p>
             <strong
-              >Only your work, never your references. No account to view,
-              nothing to arrange by hand.</strong
+              >Your work goes out; your references stay in your account.</strong
             >
-            Share a link, or paste one line of code into your site.
+            Viewers sign up for nothing, and you place nothing by hand: send a
+            link, or drop a short HTML snippet into your own site.
           </p>
           <template #actions>
-            <LxButton @click="scrollToLive">Explore a live map</LxButton>
+            <LxButton @click="scrollToLive">Open the demo map</LxButton>
             <LxButton variant="ghost" @click="goToSignup('hero')">
               {{ joinButtonLabel }}
             </LxButton>
@@ -32,15 +32,15 @@
           <template #note>
             <span class="ipg-trust">
               <n-icon size="14"><PersonRemoveOutline /></n-icon>
-              No account to view
+              Viewers need no account
             </span>
             <span class="ipg-trust">
               <n-icon size="14"><BrushOutline /></n-icon>
-              Only your work
+              References stay private
             </span>
             <span class="ipg-trust">
               <n-icon size="14"><PhonePortraitOutline /></n-icon>
-              Works on phones
+              Opens on phones
             </span>
           </template>
           <template #visual>
@@ -48,23 +48,24 @@
           </template>
         </PageHero>
 
-        <section id="why" class="lx-section">
+        <section id="behind-the-pitch" class="lx-section">
           <div class="lx-container">
-            <SectionIntro eyebrow="A new way to share">
+            <SectionIntro eyebrow="Behind the pitch">
               <template #title>
-                Not a feed, not a grid.
-                <em class="lx-accent">A map of what you make.</em>
+                Three questions a selection
+                <em class="lx-accent">can't settle</em>
               </template>
               <p>
-                Every way of showing illustration shows a slice: the latest
-                post, a tight portfolio, a folder of files. None of them shows
-                what years of drawing add up to: the subjects you keep coming
-                back to, the worlds you build, the palettes that are yours.
+                A tight edit is how you get a reply. But whoever commissions
+                illustration is about to trust you with forty pages, a cover
+                deadline or a whole game world, and a dozen polished images
+                leave them guessing. These are the doubts a map clears up in
+                a couple of minutes.
               </p>
             </SectionIntro>
             <ul class="lx-columns" style="--lx-cols: 3">
               <li
-                v-for="(item, i) in ways"
+                v-for="(item, i) in doubts"
                 :key="item.title"
                 v-reveal="i * 70"
                 class="lx-column"
@@ -81,28 +82,28 @@
 
         <section id="live" class="lx-section">
           <div class="lx-container">
-            <SectionIntro eyebrow="Live demo" align="center">
+            <SectionIntro eyebrow="Try it" align="center">
               <template #title>
-                Explore a real
-                <em class="lx-accent">shared map</em>
+                Open the demo map
+                <em class="lx-accent">the way a client would</em>
               </template>
               <p>
-                A map published from Pictoreka's demo account, exactly as your
-                visitors would see it. Switch the clustering type in the panel,
-                zoom into a zone and click any piece.
+                Pictoreka's demo account published this one. It isn't a
+                mock-up: it's the embedded version of the map someone opens
+                from your link, running right here.
               </p>
             </SectionIntro>
 
             <div v-reveal="{ variant: 'scale' }" class="ipg-live">
               <ShotFrame
-                label="Interactive illustration gallery — demo account"
+                label="Shared illustration map — Pictoreka demo account"
                 ratio="16 / 9"
               >
                 <iframe
                   v-if="liveLoaded"
                   class="ipg-live__frame"
                   :src="demoEmbedUrl"
-                  title="Shared map from Pictoreka's demo account"
+                  title="Illustration map shared from Pictoreka's demo account"
                   allowfullscreen
                 />
                 <button
@@ -114,13 +115,13 @@
                   <img
                     v-if="posterUrl"
                     :src="posterUrl"
-                    alt="Preview of a shared map of illustrations"
+                    alt="Illustrations laid out on a shared map, grouped by resemblance"
                     loading="lazy"
                     decoding="async"
                   />
                   <span class="ipg-live__play">
                     <n-icon size="18"><NavigateOutline /></n-icon>
-                    Explore it here
+                    Load the live map
                   </span>
                 </button>
               </ShotFrame>
@@ -137,15 +138,16 @@
 
         <section id="readings" class="lx-section">
           <div class="lx-container">
-            <SectionIntro eyebrow="Five readings" align="center">
+            <SectionIntro eyebrow="Clustering types" align="center">
               <template #title>
-                Same pieces,
-                <em class="lx-accent">five ways to read them</em>
+                One archive,
+                <em class="lx-accent">regrouped five times</em>
               </template>
               <p>
-                Visitors switch the clustering type and watch the whole map
-                rearrange. Nothing is added or dropped: only the neighbours
-                change, and with them what your work seems to be about.
+                The panel on a shared map lets the viewer pick what counts as
+                "alike". A colourist and a story editor looking at the same
+                work end up with different neighbourhoods, and each sees the
+                part of your practice they care about.
               </p>
             </SectionIntro>
             <PageGrid :items="readings" :columns="3" />
@@ -156,22 +158,24 @@
           id="guides"
           eyebrow="Guides and patterns"
           shot="gallery-guides"
-          alt="Close-up of a shared map with guides naming each zone"
+          alt="Zones of a shared illustration map, each labelled by a guide"
           ratio="4 / 3"
         >
           <template #title>
-            The map explains itself,
-            <em class="lx-accent">so you don't have to.</em>
+            Signposts for someone
+            <em class="lx-accent">meeting your work cold</em>
           </template>
           <p>
-            Guides name each dense zone of the map after its most
-            characteristic tag or its central piece, so a first-time visitor
-            sees where the picture books end and the editorial work begins.
+            A visitor who has never seen your work needs landmarks. Guides
+            label the zones of the map with the tag that best describes it or
+            with the piece at its centre, so an agent can tell at a glance
+            where the editorial spots gather and where the comic pages begin.
           </p>
           <p>
-            The patterns Pictoreka found in your work travel with it too. Pick
-            one and the map lights up the pieces it gathers: a recurring
-            character, a mood, a way of framing you didn't know you had.
+            Patterns come along as well, once Pictoreka has found them in
+            your work. Turning one on
+            puts a halo round every piece that belongs to it: a motif you
+            keep drawing, a setting you return to, a kind of scene.
           </p>
           <template #actions>
             <LxButton icon="play" @click="goToDemo('guides')">
@@ -180,22 +184,21 @@
           </template>
         </MediaSplitSection>
 
-        <section id="use-cases" class="lx-section">
+        <section id="who" class="lx-section">
           <div class="lx-container">
-            <SectionIntro eyebrow="Use cases" align="center">
+            <SectionIntro eyebrow="Who opens it" align="center">
               <template #title>
-                One link for everyone who asks
-                <em class="lx-accent">to see your work</em>
+                Four people you'll
+                <em class="lx-accent">send the link to</em>
               </template>
               <p>
-                Whoever is on the other side, the map answers the question a
-                handful of pieces can't: what do you make, and how much of it
-                is there?
+                Each of them arrives with a different question about your
+                work, and the same map answers all four.
               </p>
             </SectionIntro>
             <ul class="lx-columns" style="--lx-cols: 4">
               <li
-                v-for="(item, i) in usecases"
+                v-for="(item, i) in audiences"
                 :key="item.title"
                 v-reveal="i * 70"
                 class="lx-column"
@@ -212,16 +215,16 @@
 
         <section id="embed" class="lx-section">
           <div class="lx-container lx-beside">
-            <SectionIntro eyebrow="Embed" flush>
+            <SectionIntro eyebrow="On your site" flush>
               <template #title>
-                An interactive gallery
-                <em class="lx-accent">on your own website</em>
+                Put the map
+                <em class="lx-accent">inside your own website</em>
               </template>
               <p>
-                Every shared map comes with an embed code. Paste it into
-                Squarespace, WordPress, Wix, Webflow or any page that accepts
-                HTML, and your archive becomes a gallery that visitors explore
-                instead of scroll.
+                Alongside the link, publishing hands you a snippet of HTML.
+                Paste it into any site that accepts an HTML embed or an iframe:
+                under your portfolio grid, on an about page, on the page for a
+                series or a book.
               </p>
               <ul class="lx-list ipg-embed-points">
                 <li v-for="point in embedPoints" :key="point">
@@ -234,7 +237,7 @@
               <div class="ipg-code__bar">
                 <span class="ipg-code__label">
                   <n-icon size="15"><CodeSlashOutline /></n-icon>
-                  Embed code
+                  HTML snippet
                 </span>
                 <button type="button" class="ipg-code__copy" @click="copyEmbed">
                   <n-icon size="14"><CopyOutline /></n-icon>
@@ -248,15 +251,15 @@
 
         <section id="how-it-works" class="lx-section">
           <div class="lx-container">
-            <SectionIntro eyebrow="How it works">
+            <SectionIntro eyebrow="Publishing">
               <template #title>
-                From your archive
-                <em class="lx-accent">to a link in four steps</em>
+                Four steps,
+                <em class="lx-accent">and no layout work</em>
               </template>
               <p>
-                There's nothing to lay out. Pictoreka builds the map from the
-                pieces themselves; you only decide how it opens and when it's
-                public.
+                You never position a single piece: where each one lands comes
+                from the analysis. What you choose is the view a visitor starts
+                from and the moment it all goes public.
               </p>
             </SectionIntro>
             <PageSteps :steps="steps" />
@@ -265,14 +268,15 @@
 
         <section id="control" class="lx-section">
           <div class="lx-container lx-beside">
-            <SectionIntro eyebrow="Control" flush>
+            <SectionIntro eyebrow="What stays private" flush>
               <template #title>
-                You decide
-                <em class="lx-accent">what they see</em>
+                A public map,
+                <em class="lx-accent">a private archive</em>
               </template>
               <p>
-                A shared map shows your pieces and how they relate. Everything
-                else Pictoreka knows about them stays in your account.
+                Visitors get the images and where they sit. The rest of what
+                Pictoreka has learned about your work remains behind your
+                login.
               </p>
             </SectionIntro>
             <ul v-reveal="120" class="lx-list lx-list--rich">
@@ -291,19 +295,21 @@
 
         <FaqSection :faqs="GALLERY_FAQS" @toggle="onFaqToggle">
           <template #title>
-            Frequently asked <em class="lx-accent">questions</em>
+            Questions illustrators ask
+            <em class="lx-accent">before they publish</em>
           </template>
-          <p>About sharing and embedding your map</p>
+          <p>Links, embeds, privacy and what a visitor can do</p>
         </FaqSection>
 
         <PageCta>
           <template #title>
-            Your archive is already a world.
-            <em class="lx-accent">Let people in.</em>
+            Let them see
+            <em class="lx-accent">past the selection.</em>
           </template>
           <p>
-            Bring your work, let Pictoreka map it, and share the whole of it
-            with one link. Publishing is included and uses no credits.
+            Analyze your work once, publish the map from your desktop and
+            add the link to every pitch. Sharing, updating and taking it down
+            cost no credits.
           </p>
           <template #actions>
             <LxButton icon="play" @click="goToDemo('cta')">Try the Demo</LxButton>
@@ -312,13 +318,13 @@
             </LxButton>
           </template>
           <template #links>
-            Want a tight selection as well?
+            Need a short edit for one brief?
             <NuxtLink to="/illustration-portfolio-builder/">
-              See the Portfolio Builder
+              Build a portfolio
             </NuxtLink>
             <span class="lx-sep" aria-hidden="true">·</span>
             <NuxtLink to="/illustration-organizer/#atlas">
-              How the map is built
+              Where the map's layout comes from
             </NuxtLink>
           </template>
         </PageCta>
@@ -341,14 +347,14 @@ import {
   NavigateOutline,
   CodeSlashOutline,
   CopyOutline,
-  ShareSocialOutline,
-  AlbumsOutline,
+  PersonCircleOutline,
+  LayersOutline,
   PlanetOutline,
+  MailOutline,
   BookOutline,
   BriefcaseOutline,
   BrowsersOutline,
-  SchoolOutline,
-  RefreshOutline,
+  SnowOutline,
   EyeOffOutline,
   CloseCircleOutline,
   LinkOutline,
@@ -390,42 +396,43 @@ const { isOpenMode, joinButtonLabel } = useRegistrationMode();
 const showRequestDialog = ref(false);
 
 const navLinks = [
-  { label: "Why a map", target: "why" },
-  { label: "Live demo", target: "live" },
-  { label: "Five readings", target: "readings" },
-  { label: "Embed", target: "embed" },
-  { label: "How it works", target: "how-it-works" },
+  { label: "Behind the pitch", target: "behind-the-pitch" },
+  { label: "Demo map", target: "live" },
+  { label: "Clustering types", target: "readings" },
+  { label: "Who opens it", target: "who" },
+  { label: "On your site", target: "embed" },
+  { label: "Publishing", target: "how-it-works" },
   { label: "FAQ", target: "faq" },
 ];
 
-const ways = [
+const doubts = [
   {
-    icon: markRaw(ShareSocialOutline),
-    title: "A feed shows one piece at a time",
+    icon: markRaw(PersonCircleOutline),
+    title: "Does the character hold up?",
     description:
-      "Great for what you drew this week, useless for what you've been making for ten years. The work slides down and out of sight.",
+      "A picture-book editor wants the same child on page five and page thirty. Pieces that share a figure tend to land near each other in the General reading, so the character's run through covers, spreads and sketches is easier to follow.",
     color: "#f59e0b",
   },
   {
-    icon: markRaw(AlbumsOutline),
-    title: "A portfolio shows your best twenty",
+    icon: markRaw(LayersOutline),
+    title: "What do the early stages look like?",
     description:
-      "Essential, and Pictoreka helps you build one. But a tight edit hides the range, the personal projects and the threads that run through everything.",
+      "Concept teams often want to see process, not only polish. In the Technical reading, sketches, linework and colour roughs tend to gather apart from finished pieces, so the thinking before the final is there to see.",
     color: "#06b6d4",
   },
   {
     icon: markRaw(PlanetOutline),
-    title: "A map shows everything, and how it connects",
+    title: "Is that range deep, or a one-off?",
     description:
-      "All your pieces at once, each beside the ones it resembles. Dense zones are what you keep coming back to; the paths between them are your voice.",
+      "One good night scene could be luck. A dense zone of forty says you can carry a whole book in that light, while a lone piece out on the edge is honest about what you've tried only once.",
     color: "#8b5cf6",
   },
 ];
 
 const liveTips = [
-  "Switch to Chromatic and watch the palettes sort themselves",
-  "Zoom into a dense zone and read its guide",
-  "Click any piece to see it larger",
+  "Switch to Technical to regroup the pieces by finish and technique",
+  "Turn the guides on to see each zone named",
+  "Open a piece to see it large, with its title",
 ];
 
 const READING_COLORS = {
@@ -443,41 +450,41 @@ const readings = GALLERY_READINGS.map((reading) => ({
   color: READING_COLORS[reading.key],
 }));
 
-const usecases = [
+const audiences = [
   {
-    icon: markRaw(BookOutline),
-    title: "Art directors and publishers",
+    icon: markRaw(MailOutline),
+    title: "An art director after your pitch",
     description:
-      "Show the range of your work before the brief is written. In a minute they see what you draw, how often, and in which styles and techniques.",
+      "Put the link under the pieces you attached. Before replying, they can check that the style holds across far more than three images.",
     color: "#f59e0b",
   },
   {
-    icon: markRaw(BriefcaseOutline),
-    title: "Agents and studios",
+    icon: markRaw(BookOutline),
+    title: "A picture-book or comics editor",
     description:
-      "An agency or a studio sees the whole body of work behind your portfolio: the side projects, the characters, the worlds you return to.",
+      "Spreads, covers and comic pages sit together, so they judge storytelling and characters across many pages, not one hero image.",
     color: "#06b6d4",
   },
   {
-    icon: markRaw(BrowsersOutline),
-    title: "Your website",
+    icon: markRaw(BriefcaseOutline),
+    title: "An agent or a game studio",
     description:
-      "Embed the map as an interactive gallery next to your portfolio. Visitors stay longer when there's a world to explore rather than a grid to scroll.",
-    color: "#8b5cf6",
+      "Environment roughs, character sheets and props side by side show how broad your concept work runs before anyone books a call.",
+    color: "#22c55e",
   },
   {
-    icon: markRaw(SchoolOutline),
-    title: "Mentors and reviews",
+    icon: markRaw(BrowsersOutline),
+    title: "People who find your site",
     description:
-      "Send a teacher, a mentor or a portfolio reviewer the whole body of work, so the conversation starts from what you actually make.",
-    color: "#22c55e",
+      "The ones who want more than your selection can keep going: the map embedded below it holds the rest of your published work.",
+    color: "#8b5cf6",
   },
 ];
 
 const embedPoints = [
-  "A standard iframe: no plugin, no script to install",
-  "Refits itself whenever its frame changes size",
-  "A small label with the map's title and your name links to the full page",
+  "Plain iframe: nothing to install on your site",
+  "Fills whatever space you give it, wide or narrow",
+  "A badge with the map's title and your name leads to the full page",
 ];
 
 // Same attributes as the app's publicEmbedCode, one per line to read easily.
@@ -491,54 +498,54 @@ const embedSample = `<iframe
 
 const steps = [
   {
-    title: "Bring your work",
+    title: "Upload and analyze your work",
     description:
-      "Upload your pieces as Your work and analyze them. Pictoreka reads every piece and lays out your map on its own; references you collect stay out of what you publish.",
+      "Add your pieces under Your work and run the analysis; Pictoreka works out where each one belongs. References live in their own tab and can't reach the public map.",
   },
   {
-    title: "Choose how it opens",
+    title: "Set the opening view",
     description:
-      "In the Map, pick the clustering type, the guides and the display settings your visitors will see first. Your pieces on the map are the ones that get published.",
+      "In the Map, pick the clustering type and guides a visitor should land on. The pieces come from your work in the Map; references are dropped automatically.",
   },
   {
-    title: "Publish",
+    title: "Share it from a desktop",
     description:
-      "Press Share in the Map (on desktop), choose the username your public page lives under, and publish. You get a link to send and an embed code for your site.",
+      "The Share button sits in the Map on desktop. The first time, pick a username for your public page; the dialog then gives you both the link and the HTML snippet.",
   },
   {
-    title: "Update when you want",
+    title: "Refresh after new work",
     description:
-      "The shared map stays exactly as it was until you press Update with current map. The link and embeds stay the same.",
+      "The public copy stays frozen. After a new book or a batch of commissions, press Update with current map; nobody needs a new link and embeds keep working.",
   },
 ];
 
 const controls = [
   {
-    icon: markRaw(RefreshOutline),
-    title: "A snapshot, not a live feed",
+    icon: markRaw(SnowOutline),
+    title: "Frozen until you refresh",
     description:
-      "Pieces you add or analyze later don't appear until you update the map yourself.",
+      "Work you add later only goes public when you update the map, so check for anything still under NDA or embargo before you press it.",
     color: "#06b6d4",
   },
   {
     icon: markRaw(EyeOffOutline),
-    title: "Your library stays yours",
+    title: "References are never published",
     description:
-      "References, scores, notes, collections and search aren't part of a shared map.",
+      "Nor are scores, notes, collections, search or filters. The shared copy holds the images, their titles and where they sit.",
     color: "#8b5cf6",
   },
   {
     icon: markRaw(LinkOutline),
-    title: "Next to your portfolios",
+    title: "One address for everything public",
     description:
-      "The map appears on your public page alongside any portfolio you've published, under your own username.",
+      "Your username page holds the map and any portfolios you've published, so a single link covers both.",
     color: "#22c55e",
   },
   {
     icon: markRaw(CloseCircleOutline),
-    title: "Stop sharing any time",
+    title: "Take it down when you like",
     description:
-      "One click takes the map offline, together with every embed that shows it.",
+      "Stop sharing removes the map from its link and from every site that embeds it.",
     color: "#f59e0b",
   },
 ];

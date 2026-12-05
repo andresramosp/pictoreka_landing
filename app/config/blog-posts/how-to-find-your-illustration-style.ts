@@ -2,16 +2,16 @@ import type { BlogPost } from "../blog";
 
 const post: BlogPost = {
   slug: "how-to-find-your-illustration-style",
-  title: "How to Find Your Illustration Style (It's Already in Your Work)",
-  seoTitle: "How to Find Your Illustration Style",
+  title: "Finding Your Illustration Style: Read the Gap Between What You Save and What You Draw",
+  seoTitle: "Find Your Illustration Style: A Method for Illustrators",
   excerpt:
-    "Every guide gives the same advice: look back at your work and notice what you repeat. Almost none explains how to do that with ten years of client jobs, personal pieces and sketchbook pages, next to a folder of other people's art. A practical method to find, describe and develop your illustration style from the pieces you've already made.",
+    "Your reference folder shows the illustrators you'd love to be. Your sketchbook, your finals and the characters you keep redrawing show the one you are. How to read both — line, shape, palette, texture, lettering, motifs — and turn what you find into a voice an art director can commission across picture books, editorial and concept work.",
   description:
-    "A practical method to find your illustration style: audit the pieces you already made, separate what you admire from what you do, break style into subject, mark-making, color, composition and voice, put it into words for a bio or portfolio, and develop it on purpose.",
+    "Find your illustration style by comparing the references you collect with the pieces you make: spot pastiche, locate the carriers of style (line, shape language, palette, texture, lettering), test it across markets, and describe it as a brief an art director could send.",
   keywords:
-    "how to find your illustration style, find your art style, illustration style, how to describe your illustration style, develop your art style, what is my art style, personal illustration style, how to find your style as an illustrator, artistic voice illustration, consistent illustration style, illustration style examples, illustration style analysis, ai illustration style analysis",
+    "how to find your illustration style, find your art style, illustration style, develop your art style, what is my art style, illustration style vs influences, pastiche in illustration, shape language illustration, consistent illustration style, commissionable illustration style, describe your illustration style, illustration style for picture books, editorial illustration style, concept art style, illustration style analysis",
   category: "Illustration Tips",
-  tags: ["Illustration Style", "Body of Work", "References", "Reports"],
+  tags: ["Illustration Style", "References", "Characters", "Reports"],
   coverPlaceholder: true,
   publishedAt: "2026-12-01",
   readingMinutes: 8,
@@ -20,181 +20,186 @@ const post: BlogPost = {
   content: [
     {
       type: "p",
-      html: "Style is what an art director recognizes in your pieces before they read your name. Most advice on finding it comes down to one instruction: look back at your work and notice what you keep doing. It's good advice, but it assumes you can actually see your work. With a dozen finished pieces you can. With years of picture book spreads, editorial spots, commissions, sketchbook scans and abandoned personal projects spread across drives, you see your latest job and a handful of favorites, and the pattern stays invisible. <strong>Your style already exists; the hard part is seeing it.</strong>",
+      html: "An art director who hires you off one spot illustration is really buying the next ten: the cover, the interior spreads, the follow-up feature, all drawn by a hand they can predict. That predictability is what people mean by style, and it rarely lives where illustrators look for it. It isn't in the folder of artists you save at midnight, and it isn't in one brush. It sits in the gap between that folder and the pages you actually finish, in the way your roughs differ from your finals, and in the characters and objects that keep wandering into your pieces uninvited. <strong>Finding it is mostly a matter of reading two archives side by side.</strong>",
     },
     {
       type: "h2",
-      text: "Style Is What You Repeat, Not What You Admire",
-      id: "style-is-repetition",
+      text: "Two Archives: The Art You Save and the Art You Make",
+      id: "references-versus-your-work",
     },
     {
       type: "p",
-      html: "Every illustrator keeps two collections. One is the art you admire: the folder of saved references, the illustrators you follow, the picture books and graphic novels on your shelf. The other is the work you actually make. Style lives in the second one. It is the sum of the decisions you take without thinking — how a line ends, how big you draw heads, where you put the horizon, which color you reach for when a scene needs warmth — repeated across hundreds of pieces.",
+      html: "Most illustrators keep a second library alongside their own: screenshots from social feeds, scans of old picture books, film stills, anatomy photos, the covers of every graphic novel that made them jealous. That pile is a portrait of your taste. Your finished pieces, roughs and sketchbook pages are a portrait of your hand.",
     },
     {
       type: "p",
-      html: "That is why style is found rather than chosen. Your references tell you where you'd like to go; your own pieces tell you where you are. The two rarely match, and the gap between them is useful information, not a failure. If everything you save is loose watercolor and everything you make is tight digital line, that tension is worth looking at directly.",
+      html: "Sometimes they agree, and you can see where your work comes from. More often they don't, and the mismatch is the interesting part. Maybe you hoard textured mid-century printmaking and then deliver clean, flat shapes to every client. Maybe your references are full of moody concept paintings while your own pages are bright and comic. Neither is wrong, but each tells you something: either a direction you haven't committed to yet, or a taste that simply isn't how you draw. You can only tell which once both sets are in front of you, labeled as what they are.",
     },
     {
       type: "h2",
-      text: "The Five Layers of an Illustration Style",
-      id: "five-layers",
+      text: "Influence, Pastiche and Where One Turns into the Other",
+      id: "influence-and-pastiche",
     },
     {
       type: "p",
-      html: "“Style” is too vague to analyze in one go. Break it into layers and look at each one separately:",
+      html: "Every illustrator learns by imitation. Master studies, redrawing a favorite comic page panel by panel, copying the way someone handles noses: that is how a hand gets its vocabulary. The problem starts when a finished, signed piece could pass for the hero's own. That is pastiche, and art directors notice it fast, because they also follow the illustrator you are channeling.",
+    },
+    {
+      type: "p",
+      html: "A useful check: take one of your strongest pieces and mentally remove what you borrowed — the palette from one artist, the stylized hands from another, the grain from a third. If something recognizable remains, that remainder is yours. If almost nothing does, the piece is a collage of influences, and the task is to keep drawing until the remainder grows. Borrowing from several people at once, and from outside illustration (textiles, signage, architecture), keeps any single source from taking over.",
+    },
+    {
+      type: "h2",
+      text: "Where Style Lives Inside a Drawing",
+      id: "style-carriers",
+    },
+    {
+      type: "p",
+      html: "Asking “what is my style?” stalls because the question is too big. Ask instead which elements carry it — which parts of a drawing would still identify you if everything else changed:",
     },
     {
       type: "list",
       items: [
-        "Subject and world: what you draw — children, animals, cities, food, strange creatures — and, just as telling, what you never draw.",
-        "Mark-making and medium: line weight and confidence, texture, edges, gouache or ink or digital paint, and how much of the hand is left visible.",
-        "Color and value: your palette, limited or full, warm or cold, flat or modeled, high or low contrast.",
-        "Shape and composition: how you build figures, how much empty space you leave, whether scenes are staged flat like a frieze or deep with perspective, how you crop.",
-        "Voice and mood: humor, melancholy, tenderness, menace; whether your pieces tell a joke, a story or a feeling.",
+        "<strong>Line:</strong> tapered or even, broken or continuous, a confident single stroke or a nervous search; whether outlines exist at all.",
+        "<strong>Shape language:</strong> the circles, squares and triangles your characters are built from, how heads relate to bodies, how you simplify a hand, a tree or a car.",
+        "<strong>Palette:</strong> how many colors you allow yourself, which hue you reach for in shadows, whether color describes objects or sets the emotion of the page.",
+        "<strong>Texture and finish:</strong> grain, dry brush, halftone, flat fills; how much of the making stays visible in the final.",
+        "<strong>Lettering:</strong> hand-drawn titles, sound effects, balloon shapes and labels inside the art. For comic artists and many picture-book illustrators, the lettering is as personal as the line.",
+        "<strong>Staging:</strong> where you place the viewer, how you crop a figure, whether scenes read as flat theater sets or deep spaces.",
       ],
     },
     {
       type: "p",
-      html: "Brushes and textures sit on top of all five, and they are the thinnest layer. A brush pack can give a set of pieces a common surface; it can't give them a common way of seeing. If your pieces only look alike once the grain texture is on, the style is in the texture, not in you.",
+      html: "Notice that subject matter isn't on the list. You can be hired to draw anything; a style that only works with foxes in forests is a niche, not a voice.",
     },
     {
       type: "h2",
-      text: "Step 1: Audit What You Actually Make",
-      id: "audit",
+      text: "One Voice, Three Markets",
+      id: "style-across-markets",
     },
     {
       type: "p",
-      html: "Start from the last two or three years, and include personal work and sketchbooks, not only commissions: a client brief, a publisher's house look or an art director's notes can hide your own habits. Pick thirty to fifty pieces by instinct, without thinking too hard, and lay them out together — small prints on a table, a board, a contact sheet. Then go layer by layer and write down what dominates.",
+      html: "Each market bends a style differently, and seeing how yours bends is one of the fastest ways to find its core.",
+    },
+    {
+      type: "h3",
+      text: "Picture books and comics: sustained over pages",
+      id: "picture-books-and-comics",
     },
     {
       type: "p",
-      html: "Count instead of judging. “Fourteen of forty use the same three-color palette” or “almost no piece has a full background; figures float on paper” is far more useful than “I like cozy scenes”. Numbers expose habits you would never describe on your own.",
+      html: "A picture-book dummy asks you to keep a character recognizable through thirty-odd pages, page turns and changes of light. A comic page asks the same panel after panel, at every size from splash to tiny inset. Whatever survives that repetition — the way a nose is built, the weight of a contour — is load-bearing style.",
+    },
+    {
+      type: "h3",
+      text: "Editorial: read in two seconds",
+      id: "editorial",
+    },
+    {
+      type: "p",
+      html: "An editorial spot has to land an idea at thumbnail size, next to a headline you didn't write. What carries over here is usually shape and palette, plus a particular way of turning abstract topics into images; fine texture often disappears in print or on a phone screen.",
+    },
+    {
+      type: "h3",
+      text: "Concept art: style in service of a production",
+      id: "concept-art",
+    },
+    {
+      type: "p",
+      html: "Concept artists often work inside a look someone else set. Your signature then shows less in rendering and more in design choices: silhouettes, the shape language you give a faction, how you solve an environment rough in three values. Comparing your personal pieces with your production work shows which of those choices travel with you.",
+    },
+    {
+      type: "h2",
+      text: "Sketchbook Versus Final",
+      id: "sketchbook-versus-final",
+    },
+    {
+      type: "p",
+      html: "Put a run of roughs next to the finals they became. A common pattern: the rough has energy, odd proportions and a line that commits, and the final tidies all of it away. If people respond more to your sketches than to your finished commissions, your style isn't missing; it is being sanded off between stages. The fix is usually technical — inking over the rough instead of redrawing it, keeping the first color pass, finishing less.",
+    },
+    {
+      type: "p",
+      html: "Include the work you can't show. Pieces under NDA or embargo, rejected cover concepts and private sketchbook pages are all evidence of how you draw, even if they never reach your portfolio.",
+    },
+    {
+      type: "h2",
+      text: "Recurring Characters and Motifs",
+      id: "recurring-characters-and-motifs",
+    },
+    {
+      type: "p",
+      html: "Many illustrators have a cast they never planned: the same lanky kid in a striped sweater, a cat that appears in the corner of every spread, a certain kind of crooked window, the moon drawn as a flat disc. Motifs like these are part of your signature, and they are easy to miss because each piece was made for a different brief. Seen together, they tell you what your imagination returns to when nobody is directing it — and which of them deserve a personal project of their own.",
+    },
+    {
+      type: "h2",
+      text: "A Style an Art Director Can Commission",
+      id: "commissionable-consistency",
+    },
+    {
+      type: "p",
+      html: "Consistency, for a client, means that a new brief will come back looking like the portfolio that won you the job. Two exercises help you test and describe it.",
     },
     {
       type: "callout",
       variant: "tip",
-      title: "Borrow a stranger's eyes",
-      html: "Show twenty of those pieces to someone who doesn't know your work and ask them to describe the set in three words. The words they repeat are how your work reads from the outside — which is exactly what a style is.",
-    },
-    {
-      type: "h2",
-      text: "Step 2: Look Across Briefs and Years",
-      id: "across-years",
-    },
-    {
-      type: "p",
-      html: "A single project always has a look, because the brief imposes it: the format of a picture book, the tone of a magazine, the genre of a cover. Style is what survives a change of brief: the same hands, the same color logic, the same sense of humor in a children's spread, an editorial spot about tax law and a personal zine. Compare projects from different years and different markets, and keep only what appears in all of them.",
-    },
-    {
-      type: "p",
-      html: "Then compare your sketchbook with your finished pieces. Many illustrators find that their style is fully alive in the roughs and gets lost on the way to the final: the line stiffens, the color plays safe. If your sketches are more recognizably yours than your finishes, the work ahead is carrying the sketch into the final, not inventing a new look. Do the same across time, too: put a year of early work next to the last twelve months. What did you drop? What appeared and stayed?",
-    },
-    {
-      type: "h2",
-      text: "Step 3: Put Your Style into Words",
-      id: "describe-your-style",
-    },
-    {
-      type: "p",
-      html: "Sooner or later you need a sentence: for your website, a bio for a publisher, an email to an agent, a portfolio review or a competition entry. A simple structure works: <strong>subject + medium or mark + color + mood</strong>. For example:",
+      title: "Write your own brief",
+      html: "Write the brief an art director would send to get a piece that looks like yours, without naming you: “Flat, chunky figures with tiny heads, a three-color palette of teal, coral and cream, hand-lettered headings, gentle visual jokes in the background.” If the brief could just as easily produce someone else's work, it is either too vague or your style is still forming. The same lines, trimmed, become the description in your bio, portfolio site or email to an agent.",
     },
     {
       type: "list",
       items: [
-        "“Quiet domestic scenes with small animals, in gouache with visible brushwork and a muted, earthy palette.”",
-        "“Bold editorial ideas built from flat shapes, two or three loud colors and a dry sense of humor.”",
-        "“Dense, cross-hatched ink drawings of imaginary cities, full of tiny characters to find.”",
-      ],
-    },
-    {
-      type: "p",
-      html: "Avoid a market label on its own (“I'm a children's illustrator”) and adjectives that describe everyone (“whimsical”, “vibrant”, “unique”). The test for a good description: could an art director pick your pieces out of a pile using only your sentence?",
-    },
-    {
-      type: "h2",
-      text: "Step 4: Develop It on Purpose",
-      id: "develop",
-    },
-    {
-      type: "list",
-      items: [
-        "Edit tighter. Style becomes visible when you stop showing the pieces that don't belong.",
-        "Make a personal project with a constraint: one palette, one medium, one recurring character, one month. Constraints force you to repeat decisions, and repetition is what a style is made of.",
-        "Work in sets, not single images: three spots on one theme, a sequence of spreads, a cover series. A set reveals consistency, or the lack of it, faster than anything else.",
-        "Look at the gaps. What you never draw is information too. Try it on purpose once and see whether it belongs.",
-        "Repeat the audit every year and compare the two descriptions.",
-      ],
-    },
-    {
-      type: "p",
-      html: "For the first and third points, our guides on <a href='/blog/how-to-choose-your-best-illustrations/'>how to choose your best illustrations</a> and <a href='/blog/how-to-sequence-an-illustration-portfolio/'>how to sequence an illustration portfolio</a> cover the method step by step.",
-    },
-    {
-      type: "h2",
-      text: "Common Traps",
-      id: "common-traps",
-    },
-    {
-      type: "list",
-      items: [
-        "Confusing a brush pack or a texture overlay with a style.",
-        "Copying an illustrator you admire instead of finding what you genuinely share with them.",
-        "Chasing the look that is everywhere this year; a trend is a style that belongs to nobody.",
-        "Forcing consistency too early: style needs volume before it shows.",
-        "Judging only from your latest commission, which reflects the brief more than you.",
+        "<strong>Draw the brief you'd never choose.</strong> Take a subject outside your comfort zone — a tax-law spot, a sci-fi vehicle, a picture-book bedtime scene — and see which carriers from the list above come along unprompted.",
+        "<strong>Turn around a character.</strong> Front, side, back, three expressions and a pose on one sheet. Character sheets expose inconsistencies in construction that single images hide.",
+        "<strong>Redraw an old piece.</strong> Remake something from three or four years ago with today's hand. What you change instinctively is where your style has moved.",
+        "<strong>Show work in sets.</strong> Three spots for one article or four spreads from one dummy say more about consistency than any single image. Our guides on <a href='/blog/how-to-choose-your-best-illustrations/'>choosing your best illustrations</a> and <a href='/blog/how-to-sequence-an-illustration-portfolio/'>sequencing an illustration portfolio</a> cover the selection and the order.",
       ],
     },
     {
       type: "h2",
-      text: "Seeing All Your Work at Once",
-      id: "whole-archive",
+      text: "Reading Both Archives with Pictoreka",
+      id: "reading-your-archive",
     },
     {
       type: "p",
-      html: "The audit above works with fifty pieces. It gets hard with years of work and thousands of saved references, which is exactly where a long-term style shows. This is where software can help — not by telling you what your style should be, but by showing what you already do across everything you made.",
+      html: "The comparisons above are manageable with a few dozen pieces laid out on a table. They get hard when your work spans years of jobs and your references run into the thousands. Pictoreka is built around the distinction this article starts from: every piece is either <strong>Your work</strong> or a <strong>Reference</strong>, kept in separate tabs, and both are analyzed. The AI reads and describes the art; it doesn't draw, retouch or train on it.",
     },
     {
       type: "p",
-      html: "Pictoreka keeps your own pieces (“Your work”) apart from the art of others you collect (“References”) — the two collections from the start of this article — and analyzes both: type of piece, finish, technique, style, framing, background, mood and audience, up to five colors, tags, and any text and characters it finds.",
+      html: "Each piece gets descriptors for type of piece, finish (finished, color rough, linework or sketch), technique, style, framing, background, mood and audience, plus up to five colors, tags, any visible text and the characters it finds. Filtering your work by finish puts roughs and finals side by side, and the similar-pieces panel on a piece of your own shows its nearest references separately from your own work.",
     },
     {
       type: "p",
-      html: "The <a href='/illustration-organizer/#atlas'>Map</a> places your pieces on one 2D map, grouped by general, narrative, contextual, chromatic or technical similarity. Show your work alone and the dense regions are the work you keep returning to. Show your work and your references together and you see where your pieces sit close to the art you admire, and where they stand on their own.",
+      html: "The <a href='/illustration-organizer/#atlas'>Map</a> lays pieces out in 2D by technical or chromatic similarity (or general, narrative and contextual). Set it to Everything and you see which of your pieces sit inside a cluster of references and which occupy ground none of your references cover.",
     },
     {
       type: "image",
       placeholder: true,
       ratio: "16 / 10",
-      alt: "Pictoreka Map in Chromatic mode with scope set to Everything: thumbnails of the user's own pieces and of references spread over a 2D map, with two or three Map Guides labeling zones such as muted gouache interiors and flat bright editorial pieces",
+      alt: "Pictoreka Map in Technical mode with scope Everything: the user's own pieces and their references spread over a 2D map, with Map Guides marking zones such as flat-color editorial spots and textured printmaking references",
       caption:
-        "The Map with your work and your references together: where your pieces cluster, and where they sit near the art you collect.",
+        "Technical mode with work and references together: which of your pieces sit among the art you save, and which stand apart.",
     },
     {
       type: "p",
-      html: "The <a href='/illustration-organizer/#reports'>Report</a> summarizes your work only: the techniques, finishes and piece types you use most, your most frequent tags, how your scores are distributed and how they have evolved. Once at least 100 pieces of your work are analyzed, it also names the patterns that run through it — style and motifs, narrative and contextual — each with example pieces you can save as a collection.",
+      html: "In the <a href='/illustration-organizer/#reports'>Report</a>, which covers your work only, the Technical tab counts your techniques, finishes and piece types, and once 100 pieces of your work are analyzed the Patterns tab names recurring style and motifs, with example pieces you can save as a collection. <a href='/characters-and-texts/'>Characters &amp; texts</a> groups the characters that recur across pieces, so you can name the ones you keep redrawing and correct any grouping by merging or splitting.",
     },
     {
       type: "image",
       placeholder: true,
       ratio: "16 / 10",
-      alt: "Pictoreka Report on the Patterns tab, Style & motifs section: three or four named patterns, each with a short written description and a row of example pieces from the user's own work",
+      alt: "Pictoreka Report, Patterns tab, Style & motifs section: named patterns from the user's own work, such as a recurring striped-sweater character or flat moon motif, each with a short description and example pieces",
       caption:
-        "Patterns in the Report: the recurring styles and motifs across your work, written out with examples.",
+        "Style & motifs patterns in the Report: the things your work keeps returning to, named and illustrated with your own pieces.",
     },
     {
       type: "p",
-      html: "And you can simply ask. The <a href='/illustration-chat/'>Chat</a> searches and browses your library and answers with your own pieces, and you choose what it talks about: your work, your references or both. It always says which pieces are yours and which belong to someone else, so a question about your habits doesn't get mixed up with the art you admire.",
-    },
-    {
-      type: "p",
-      html: "Treat all of it as the stranger from step 1, but one who has looked at every piece instead of twenty. The sentence that describes your style is still yours to write.",
+      html: "Finally, the <a href='/illustration-chat/'>Chat</a> lets you choose whether it talks about your work, your references or both, and it always marks which pieces are yours. Ask what your references share that your own pieces lack, and the answer keeps the two sides apart. Writing the brief is still your job; this only puts more evidence on the table.",
     },
     {
       type: "cta",
-      eyebrow: "See your style from the outside",
-      title: "Explore an illustrator's library",
-      text: "The demo includes the Map, the Report and the Chat on a sample library of work and references. Nothing to install.",
+      eyebrow: "Compare what you save with what you make",
+      title: "Explore a sample illustrator's library",
+      text: "The demo puts work and references side by side in the Map and the Chat, and reads the work alone in the Report. Nothing to install.",
       buttonLabel: "Try the Demo",
       action: "demo",
     },

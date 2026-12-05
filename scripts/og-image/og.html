@@ -1,0 +1,98 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Inter:wght@400;500;600&display=block" rel="stylesheet">
+<style>
+  :root {
+    --ultra: #2f3fd8;
+    --verm: #d9481f;
+    --ink: #161a33;
+    --ink-2: #4a4f6a;
+    --paper: #f5efe4;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 1200px; height: 630px; overflow: hidden; }
+  body {
+    background: var(--paper);
+    font-family: Inter, system-ui, sans-serif;
+    color: var(--ink);
+    position: relative;
+  }
+  /* faint paper grain */
+  body::before {
+    content: ""; position: absolute; inset: 0;
+    background-image: radial-gradient(rgba(22,26,51,.045) 1px, transparent 1px);
+    background-size: 6px 6px;
+  }
+  .left {
+    position: absolute; left: 72px; top: 64px; bottom: 60px; width: 520px;
+    display: flex; flex-direction: column;
+  }
+  .logo { display: flex; align-items: center; gap: 16px; }
+  .logo svg { width: 54px; height: 54px; }
+  .name {
+    font-family: "Bricolage Grotesque", Inter, sans-serif; font-weight: 700;
+    font-size: 46px; letter-spacing: -0.035em; line-height: 1; position: relative; top: -2px;
+  }
+  .dotless { position: relative; display: inline-block; }
+  .idot { position: absolute; left: 50%; top: .06em; width: .21em; height: .21em; margin-left: -.105em; border-radius: 50%; background: var(--verm); }
+  h1 {
+    margin-top: auto;
+    font-family: "Bricolage Grotesque", Inter, sans-serif; font-weight: 700;
+    font-size: 60px; line-height: 1.02; letter-spacing: -0.03em;
+  }
+  h1 em { font-style: normal; color: var(--ultra); }
+  .sub { margin-top: 22px; font-size: 22px; line-height: 1.38; color: var(--ink-2); font-weight: 500; max-width: 470px; }
+  .trust {
+    margin-top: 26px; display: inline-flex; align-items: center; gap: 10px;
+    font-size: 16px; font-weight: 600; color: var(--ink); letter-spacing: .01em;
+  }
+  .trust i { width: 10px; height: 10px; border-radius: 50%; background: var(--verm); display: inline-block; }
+  .trust span { color: var(--ink-2); font-weight: 500; }
+
+  /* The mark, built from real pieces: viewBox 64 scaled to 566px (x 8.84) */
+  .mark { position: absolute; right: 32px; top: 32px; width: 566px; height: 566px; }
+  .tile {
+    position: absolute; border-radius: 44px; overflow: hidden;
+    box-shadow: 0 1px 0 rgba(22,26,51,.06), 0 18px 40px -22px rgba(22,26,51,.45);
+    background: #ddd;
+  }
+  .tile img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .t1 { left: 35px;  top: 35px;  width: 212px; height: 301px; }
+  .t2 { left: 283px; top: 35px;  width: 248px; height: 159px; }
+  .t3 { left: 283px; top: 230px; width: 248px; height: 301px; }
+  .t2 img { transform: scale(1.16); transform-origin: 38% 50%; }
+  .dot {
+    position: absolute; left: 62px; top: 371px; width: 160px; height: 160px; border-radius: 50%;
+    background: var(--verm);
+    box-shadow: 0 18px 40px -22px rgba(120,30,0,.6);
+  }
+</style>
+</head>
+<body>
+  <div class="left">
+    <div class="logo">
+      <svg viewBox="0 0 64 64" aria-hidden="true">
+        <g fill="#2f3fd8">
+          <rect x="4" y="4" width="24" height="34" rx="5"/>
+          <rect x="32" y="4" width="28" height="18" rx="5"/>
+          <rect x="32" y="26" width="28" height="34" rx="5"/>
+        </g>
+        <circle cx="16" cy="51" r="9" fill="#d9481f"/>
+      </svg>
+      <span class="name">p<span class="dotless">ı<span class="idot"></span></span>ctoreka</span>
+    </div>
+    <h1>Your best work is already in your <em>archive.</em></h1>
+    <p class="sub">AI organization &amp; curation for illustrators, comic artists and concept artists.</p>
+    <p class="trust"><i></i>Reads your work. <span>Never generates images.</span></p>
+  </div>
+
+  <div class="mark">
+    <div class="tile t1"><img src="IMG1" alt=""></div>
+    <div class="tile t2"><img src="IMG2" alt=""></div>
+    <div class="tile t3"><img src="IMG3" alt=""></div>
+    <div class="dot"></div>
+  </div>
+</body>
+</html>

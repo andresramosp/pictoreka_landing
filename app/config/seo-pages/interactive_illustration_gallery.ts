@@ -28,99 +28,104 @@ export const GALLERY_READINGS = [
   {
     key: "general",
     name: "General",
-    kicker: "What looks alike",
+    kicker: "Overall resemblance",
     description:
-      "The overall look of each piece: subject, composition and style together. The closest reading to spreading your prints on a big table.",
+      "Subject, composition and style weighed together. Your recurring characters and the style you're known for tend to form their own islands here, which makes it the best first view for most visitors.",
   },
   {
     key: "story",
     name: "Narrative",
-    kicker: "What's happening",
+    kicker: "The scene being told",
     description:
-      "The story inside the piece. Quiet moments, chases, conversations and jokes find their kind, whatever the commission or the year.",
+      "Groups pieces by what is going on in them: a farewell at a station, a pursuit across rooftops, a quiet breakfast. A spot for a magazine can end up beside a spread from a book drawn years apart.",
   },
   {
     key: "context",
     name: "Contextual",
-    kicker: "Where it unfolds",
+    kicker: "The setting",
     description:
-      "The world each piece is set in: forests, kitchens, cities, seas. Pieces from different books and briefs meet because they share a place.",
+      "Groups by the world a piece is set in. Interiors, coastlines, spaceships and market streets each pull in work from unrelated commissions, which is how environment range becomes visible.",
   },
   {
     key: "color_histogram",
     name: "Chromatic",
-    kicker: "Colour",
+    kicker: "Palette",
     description:
-      "The palette of each piece. Your muted greens, your warm nights and your black-and-white work each gather in their own region.",
+      "Groups by the colours on the page. Limited two-colour jobs, saturated covers and monochrome comic pages split apart, and a colourist can see which palettes you reach for.",
   },
   {
     key: "visual_aspects",
     name: "Technical",
-    kicker: "How it was made",
+    kicker: "Finish and technique",
     description:
-      "Type of piece, finish, technique and style. Finished covers, colour roughs and ink sketches sort themselves: a reading for art directors.",
+      "Groups by kind of piece, finish, technique and style. Sketches, linework, colour roughs and finished art tend to separate, and so do comic pages, covers and lettering: the view a studio uses to read your process.",
   },
 ];
 
 export const GALLERY_FAQS: PageFaq[] = [
   {
-    question: "What goes on the shared map: my work, my references, or both?",
+    question: "Will my reference images show up on the public map?",
     answer:
-      "Only your work. References never leave your account: even if your own Map shows everything, the published copy holds just the pieces you made.",
+      "Never. Publishing takes only the pieces marked as Your work. Everything you saved as a reference, however it appears in your own Map, is left out of the copy that goes public.",
   },
   {
-    question: "Do people need an account to see my map?",
+    question: "Does an art director need to sign up to open it?",
     answer:
-      "No. Anyone with the link can open it in a browser, on a computer or a phone, without signing up or installing anything.",
+      "No. The link opens straight in a browser on a desktop, a tablet or a phone. There is nothing to install and no sign-in.",
   },
   {
-    question: "What can visitors do on a shared map?",
+    question: "What can someone actually do once the map is open?",
     answer:
-      "They can pan and zoom, switch between the five clustering types (General, Narrative, Contextual, Chromatic and Technical) and watch the pieces rearrange, follow the guides and patterns, and open any piece to see it larger with its title. They can't search, filter, or see your scores, notes or collections.",
+      "Move around and zoom, switch between the five clustering types (General, Narrative, Contextual, Chromatic and Technical), turn guides and patterns on, and open any piece to see it large with its title. Search, filters, scores, notes and collections are not part of the public copy.",
   },
   {
-    question: "Can I embed it on my website?",
+    question: "How do I put the map on my own website?",
     answer:
-      "Yes. Once the map is published, Pictoreka gives you an embed code: a standard iframe you can paste into Squarespace, WordPress, Wix, Webflow or any page that accepts HTML. The map fills the frame and refits when it changes size, and a small label shows its title and your name.",
+      "When you publish, the share dialog gives you an HTML snippet next to the link. It is a plain iframe, so it works on any site that lets you add an HTML embed. The map fills the space you give it, and a badge with its title and your name points back to the full page.",
   },
   {
-    question: "Does the map update when I add new pieces?",
+    question: "I've finished new work. How does it reach the shared map?",
     answer:
-      "Not on its own. A shared map is a copy of your Map at the moment you publish it, so nothing new appears until you decide. When you're ready, press Update with current map: the link and any embeds stay the same.",
+      "Only when you say so. The public map is a frozen copy of your Map from the last time you published. Analyze the new pieces, then press Update with current map in the share dialog; the address and every embed carry on as before.",
   },
   {
-    question: "Can visitors download my pieces?",
+    question: "What about commissions under NDA or embargo?",
     answer:
-      "There's no download button. Pictoreka only keeps a copy of each piece reduced to 1800 px on the long side, never your original files, so that's the largest a visitor can see. Still, anything shown on a public web page can be saved by a determined visitor: publish what you're happy to show.",
+      "Because the public map is a frozen copy, work you add after publishing stays off it until you update. Before pressing Update, make sure your Map doesn't hold anything a client hasn't released yet; if it does, wait until the release before you update.",
   },
   {
-    question: "Is my work used to train AI?",
+    question: "Can visitors download my files?",
     answer:
-      "No. Pictoreka reads your pieces to organize them and lay out the map; it never generates images and never trains on your work. Publishing the map doesn't change that.",
+      "There is no download button, and Pictoreka never stores your originals: only a copy reduced to 1800 px on the long side, which is the most a visitor can see. Any image on a public web page can still be captured by someone determined, so publish only work you're comfortable showing.",
   },
   {
-    question: "How is it different from a portfolio?",
+    question: "Does Pictoreka train AI on the work I publish?",
     answer:
-      "A portfolio is your 10 to 40 strongest pieces in a fixed order, chosen for one brief. The map is the whole body of work around them, organized by what the pieces are. They work together: your published portfolios and your map live side by side on your public page.",
+      "No. Pictoreka's AI reads your pieces in order to organize and lay them out; it never generates images and never trains on what you upload. Making the map public doesn't change that.",
   },
   {
-    question: "Can I stop sharing it?",
+    question: "Why can't I find the Share button on my phone?",
     answer:
-      "Yes, at any time. Stop sharing takes the map offline, and the link and every embed stop showing it. You can publish it again later.",
+      "Publishing is done from the Map on a desktop browser. Viewing is not limited: once the map is public, it opens on phones and tablets too.",
   },
   {
-    question: "How much does it cost?",
+    question: "Do I still need a portfolio if I share the map?",
     answer:
-      "Publishing and updating the map uses no credits. The map is built from your analyzed pieces, and analysis is the only part you pay for, as everywhere in Pictoreka.",
+      "Yes. A portfolio is a short sequence of strong pieces you put together for one kind of client, in the order you want them seen. The map is everything around that edit. Both appear on your public page under your username, so one link reaches either.",
+  },
+  {
+    question: "How do I take the map down, and what does it cost?",
+    answer:
+      "Press Stop sharing: the map disappears from its link and from any site embedding it, and you're free to publish again later. Publishing, updating and stopping use no credits; the map only needs your pieces analyzed first.",
   },
 ];
 
 const page: SEOPage = {
-  title: "Interactive Illustration Gallery You Can Share & Embed | Pictoreka",
+  title: "Interactive Illustration Gallery: Your Archive as One Link | Pictoreka",
   description:
-    "Turn your whole body of illustration into an interactive map organized by what's in each piece. Share a link or embed it on your website. Only your work, nothing to arrange by hand.",
+    "Publish your illustration archive as a map art directors, editors and agents can explore without an account: five clustering types, guides, a link and an HTML embed. References stay private.",
   keywords:
-    "interactive illustration gallery, interactive art gallery for website, embed art gallery on website, embed illustration portfolio, illustration gallery embed code, interactive art portfolio, share illustration archive, show body of work online, illustrator website gallery, comic artist portfolio website, concept art gallery online, art organized by visual similarity, visual map of artwork, explore artwork collection, shareable art map",
+    "interactive illustration gallery, embed illustration gallery on website, illustration portfolio iframe, share illustration archive with art director, illustrator website gallery, picture book illustrator online portfolio, comic artist portfolio website, concept art gallery online, show sketches and roughs online, explore artwork by similarity, visual map of illustrations, shareable art map, illustration archive link for pitches",
   ogType: "website",
   twitterCard: "summary_large_image",
   jsonLd: [
@@ -130,7 +135,7 @@ const page: SEOPage = {
       name: "Pictoreka shared map",
       alternateName: "Interactive illustration gallery",
       description:
-        "Publish your body of work as an interactive map where every piece sits next to the ones it resembles. Visitors explore it without an account, switch between five clustering types and open any piece. Share it as a link or embed it on a website. Only the artist's own work is published, never references.",
+        "Publishes an illustrator's own work as a frozen, explorable map laid out by resemblance. Viewers need no account; they can change the clustering type, follow guides and patterns and open pieces. Shared by link or HTML embed; references and private data are never included.",
       applicationCategory: "DesignApplication",
       operatingSystem: "Web",
       url: PAGE_URL,
@@ -140,13 +145,13 @@ const page: SEOPage = {
         url: SITE_URL,
       },
       featureList: [
-        "Your whole body of work as one interactive map",
-        "Five clustering types: General, Narrative, Contextual, Chromatic, Technical",
-        "Guides and patterns that label each area of the map",
-        "Shareable link, no account needed to view",
-        "Embed code for any website",
-        "A copy that updates only when the owner decides",
-        "Only your own work is published, never references",
+        "An illustration archive published as one explorable map",
+        "Clustering types for viewers: General, Narrative, Contextual, Chromatic, Technical",
+        "Map guides naming each zone, plus patterns highlighted with a halo",
+        "Public link that opens without an account",
+        "HTML iframe snippet for the artist's own website",
+        "Frozen public copy, refreshed with Update with current map",
+        "Own work only: references, scores, notes and collections stay private",
       ],
     },
     {

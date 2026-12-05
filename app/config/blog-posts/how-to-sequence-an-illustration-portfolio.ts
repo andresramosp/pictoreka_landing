@@ -3,16 +3,16 @@ import type { BlogPost } from "../blog";
 const post: BlogPost = {
   slug: "how-to-sequence-an-illustration-portfolio",
   title:
-    "How to Sequence an Illustration Portfolio: A Practical Method for Portfolios, Book Pitches and Competition Sets",
-  seoTitle: "How to Sequence an Illustration Portfolio",
+    "Ordering an Illustration Portfolio for the Person Who Opens It: Spreads, Comic Pages, Process and the First Three Pieces",
+  seoTitle: "Illustration Portfolio Order: Sequencing by Market and Format",
   excerpt:
-    "Two illustrators can choose the same fifteen pieces and send two very different portfolios. The difference is the order. A step-by-step method to sequence an illustration portfolio, a set of picture book spreads or a competition entry: openers and closers, pairs, rhythm, coherence, and how to test it.",
+    "An art director decides on your portfolio from its first row. A picture book editor wants consecutive spreads, a comics editor whole pages in sequence, a concept lead the thumbnails. How to order an illustration portfolio for whoever will open it, and for the website, PDF or printed book they'll open it in.",
   description:
-    "A practical guide to ordering an illustration portfolio: what the set is for, choosing the opener and the closer, building pairs, pacing and rhythm, visual vs narrative coherence, recurring characters, testing the sequence, and where software helps.",
+    "How to sequence an illustration portfolio by market and format: what art directors, editors, agents and concept leads look for, the first three pieces, picture book spreads and page turns, comic pages, one character across scenes, where process belongs, and website vs PDF vs printed book.",
   keywords:
-    "illustration portfolio order, how to order an illustration portfolio, sequence illustration portfolio, illustration portfolio layout, how to arrange art portfolio, picture book portfolio order, portfolio sequencing, first piece in portfolio, illustration portfolio tips, children's book illustration portfolio, art portfolio for publishers, ai portfolio builder for illustrators",
+    "illustration portfolio order, sequence illustration portfolio, picture book portfolio spreads, comic portfolio pages, concept art portfolio process, editorial illustration portfolio, what art directors look for in a portfolio, illustration portfolio pdf, agency portfolio page, first pieces in an illustration portfolio, character sheet in portfolio, portfolio builder for illustrators",
   category: "Illustration Tips",
-  tags: ["Portfolio", "Sequencing", "Picture Books", "Moodboard"],
+  tags: ["Portfolio", "Sequencing", "Picture Books", "Comics"],
   coverPlaceholder: true,
   publishedAt: "2026-12-01",
   readingMinutes: 8,
@@ -21,176 +21,206 @@ const post: BlogPost = {
   content: [
     {
       type: "p",
-      html: "Two illustrators can choose exactly the same fifteen pieces and send two different portfolios. The difference is the order. <strong>Sequencing</strong> is the part of the edit where pieces start talking to each other: an illustration reads differently depending on what comes before it and what follows. A strong piece in the wrong place goes quiet; a modest one in the right place can tie a whole portfolio together.",
+      html: "An art director with forty portfolio links to get through doesn't read yours from start to finish: they look at the first row or page and decide whether to keep going. A children's book editor flips through looking for a character who could hold up for thirty-two pages. A concept art lead scrolls past the polished paintings to find the thumbnails. Each of them treats your order as information: what comes first is what you're offering, and what sits together is what you think belongs together.",
     },
     {
       type: "p",
-      html: "This is a method you can use with small prints on a table, a PDF or any tool you like. It assumes you've already chosen your candidates — if not, start with <a href='/blog/how-to-choose-your-best-illustrations/'>how to choose your best illustrations</a> — and at the end we show where software genuinely helps.",
+      html: "So ordering a portfolio isn't lining up favorites; it's deciding what each reader should find, and when. If you haven't narrowed down your candidates yet, <a href='/blog/how-to-choose-your-best-illustrations/'>how to choose your best illustrations</a> comes first.",
     },
     {
       type: "h2",
-      text: "Before You Start: Know What the Set Is For",
-      id: "what-the-set-is-for",
+      text: "Who Opens It, and What They're Looking For",
+      id: "who-opens-it",
     },
     {
       type: "p",
-      html: "A sequence is only right in relation to how it will be seen. The same pieces need a different order on a website, in a printed book on a review table and in a PDF opened on a phone:",
+      html: "Before moving a single file, name the person on the other end and the job you want from them. Each of them is scanning for something different:",
     },
     {
       type: "list",
       items: [
-        "A portfolio website (10–20 pieces): art directors and agents decide fast, often after the first screen, so the first three pieces do most of the work.",
-        "A printed portfolio at a review or a publisher meeting: read page by page, often with you sitting there, so there is room for a slower build and a sketchbook section.",
-        "A PDF sent to an art director: short, opened between other tasks, frequently on a phone. Every page has to earn the next swipe.",
-        "Picture book spreads or a dummy: a story read in page turns, where pacing and the recurring characters carry the reader.",
-        "A competition set: judged as a whole and quickly. Repetition is punished, and some calls ask you to number the pieces in the order they should be read.",
+        "<strong>Picture book editors and art directors:</strong> a character who stays recognizable from page to page, scenes that leave room for text, and evidence that you can pace a story across spreads.",
+        "<strong>Editorial art directors:</strong> ideas. A concept that lands at thumbnail size, on subjects you didn't pick, under short deadlines.",
+        "<strong>Cover art directors:</strong> an image that still works small in an online shop, with a strong silhouette and space for a title.",
+        "<strong>Comics editors:</strong> storytelling across consecutive pages: clarity from panel to panel, acting, staging, and lettering if you do your own.",
+        "<strong>Concept art leads:</strong> problem solving. Variations, callouts, a design someone else could build from, and the thinking that got you there.",
+        "<strong>Agents:</strong> a body of work they can sell, and a clear sense of which markets it suits.",
       ],
     },
     {
       type: "p",
-      html: "Then write one sentence describing what the set is about, or what you want to be hired for. If you can't, the problem is the selection, not the order — no sequence will rescue a set that doesn't know what it's saying.",
+      html: "Pitching to two of these? Build two orders. One run aimed at a magazine art director and a comics editor at once leaves both unsure what you do.",
     },
     {
       type: "h2",
-      text: "Step 1: Make Every Piece Visible at Once",
-      id: "see-everything",
+      text: "The First Three Pieces Each Have a Job",
+      id: "first-three-pieces",
     },
     {
       type: "p",
-      html: "Sequencing is about relationships, and you can't see relationships one image at a time. Print the candidates small and at the same size and spread them on a table — or use a digital board where every piece stays visible and can be moved freely. Avoid file lists and fixed grids at this stage: they already suggest an order, usually the order you made the pieces in, before you've chosen one.",
-    },
-    {
-      type: "h2",
-      text: "Step 2: Group Before You Order",
-      id: "group-before-order",
-    },
-    {
-      type: "p",
-      html: "Sort the pieces into loose piles by what connects them: character, palette, medium, kind of piece (spread, cover, spot), mood, market. Don't force it; let the piles form. Two things become visible. Big piles show what you keep doing, and usually what the portfolio is really about. Orphans — pieces that belong to no pile — are either the most surprising work in the set or the first ones to cut.",
-    },
-    {
-      type: "h2",
-      text: "Step 3: Choose the Opener and the Closer",
-      id: "opener-and-closer",
-    },
-    {
-      type: "p",
-      html: "The <strong>opener</strong> sets the tone and makes a promise. In a portfolio, where attention is short, it has to be strong, and it has to be the kind of work you want to be hired for: an art director will assume the rest is more of the same. Don't open with the piece for your most famous client if it's not the work you want more of.",
-    },
-    {
-      type: "p",
-      html: "The <strong>closer</strong> is what they remember when they reach your contact details. It can be a second peak, a recurring character's last appearance, or a quieter piece that lets the work settle. A useful test is whether the last piece changes how you remember the first. If it doesn't, you've stopped rather than finished.",
-    },
-    {
-      type: "h2",
-      text: "Step 4: Build Pairs",
-      id: "build-pairs",
-    },
-    {
-      type: "p",
-      html: "In a printed book, pieces are seen two at a time; on a website or in a PDF, one after the other. Either way, the basic unit of a sequence is the <strong>pair</strong>: what happens in the viewer's head between one piece and the next. Pairs tend to work in four ways:",
-    },
-    {
-      type: "list",
-      items: [
-        "Rhyme: a shape, a gesture or a color that repeats across two different scenes.",
-        "Contrast: crowded and empty, close-up and wide, night and day, loud and quiet.",
-        "Continuation: the same character, or the same world, picking up where the last piece left off.",
-        "Tension: two pieces that don't obviously belong together, so the viewer has to work out why they're side by side.",
-      ],
-    },
-    {
-      type: "p",
-      html: "For a picture book portfolio, continuation is especially valuable: an editor wants to see that you can keep a character consistent across pages, angles and emotions. Avoid pairs that say the same thing in the same way, though. Two pieces with the same idea don't reinforce each other; they cancel each other out. Keep the stronger one and let the other go — it may belong in a different portfolio.",
-    },
-    {
-      type: "h2",
-      text: "Step 5: Work the Rhythm",
-      id: "rhythm",
-    },
-    {
-      type: "p",
-      html: "Read the sequence as music. Vary scale (full-bleed spreads, vignettes, small spots), density (busy and empty compositions), value (light and dark) and energy. Five similar spreads in a row read as a stall; a portfolio that never repeats anything reads as a scrapbook. Think in phrases: a few pieces that develop one idea, a pause, then the next idea. A page of sketches, or a single small vignette, works as punctuation.",
-    },
-    {
-      type: "h2",
-      text: "Step 6: Choose Your Kind of Coherence",
-      id: "coherence",
-    },
-    {
-      type: "p",
-      html: "Something has to hold the sequence together, and it's worth naming what, because each choice changes the order:",
-    },
-    {
-      type: "list",
-      items: [
-        "Visual coherence: a consistent hand, medium and treatment, so the set looks like one body of work.",
-        "Chromatic coherence: a palette that carries through, or shifts on purpose as the sequence moves.",
-        "Narrative coherence: a story or a world that develops. Chronology is the simplest version, and rarely the best one.",
-        "Conceptual coherence: pieces linked by an idea rather than by look or subject — common in editorial portfolios.",
-      ],
-    },
-    {
-      type: "p",
-      html: "Visual coherence makes a portfolio <em>look</em> unified; narrative coherence makes it <em>say</em> something. Strong sequences usually lean firmly on one and let the other vary. And if you work in two clearly different styles, two short portfolios almost always beat one long, divided one.",
-    },
-    {
-      type: "h2",
-      text: "Step 7: Test It Cold",
-      id: "test-it",
+      html: "Most of the decision is made before anyone scrolls. On a website that means the first row of thumbnails; in a PDF, the first two or three pages. Give each of those slots a task:",
     },
     {
       type: "list",
       ordered: true,
       items: [
-        "Leave the sequence alone for a day or two, then go through it at the speed an art director would.",
-        "Read it backwards. Weak transitions become obvious when the order is unfamiliar.",
-        "Remove each piece in turn. If the sequence loses nothing, the piece goes.",
-        "Show it to someone without explaining it and ask what kind of work they would hire you for. If their answer is far from your one-sentence description, the order isn't doing its job yet.",
+        "The first piece is the commission you want more of. Not the biggest client and not the piece that took longest: the image that, seen alone, would get you the right brief.",
+        "The second proves the first wasn't a one-off: same hand, same level of finish, a different subject or setting.",
+        "The third widens the offer in a direction you choose: a night scene after two daylight ones, a close-up after two wide shots, a neighboring market you'd like to try.",
       ],
     },
     {
-      type: "callout",
-      variant: "tip",
-      title: "Four common traps",
-      html: "<strong>Chronology by default:</strong> the order you made the pieces in is rarely the order that reads best. <strong>Front-loading:</strong> all the strongest pieces in the first half, so the second half sags. <strong>Rhymes that become a trick:</strong> one visual echo is a discovery; five in a row are a gimmick. <strong>Protecting a favorite:</strong> keeping a piece you love that the sequence doesn't need.",
+      type: "p",
+      html: "After that, the order can relax. One caution: many portfolio sites and agency pages crop thumbnails to squares. A tall cover or a wide spread can lose its point in that crop, so check what the first row really shows, not what the full files show.",
     },
     {
       type: "h2",
-      text: "Where Software Helps",
-      id: "where-software-helps",
+      text: "Spreads and the Page Turn",
+      id: "spreads-and-page-turns",
     },
     {
       type: "p",
-      html: "Sequencing is judgment, and no software should make the final call. But two steps are slow by hand: finding the right candidates across years of work, and trying many arrangements quickly. That's where Pictoreka helps, on the pieces you've already made.",
+      html: "Picture books are read one turn of the page at a time, and that's a skill editors look for. Single standout spreads from different projects show you can make pictures; three or four consecutive spreads from one story show you can make a book. If you have an unpublished dummy, a short run from it can say more than a dozen standalone images.",
     },
     {
       type: "p",
-      html: "<a href='/illustration-portfolio-builder/'>Pictoreka's Portfolio Builder</a> works only with your own work, never with references. You can build a portfolio by hand, with the Chat, or with AI assistance: give it a theme, a size from 10 to 40 pieces, optional filters and criteria weights, and the kind of coherence you want — Flexible, Visual, Chromatic, Narrative or Heterogeneous — and it proposes a selection, with variants to compare. The AI chooses the pieces; the order is yours. You then reorder the pieces by hand in a justified grid of one to six columns, export it as PDF, JPEG or ZIP, or publish it at your own link and stop sharing whenever you want. The AI assisted mode needs a library of at least seven times the portfolio size in analyzed work to choose from.",
+      html: "Within that run, think like the book. A small vignette before a full-bleed spread makes the bigger image land harder. A busy spread followed by a quiet one gives the reader a breath. A reveal on the turn, the monster under the bed or the suddenly empty house, only works if the spread before it sets it up. Leave the space where text would go, or set the text in: editors want to see that you plan for it.",
     },
     {
       type: "p",
-      html: "The <a href='/illustration-moodboard/'>Moodboard</a> is the digital version of the table itself: a board where your work and your references can sit together. “Arrange” lays the pieces out in rows and puts similar ones next to each other — a quick way to see the piles from step 2 — and any piece on the board can pull in related pieces by general, narrative, contextual or chromatic similarity, or by tags. If continuity of a character matters, <a href='/characters-and-texts/'>Characters &amp; texts</a> groups the pieces where a character seems to appear, so you can review them side by side; you confirm, rename and correct the groups yourself.",
+      html: "In a printed book this extends to facing pages. What's on the left changes how the right is seen, so keep each spread on a single opening rather than splitting it across a turn, and don't let two crowded compositions face each other.",
+    },
+    {
+      type: "h2",
+      text: "Comic Pages Stay Pages",
+      id: "comic-pages",
+    },
+    {
+      type: "p",
+      html: "It's tempting to crop your best panels and show them as stand-alone illustrations. For a comics editor, that hides exactly what they're hiring for. Show whole pages, and show them consecutively: four or five pages in a row from one story reveal more about your storytelling than ten best pages from ten stories, because the editor can follow a scene and check that faces, costumes and props hold up from page to page.",
+    },
+    {
+      type: "p",
+      html: "Keep covers, pinups and character designs in their own section, before or after the pages but not mixed in, or they interrupt the reading. If you letter your own work, include at least one lettered page; if you don't, pages that clearly leave room for balloons show you thought about it.",
+    },
+    {
+      type: "h2",
+      text: "One Character, Several Scenes",
+      id: "one-character-several-scenes",
+    },
+    {
+      type: "p",
+      html: "Whether the job is a picture book, a cover series or a game, the question behind any character is the same: can you keep them on model while they act? A turnaround or expression sheet answers half of it. The other half is the character inside scenes: running, sulking, lit by a campfire, seen from above, tiny in a big landscape.",
+    },
+    {
+      type: "p",
+      html: "Put the scenes first and the sheet after. The scenes make the reader care; the sheet then shows the craft that keeps it consistent. For concept artists, a character design reads better beside the environment it belongs to, and an environment rough reads better with a figure for scale.",
+    },
+    {
+      type: "h2",
+      text: "Where Process Belongs",
+      id: "where-process-belongs",
+    },
+    {
+      type: "p",
+      html: "Thumbnails, roughs and sketches can strengthen a portfolio or water it down, depending on who's reading:",
+    },
+    {
+      type: "list",
+      items: [
+        "<strong>Concept art:</strong> process is often the product. Keep each project together, from thumbnails through iterations to the chosen design with callouts, so a lead can follow the decision.",
+        "<strong>Editorial:</strong> one case of brief, thumbnails and final shows how you think. A second one starts to look like filler.",
+        "<strong>Picture books:</strong> a pencil rough or a dummy page beside its finished spread shows how you develop a page. Keep it to a short section near the end.",
+        "<strong>Sketchbook pages:</strong> good for personality and observation, but they go after the finished work, not between commissions.",
+      ],
+    },
+    {
+      type: "p",
+      html: "Two more filters. Commissions under NDA or embargo can't go in until the client allows it, so plan the order around what you're free to show today. And leave master studies, fan art of characters you don't own and your reference collection out of a professional portfolio: they show what you look at, not what you'd deliver.",
+    },
+    {
+      type: "h2",
+      text: "Same Pieces, Three Formats",
+      id: "three-formats",
+    },
+    {
+      type: "p",
+      html: "Each is read differently, so reorder for each.",
+    },
+    {
+      type: "h3",
+      text: "The website or agency page",
+      id: "website-or-agency-page",
+    },
+    {
+      type: "p",
+      html: "A grid seen all at once. It runs left to right, row by row, but the eye jumps around, so balance each row: no two dark pieces side by side, no row made only of portraits. Keep it tight enough that the last row is as strong as the first.",
+    },
+    {
+      type: "h3",
+      text: "The PDF",
+      id: "the-pdf",
+    },
+    {
+      type: "p",
+      html: "Sent to one person for one brief, and often opened on a phone. One image per page, your name in the file name, contact details on the first and last page. Re-sort it for every submission: a cover art director and a magazine art director should each get their own first three.",
+    },
+    {
+      type: "h3",
+      text: "The printed book",
+      id: "the-printed-book",
+    },
+    {
+      type: "p",
+      html: "Read with you in the room, at a portfolio review or a meeting. There's time for a slower build, a process section and a few sketchbook pages, and every opening is a pair of facing pages you can design on purpose.",
+    },
+    {
+      type: "h2",
+      text: "Checks Before You Send It",
+      id: "checks-before-sending",
+    },
+    {
+      type: "list",
+      ordered: true,
+      items: [
+        "Look at only the thumbnails, or only the first page, for five seconds. Would a stranger know what you do?",
+        "Open the PDF on your phone. Wide spreads shrink to slivers there; decide whether a detail page would help.",
+        "Find any piece you'd have to explain on a call: a rushed deadline, an odd brief, a client who changed the colors. If it needs an excuse, it comes out.",
+        "Ask a peer who hasn't seen the work which job they'd give you. If they name a different market from the one you're pitching, rework the first three.",
+      ],
+    },
+    {
+      type: "h2",
+      text: "Doing the Legwork in Pictoreka",
+      id: "legwork-in-pictoreka",
+    },
+    {
+      type: "p",
+      html: "The judgment stays with you; the slow part is digging candidates out of years of files. Pictoreka's <a href='/illustration-portfolio-builder/'>Portfolio Builder</a> only draws on Your work; references sit in their own tab and never enter a portfolio. Build one by hand, with the Chat, or AI assisted: set a theme, a size between 10 and 40 pieces, optional filters and criteria weights, and a coherence mode (Flexible, Visual, Chromatic, Narrative or Heterogeneous). Narrative fits a picture book or comics run; Heterogeneous fits an editorial set meant to show range. You get variants to compare (AI assisted mode needs seven times the portfolio size in analyzed work). The selection is a draft: you set the order by hand in a justified grid of one to six columns, then export to PDF, JPEG or ZIP, or publish at your own link and stop sharing whenever you like.",
+    },
+    {
+      type: "p",
+      html: "Each analyzed piece is described by type (spread, cover, comic page…) and finish (sketch to finished), and the Library groups by both, so every cover or every rough is one view away. <a href='/characters-and-texts/'>Characters &amp; texts</a> groups the pieces where a character seems to appear, a quick way to gather every scene with the character you want to show; you confirm and correct the groups yourself. And the <a href='/illustration-moodboard/'>Moodboard</a> holds work and references side by side, useful when you're tailoring a PDF and want the client's references next to your candidates.",
     },
     {
       type: "image",
       placeholder: true,
       ratio: "16 / 10",
-      alt: "Pictoreka portfolio editor showing an AI assisted picture book portfolio of about 15 pieces in a justified three-column grid, with the coherence mode set to Narrative and the export menu (PDF, JPEG, ZIP) open",
+      alt: "Pictoreka Portfolio Builder showing a Narrative-mode draft of consecutive picture book spreads in a justified three-column grid, with the export menu (PDF, JPEG, ZIP) open",
       caption:
-        "An AI assisted draft in the Portfolio Builder: a starting selection to reorder by hand, then export or share.",
+        "A Narrative draft in the Portfolio Builder, waiting to be put in order by hand before export.",
     },
     {
       type: "cta",
-      eyebrow: "Try it on a demo library",
-      title: "Build a portfolio from a body of work",
-      text: "The demo includes the Portfolio Builder and the Moodboard on a sample illustration library. Nothing to install.",
+      eyebrow: "See it with sample work",
+      title: "Put a sample portfolio in order",
+      text: "Try the Portfolio Builder and the Moodboard in the demo, on a sample illustration archive. Nothing to install.",
       buttonLabel: "Try the Demo",
       action: "demo",
     },
     {
       type: "p",
-      html: "A selection tells the viewer what you can do. A sequence tells them who you are as an illustrator. Spend as long on the order as you spent on the choosing — and if the set is headed for a competition, our guide to <a href='/blog/how-to-choose-pieces-for-an-illustration-competition/'>choosing pieces for an illustration competition</a> covers how juries read a set.",
+      html: "The order is the last thing you decide and the first thing they notice. Settle who it's for, give the first three pieces their jobs, keep spreads and pages in sequence, and re-sort for every format. Heading for a competition rather than a client? A jury isn't hiring anyone, so it reads a set differently; see our guide to <a href='/blog/how-to-choose-pieces-for-an-illustration-competition/'>choosing pieces for an illustration competition</a>.",
     },
   ],
 };
