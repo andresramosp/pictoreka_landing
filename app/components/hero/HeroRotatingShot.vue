@@ -67,16 +67,26 @@ const tallest = computed(
 const current = ref(0);
 const previous = ref(-1);
 let timer = null;
+let startTimer = null;
+
+// The first capture gets its full turn once the entrance animation
+// (lx-side-in: 0.25s delay + 1.6s) has landed, so it is the one people see.
+const ENTRANCE_MS = 1850;
 
 onMounted(() => {
   if (ready.value.length < 2) return;
-  timer = setInterval(() => {
-    previous.value = current.value;
-    current.value = (current.value + 1) % ready.value.length;
-  }, props.interval);
+  startTimer = setTimeout(() => {
+    timer = setInterval(() => {
+      previous.value = current.value;
+      current.value = (current.value + 1) % ready.value.length;
+    }, props.interval);
+  }, ENTRANCE_MS);
 });
 
-onBeforeUnmount(() => clearInterval(timer));
+onBeforeUnmount(() => {
+  clearTimeout(startTimer);
+  clearInterval(timer);
+});
 </script>
 
 <style scoped>

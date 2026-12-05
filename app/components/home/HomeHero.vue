@@ -2,7 +2,7 @@
   <div class="lx-fold">
     <HeroShowcaseRight
       phone
-      :images="['map-atlas', 'search-results', 'characters']"
+      :images="['scoring-panel', 'map-atlas', 'characters']"
       @demo="goToDemo"
       @signup="emit('signup')"
     />
