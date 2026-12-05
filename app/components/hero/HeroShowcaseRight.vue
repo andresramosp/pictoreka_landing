@@ -92,6 +92,9 @@ const emit = defineEmits(["demo", "signup"]);
 .lx-hero__genres {
   --lx-hero-genres-justify: center;
   width: min(100%, 600px);
+  /* Same distance from the promise as the promise has from the buttons
+     (HeroActions' 0.9rem gap), not the column's wider gap. */
+  margin-top: calc(0.9rem - 2rem);
 }
 
 @media (min-width: 1024px) and (max-width: 1365px) {
@@ -120,6 +123,10 @@ const emit = defineEmits(["demo", "signup"]);
 @media (max-width: 640px) {
   .lx-hero__center {
     gap: 1.5rem;
+  }
+
+  .lx-hero__genres {
+    margin-top: calc(0.9rem - 1.5rem);
   }
 }
 </style>
