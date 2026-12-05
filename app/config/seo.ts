@@ -92,6 +92,12 @@ export const seoConfig = {
             "@type": "Organization",
             name: "Pictoreka",
             url: SITE_URL,
+            // Sister app of Photoreka (AI curation for photographers).
+            parentOrganization: {
+              "@type": "Organization",
+              name: "Photoreka",
+              url: "https://www.photoreka.com",
+            },
           },
           featureList: [
             "Natural-language search across work and references",
