@@ -27,6 +27,7 @@ const PAGES = [
   "/for/cover-illustrators",
   "/for/comic-artists",
   "/for/concept-artists",
+  "/for/ai-creators",
 ];
 
 const SITE_URL = import.meta.env.VITE_SITE_URL || "https://www.pictoreka.com";

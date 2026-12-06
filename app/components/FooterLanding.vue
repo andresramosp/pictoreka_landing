@@ -5,8 +5,8 @@
         <div class="footer-column">
           <AppLogo layout="horizontal" :with-claim="true" size="small" />
           <p class="footer-description">
-            AI organization and curation for illustrators, comic artists and
-            concept artists. Your work and your references in one place—searched,
+            AI organization and curation for illustrators, digital artists and
+            AI creators. Your work and your references in one place—searched,
             ranked, mapped and turned into portfolios. No generated images.
           </p>
         </div>

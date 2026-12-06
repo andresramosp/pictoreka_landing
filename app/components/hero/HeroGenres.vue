@@ -30,6 +30,7 @@ import {
   AlbumsOutline,
   ChatbubblesOutline,
   PlanetOutline,
+  LayersOutline,
 } from "@vicons/ionicons5";
 
 const props = defineProps({
@@ -43,6 +44,7 @@ const defaultGenres = [
   { icon: markRaw(AlbumsOutline), label: "Covers", to: "/for/cover-illustrators/" },
   { icon: markRaw(ChatbubblesOutline), label: "Comics", to: "/for/comic-artists/" },
   { icon: markRaw(PlanetOutline), label: "Concept art", to: "/for/concept-artists/" },
+  { icon: markRaw(LayersOutline), label: "AI creators", to: "/for/ai-creators/" },
 ];
 const genres = props.items || defaultGenres;
 // Repeated so each half of the rolling track is wider than the column;

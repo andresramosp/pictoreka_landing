@@ -12,8 +12,8 @@
         <p>
           Pictoreka uses AI to <strong>organize</strong> and
           <strong>curate</strong> what you've already made and collected,
-          whether you work on paper or on screen. It doesn't draw, it doesn't
-          edit, and it doesn't learn from your art.
+          whether you work on paper, on screen or with a prompt. It doesn't
+          draw, it doesn't edit, and it doesn't learn from your art.
         </p>
       </SectionIntro>
 

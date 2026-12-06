@@ -87,8 +87,8 @@
           @demo="goToDemo('library/work')"
         >
           <template #title>
-            Ranked the way
-            <em class="lx-accent">your market looks</em>
+            {{ trade.lensTitleBefore ?? "Ranked the way" }}
+            <em class="lx-accent">{{ trade.lensTitleAccent ?? "your market looks" }}</em>
           </template>
           <p>{{ trade.lensText }}</p>
           <p class="trade-lens-note">
@@ -97,7 +97,8 @@
           <p class="trade-lens-small">
             Every piece of your work is scored on Craft, Composition, Aesthetics
             and Originality, plus Story, Concept, Humor and Readability where they
-            apply. References are analyzed too, but never ranked.
+            apply. References are analyzed too; their scores stay off unless you
+            turn them on, and they're never ranked against your work.
           </p>
         </MediaSplitSection>
 
@@ -146,6 +147,7 @@ import {
   AlbumsOutline,
   ArrowForwardOutline,
   ChatbubblesOutline,
+  CopyOutline,
   GridOutline,
   LayersOutline,
   MapOutline,
@@ -161,6 +163,7 @@ import { trackEvent, trackUserAction } from "~/utils/analytics";
 const icons = {
   AlbumsOutline: markRaw(AlbumsOutline),
   ChatbubblesOutline: markRaw(ChatbubblesOutline),
+  CopyOutline: markRaw(CopyOutline),
   GridOutline: markRaw(GridOutline),
   LayersOutline: markRaw(LayersOutline),
   MapOutline: markRaw(MapOutline),

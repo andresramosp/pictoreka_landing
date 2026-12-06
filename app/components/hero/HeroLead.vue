@@ -8,7 +8,7 @@
         <strong>Chat</strong> with your archive, <strong>rank</strong> your
         best work, <strong>build</strong> your portfolio.
       </span>{{ " " }}
-      <span>Made for illustrators and digital artists.</span>
+      <span>Made for illustrators, digital artists and AI creators.</span>
     </slot>
   </p>
 </template>

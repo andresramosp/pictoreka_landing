@@ -17,7 +17,7 @@ export interface HomeFaq {
 export const HOME_FAQS: HomeFaq[] = [
   {
     question: "What is Pictoreka and who is it for?",
-    text: "Pictoreka is an AI organizer and curator for illustrators, comic artists and concept artists. It reads your whole archive—finals, sketches and the references you save—so you can find any piece by describing what you remember, rank your own work on 8 criteria for the market you're after, see your archive on a map, find every character you've drawn and every word you've lettered, and build moodboards and portfolios from your own pieces. Hand-drawn, painted or digital, it reads them all, and it never generates images. It's for anyone with an archive of pieces and a folder of references that has outgrown them, from picture books and editorial work to covers, comics and concept art.",
+    text: "Pictoreka is an AI organizer and curator for illustrators, digital artists and AI creators. It reads your whole archive—finals, sketches, generations and the references you save—so you can find any piece by describing what you remember, rank your own work on 8 criteria for the market you're after, see your archive on a map, find every character you've drawn and every word you've lettered, and build moodboards and portfolios from your own pieces. Hand-drawn, painted, digital or generated, it reads them all, and it never generates images itself. It's for anyone with an archive of pieces and a folder of references that has outgrown them, from picture books and editorial work to covers, comics, concept art and the thousands of images an AI generator leaves behind.",
   },
   {
     question: "How is Pictoreka different from PureRef, Eagle or Pinterest?",
@@ -34,12 +34,16 @@ export const HOME_FAQS: HomeFaq[] = [
   },
   {
     question: "What kind of images can I bring?",
-    text: "Pictoreka is made for everything that isn't photography: hand drawing, painting, digital illustration, comics, lettering, concept art, diagrams, infographics—sketches and roughs as well as finals. Graphic design works too, such as logos, icons, patterns, posters and game assets: search, similar pieces, the Map and moodboards handle all of it, while the scores are tuned for illustration. That's for your own work; your references can be anything you draw from, photographs included.",
+    text: "Pictoreka is made for everything that isn't photography: hand drawing, painting, digital illustration, 3D renders, AI generations, comics, lettering, concept art, diagrams, infographics—sketches and roughs as well as finals. Graphic design works too, such as logos, icons, patterns, posters and game assets: search, similar pieces, the Map and moodboards handle all of it, while the scores are tuned for illustration. That's for your own work; your references can be anything you draw from, photographs included.",
+  },
+  {
+    question: "Does Pictoreka work with AI-generated images?",
+    text: "Yes. If you create with Midjourney, Stable Diffusion, DALL·E, Flux or any other generator, your generations go into Your work like any other piece. Pictoreka is built for the volume they leave behind: Check duplicates finds exact copies and near-identical variations, the Map groups similar generations together, ranking puts the strongest first, and collections, moodboards and portfolios turn the keepers into coherent sets. Pictoreka reads your generations; it never makes new ones.",
   },
   {
     question: "How many pieces can my library hold?",
-    text: "Up to 10,000 pieces per account, your work and your references together—more than most illustrators' archives. If you need more, write to us.",
-    html: "Up to <strong>10,000 pieces</strong> per account, your work and your references together—more than most illustrators' archives. If you need more, <a href='mailto:hello@pictoreka.com' class='lx-inline-link'>write to us</a>.",
+    text: "Up to 50,000 pieces per account, your work and your references together—room for years of finals, or for the keepers of thousands of generations. If you need more, write to us.",
+    html: "Up to <strong>50,000 pieces</strong> per account, your work and your references together—room for years of finals, or for the keepers of thousands of generations. If you need more, <a href='mailto:hello@pictoreka.com' class='lx-inline-link'>write to us</a>.",
   },
   {
     question: "Does Pictoreka work on Windows, Mac and iPad?",

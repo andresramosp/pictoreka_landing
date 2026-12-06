@@ -1,6 +1,7 @@
 /**
  * Pages by field of illustration (/for/<slug>/), one per market lens of the app
- * (pictoreka_api/config/illustration_schema.ts → LENSES). Rendered by
+ * (pictoreka_api/config/illustration_schema.ts → LENSES), plus one per audience that is
+ * not a field: AI creators (2026-12-06), with the General lens. Rendered by
  * app/pages/for/[trade].vue; the visuals are keys of app/config/shots/trades.ts.
  *
  * Every claim must match docs/landing-hechos.md: the lens notes are the app's own
@@ -44,6 +45,9 @@ export interface Trade {
     shot: string;
   };
   lensText: string;
+  /** Title of the lens section; defaults to «Ranked the way / your market looks». */
+  lensTitleBefore?: string;
+  lensTitleAccent?: string;
   lensShot: string;
   faqs: TradeFaq[];
   seo: { title: string; description: string; keywords: string };
@@ -439,7 +443,7 @@ export const TRADES: Trade[] = [
       {
         question: "How many images can my library hold?",
         answer:
-          "Up to 10,000 pieces per account, your work and your references together. If you need more, write to us.",
+          "Up to 50,000 pieces per account, your work and your references together. If you need more, write to us.",
       },
       {
         question: "What does the Concept art lens change?",
@@ -453,6 +457,93 @@ export const TRADES: Trade[] = [
         "Search thousands of references by description, map your explorations, build moodboards for a world and rank your designs by originality and craft.",
       keywords:
         "concept art references, concept artist tools, reference library for artists, concept art moodboard, organize art references, search references by description",
+    },
+  },
+  {
+    slug: "ai-creators",
+    name: "AI creators",
+    lens: "General",
+    lensNote: "Only the four fundamentals count.",
+    eyebrow: "For AI creators",
+    titleBefore: "Thousands of generations,",
+    titleAccent: "a few keepers",
+    lead: [
+      "Midjourney, Stable Diffusion, DALL·E or Flux can give you hundreds of variations in one session and thousands in one project. The downloads folder fills faster than anyone can look through it.",
+      "Pictoreka reads every image, helps you clear out the near-copies, lays the rest out by likeness and ranks them, so the gems come to the top and you decide what stays.",
+    ],
+    heroShot: "trade-ai-creators",
+    jobs: [
+      {
+        icon: "CopyOutline",
+        title: "Clear out the near-copies",
+        text: "Check duplicates finds exact copies and near-identical images as soon as they're uploaded, before anything is analyzed. Review them side by side and keep the one you want.",
+        to: "/illustration-organizer/",
+      },
+      {
+        icon: "MapOutline",
+        title: "See every idea with its variations",
+        text: "The Map lays out your generations by likeness, so each idea sits with its variations, and you can group them again by style, context or color.",
+        to: "/illustration-organizer/#atlas",
+      },
+      {
+        icon: "TrophyOutline",
+        title: "Find the gems",
+        text: "Rank thousands of images on craft, composition, aesthetics and originality and see the strongest first, grouped by type and finish.",
+        to: "/illustration-scoring/",
+      },
+      {
+        icon: "AlbumsOutline",
+        title: "Turn the keepers into sets",
+        text: "Gather them into collections and moodboards, or let AI pick a portfolio of 10 to 40 images that holds together by look, palette or story.",
+        to: "/illustration-portfolio-builder/",
+      },
+    ],
+    search: {
+      titleBefore: "Find any image without",
+      titleAccent: "remembering the prompt",
+      text: "Pictoreka reads what each image shows—subject, mood, palette, style, technique, any text in it—so you can ask for it the way you remember it, not the way you prompted it. Search your generations, your references or both, and open any image to see the ones like it.",
+      queries: [
+        "a lighthouse in a storm, painterly",
+        "portraits in teal and orange",
+        "characters wearing masks",
+        "wide scenes at dusk",
+        "posters with space for a title",
+      ],
+      shot: "trade-ai-creators-search",
+    },
+    lensTitleBefore: "The strongest images",
+    lensTitleAccent: "come first",
+    lensText:
+      "Rank by the General lens and only the four fundamentals count: craft, composition, aesthetics and originality. Images are grouped by type and finish, so a rough-looking sketch never competes with a polished final. Choosing for a client? Switch to a market lens such as Covers, Editorial or Concept art.",
+    lensShot: "trade-ai-creators-lens",
+    faqs: [
+      {
+        question: "Does Pictoreka generate, edit or upscale images?",
+        answer:
+          "No. Keep generating wherever you do; Pictoreka only reads what you bring so it can organize and curate it. It never generates, edits or upscales an image, and it never trains AI models on yours.",
+      },
+      {
+        question: "Does it read my prompts?",
+        answer:
+          "No. Pictoreka reads the image itself, not the prompt or the settings that made it, so you find images by what they show. Two images from the same prompt land far apart if they came out different, and images from different prompts sit together when they look alike.",
+      },
+      {
+        question: "How many images can my library hold?",
+        answer:
+          "Up to 50,000 pieces per account, your work and your references together. You pay to analyze images, not to store them, and you choose which ones: upload a batch, clear out the duplicates and analyze what's left.",
+      },
+      {
+        question: "Do my generations go in Your work or in References?",
+        answer:
+          "Your generations go in Your work, so they're ranked and can go into portfolios. Images by other people that you keep for inspiration go in References, where they're searched and mapped but never measured against your work.",
+      },
+    ],
+    seo: {
+      title: "AI Image Organizer for Midjourney & Stable Diffusion | Pictoreka",
+      description:
+        "Organize thousands of AI generations: clear out near-duplicates, see every idea with its variations, rank the strongest and build collections. Pictoreka reads your images; it never generates them.",
+      keywords:
+        "organize AI generated images, Midjourney image organizer, Stable Diffusion image manager, curate AI art generations, find best Midjourney images, AI image library, sort AI generations, AI creators tools",
     },
   },
 ];

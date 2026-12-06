@@ -53,11 +53,11 @@ export const seoConfig = {
 
   pages: {
     home: {
-      title: "Pictoreka | AI Organizer for Illustrators, Comic & Concept Artists",
+      title: "Pictoreka | AI Curator for Illustrators, Digital Artists & AI Creators",
       description:
-        "AI organizer for illustrators, comic and concept artists: find any piece by describing it, rank your work, build portfolios. It never generates images.",
+        "AI organizer for illustrators, digital artists and AI creators: find any piece by describing it, rank your work, build portfolios. It never generates images.",
       keywords:
-        "AI app for illustrators, illustration organizer, AI organizer for artists, AI curation for artists, find my best illustrations, illustration portfolio builder, comic artist portfolio, concept art reference library, reference manager for artists, organize art references, search illustrations by description, illustrator portfolio tool, picture book illustration portfolio, moodboard for illustrators, character consistency illustration, illustration style analysis, organize logos and icons, graphic design reference library",
+        "AI app for illustrators, illustration organizer, AI organizer for artists, AI curation for artists, find my best illustrations, illustration portfolio builder, comic artist portfolio, concept art reference library, reference manager for artists, organize art references, search illustrations by description, illustrator portfolio tool, picture book illustration portfolio, moodboard for illustrators, character consistency illustration, illustration style analysis, organize logos and icons, graphic design reference library, organize AI generated images, curate Midjourney images, Stable Diffusion image manager, find best AI generations, AI image library organizer",
       ogType: "website",
       twitterCard: "summary_large_image",
       jsonLd: [
@@ -67,7 +67,7 @@ export const seoConfig = {
           name: "Pictoreka",
           url: SITE_URL,
           description:
-            "AI organization and curation app for illustrators, comic artists and concept artists. Reads your own work and the references you collect, finds any piece by description, scores your work on 8 criteria through six market lenses, and helps you map, compare and build portfolios. It never generates images and never trains AI on your work.",
+            "AI organization and curation app for illustrators, digital artists and AI creators. Reads your own work and the references you collect, finds any piece by description, scores your work on 8 criteria through six market lenses, and helps you map, compare and build portfolios. It never generates images and never trains AI on your work.",
           applicationCategory: "DesignApplication",
           operatingSystem: "Windows, macOS, Linux (web browser)",
           audience: {
@@ -80,6 +80,8 @@ export const seoConfig = {
               "Editorial illustrators",
               "Cover artists",
               "Graphic designers",
+              "Digital artists",
+              "AI creators",
             ],
           },
           offers: {

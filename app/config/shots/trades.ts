@@ -84,4 +84,22 @@ export default {
     label: "Pictoreka — Concept art lens",
     what: "Library → Your work with concept-art designs and character studies ranked by the Concept art lens.",
   },
+  // AI creators: reuses captures of other pages until it has its own (see `what`).
+  "trade-ai-creators": {
+    file: "map-atlas.webp",
+    frame: "1982 / 1142",
+    label: "Pictoreka — Map",
+    what: "Map of a library of generations grouped by likeness: each idea with its variations around it, zones named.",
+  },
+  "trade-ai-creators-search": {
+    file: "search-results.webp",
+    frame: "1440 / 830",
+    label: "Pictoreka — Search",
+    what: "Search for a scene described in plain words, returning generations that match it.",
+  },
+  "trade-ai-creators-lens": {
+    file: "scoring-piece.webp",
+    label: "Pictoreka — Scores",
+    what: "An image's page with its scores under the General lens and its place in its group.",
+  },
 } satisfies Record<string, ShotSpec>;

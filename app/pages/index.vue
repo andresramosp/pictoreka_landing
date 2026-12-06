@@ -17,6 +17,7 @@
         <HomeOverview />
         <HomeSources />
         <HomeFeatures />
+        <HomeGenerations />
         <HomeAi />
         <HomePricing @signup="goToAuth('signup')" />
         <HomeFaq @signup="goToAuth('signup')" />
