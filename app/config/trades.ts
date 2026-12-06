@@ -525,7 +525,7 @@ export const TRADES: Trade[] = [
       {
         question: "Does it read my prompts?",
         answer:
-          "No. Pictoreka reads the image itself, not the prompt or the settings that made it, so you find images by what they show. Two images from the same prompt land far apart if they came out different, and images from different prompts sit together when they look alike.",
+          "No. Pictoreka reads the image itself, not the prompt or the settings that made it, so you find images by what they show. Two images from the same prompt land far apart if they came out different, and images from different prompts sit together when they look alike. It does notice when a file says it was made with AI, and with which tool, so you can filter by it.",
       },
       {
         question: "How many images can my library hold?",
