@@ -55,7 +55,7 @@ export const seoConfig = {
     home: {
       title: "Pictoreka | AI Curator for Illustrators, Digital Artists & AI Creators",
       description:
-        "AI organizer for illustrators, digital artists and AI creators: find any piece by describing it, rank your work, build portfolios. It never generates images.",
+        "AI organizer for illustrators, digital artists and AI creators: find any piece by describing it, rank your work, build portfolios. It never trains AI on your art.",
       keywords:
         "AI app for illustrators, illustration organizer, AI organizer for artists, AI curation for artists, find my best illustrations, illustration portfolio builder, comic artist portfolio, concept art reference library, reference manager for artists, organize art references, search illustrations by description, illustrator portfolio tool, picture book illustration portfolio, moodboard for illustrators, character consistency illustration, illustration style analysis, organize logos and icons, graphic design reference library, organize AI generated images, curate Midjourney images, Stable Diffusion image manager, find best AI generations, AI image library organizer",
       ogType: "website",

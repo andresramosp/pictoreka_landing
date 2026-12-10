@@ -10,7 +10,7 @@
       <slot name="alt">
         <span class="lx-hero__promise">
           <n-icon size="16"><ShieldCheckmarkOutline /></n-icon>
-          Never generates images, never trains on your art.
+          Your art is never used to train AI.
         </span>
       </slot>
     </p>
@@ -63,7 +63,7 @@ const { signupButtonLabel } = useRegistrationMode();
   color: var(--lx-text-3);
 }
 
-/* The no-generation / no-training promise: always in view under the buttons. */
+/* The no-training promise: always in view under the buttons. */
 .lx-hero__promise {
   display: inline-flex;
   align-items: center;

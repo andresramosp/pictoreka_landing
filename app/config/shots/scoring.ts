@@ -7,7 +7,7 @@ export default {
     file: "scoring-ranking.webp",
     frame: "1440 / 837",
     label: "Pictoreka — Ranking",
-    what: "Library › Your work with Rank by on (a lens such as Picture book, or a criterion such as Composition), best first, grouped by piece type · finish (group headers like “Spread · Finished” visible), scores on the tiles.",
+    what: "Library › Your work with Rank by on (a lens such as Picture book, or a criterion such as Composition), best first, grouped by piece type · finish (group headers like “Book · Finished” visible), scores on the tiles.",
   },
   "scoring-panel": {
     file: "scoring-panel.webp",

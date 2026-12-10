@@ -83,7 +83,7 @@ export const TRADES: Trade[] = [
       {
         icon: "TrophyOutline",
         title: "Choose samples for a publisher",
-        text: "Rank your work through the Picture book lens, grouped by piece type and finish, so spreads compete with spreads and roughs with roughs.",
+        text: "Rank your work through the Picture book lens, grouped by piece type and finish, so book pages compete with book pages and roughs with roughs.",
         to: "/illustration-scoring/",
       },
       {
@@ -123,7 +123,7 @@ export const TRADES: Trade[] = [
       {
         question: "Can I bring sketches, roughs and dummies, not just finals?",
         answer:
-          "Yes. Each piece is read with its finish—Finished, Colour rough, Linework or Sketch—and its type, such as Spread, Interior illustration or Character study. When you rank, pieces are grouped by type and finish, so your roughs are compared with roughs.",
+          "Yes. Each piece is read with its finish—Finished, Colour rough, Linework or Sketch—and its type, such as Book, Editorial, Concept & character design or Standalone. When you rank, pieces are grouped by type and finish, so your roughs are compared with roughs.",
       },
       {
         question: "Can I put together a portfolio for a picture-book publisher?",

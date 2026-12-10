@@ -19,7 +19,7 @@
           <template #note>
             <p class="trade-promise">
               <n-icon size="16"><ShieldCheckmarkOutline /></n-icon>
-              AI that reads your art. Never generates images, never trains on it.
+              AI that reads your art. Never trains on it.
             </p>
           </template>
           <template #visual>

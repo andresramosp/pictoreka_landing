@@ -41,7 +41,7 @@ export default {
     file: "scoring-ranking.webp",
     frame: "1440 / 837",
     label: "Pictoreka — Your work",
-    what: "Library → Your work ranked by a lens (e.g. Picture book), best first, grouped by piece type · finish: two or three group headers visible (e.g. Spread · Finished, Cover · Colour rough), square tiles, desktop.",
+    what: "Library → Your work ranked by a lens (e.g. Picture book), best first, grouped by piece type · finish: two or three group headers visible (e.g. Book · Finished, Cover · Colour rough), square tiles, desktop.",
     ratio: "16 / 10",
   },
   "organizer-collection": {

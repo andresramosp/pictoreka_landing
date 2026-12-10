@@ -24,7 +24,7 @@ export const SCORING_FAQS: PageFaq[] = [
   {
     question: "Will a sketch be marked down for not being finished?",
     answer:
-      "No. Craft is judged within the style you chose and for the stage the piece is at: a sketch is judged as a sketch. Rankings also group pieces by type and finish—Spread · Finished, Cover · Colour rough, Character study · Sketch—so a sketch never competes with a finished cover. You can turn grouping off to see one list.",
+      "No. Craft is judged within the style you chose and for the stage the piece is at: a sketch is judged as a sketch. Rankings also group pieces by type and finish—Book · Finished, Cover · Colour rough, Standalone · Sketch—so a sketch never competes with a finished cover. You can turn grouping off to see one list.",
   },
   {
     question: "What if a piece doesn't tell a story or make a joke?",

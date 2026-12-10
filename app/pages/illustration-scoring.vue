@@ -414,7 +414,7 @@ const steps = [
   {
     title: "Rankings compare like with like",
     description:
-      "Rank by one or more criteria or by a lens, best or worst first. Pieces are grouped by type and finish—Spread · Finished, Cover · Colour rough—so a sketch never competes with a final cover.",
+      "Rank by one or more criteria or by a lens, best or worst first. Pieces are grouped by type and finish—Book · Finished, Cover · Colour rough—so a sketch never competes with a final cover.",
   },
   {
     title: "Scores feed the rest",
@@ -451,7 +451,7 @@ const features = [
     icon: markRaw(LayersOutline),
     title: "Like with like",
     description:
-      "Grouped by piece type · finish: a spread competes with spreads, a sketch with sketches. Turn grouping off whenever you want one list.",
+      "Grouped by piece type · finish: a book illustration competes with book illustrations, a sketch with sketches. Turn grouping off whenever you want one list.",
     color: "#22c55e",
   },
   {

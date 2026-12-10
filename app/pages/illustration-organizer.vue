@@ -616,7 +616,7 @@ const features = [
     icon: markRaw(LayersOutline),
     title: "Grouped by type and finish",
     description:
-      "Spreads with spreads, covers with covers, sketches with sketches: the Library and the rankings respect what kind of piece each one is.",
+      "Book illustrations with book illustrations, covers with covers, sketches with sketches: the Library and the rankings respect what kind of piece each one is.",
     color: "#8b5cf6",
   },
   {
